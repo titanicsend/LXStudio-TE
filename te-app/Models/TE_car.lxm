@@ -1,6 +1,6 @@
 {
   "version": "1.1.1-TE.5.GPU-SNAPSHOT",
-  "timestamp": 1756530390648,
+  "timestamp": 1794622608912,
   "fixtures": [
     {
       "id": 671546,
@@ -23,7 +23,7 @@
         "pointSize": 0.1,
         "selected": false,
         "deactivate": false,
-        "enabled": true,
+        "enabled": false,
         "brightness": 1.0,
         "identify": false,
         "mute": false,

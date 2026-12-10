@@ -1,0 +1,46 @@
+{
+  /* Bench test fixture: one power supply, 4 data lines, plain strips, no pads.
+     Any dark pixel = hardware fault, not mapping.
+     Each line has its own host, output and pixel count, same scheme as TE panels (universe = output * 10).
+     After editing values, click [Reload Fixture File] in the Inspector. */
+  label: "Bench Test PSU 4-line",
+  tags: [ "benchtest" ],
+
+  parameters: {
+    "line1host":   { default: "10.7.101.33", type: "string", label: "L1 Host", description: "Data line 1 controller IP" },
+    "line1output": { default: 1, type: "int", min: 1, max: 4, label: "L1 Output", description: "Data line 1 controller output 1-4" },
+    "line1n":      { default: 600, type: "int", min: 1, max: 2000, label: "L1 Pixels", description: "Set at or above the physical strand length" },
+
+    "line2host":   { default: "10.7.101.33", type: "string", label: "L2 Host", description: "Data line 2 controller IP" },
+    "line2output": { default: 2, type: "int", min: 1, max: 4, label: "L2 Output", description: "Data line 2 controller output 1-4" },
+    "line2n":      { default: 600, type: "int", min: 1, max: 2000, label: "L2 Pixels", description: "Set at or above the physical strand length" },
+
+    "line3host":   { default: "10.7.101.33", type: "string", label: "L3 Host", description: "Data line 3 controller IP" },
+    "line3output": { default: 3, type: "int", min: 1, max: 4, label: "L3 Output", description: "Data line 3 controller output 1-4" },
+    "line3n":      { default: 600, type: "int", min: 1, max: 2000, label: "L3 Pixels", description: "Set at or above the physical strand length" },
+
+    "line4host":   { default: "10.7.101.33", type: "string", label: "L4 Host", description: "Data line 4 controller IP" },
+    "line4output": { default: 4, type: "int", min: 1, max: 4, label: "L4 Output", description: "Data line 4 controller output 1-4" },
+    "line4n":      { default: 600, type: "int", min: 1, max: 2000, label: "L4 Pixels", description: "Set at or above the physical strand length" },
+
+    "artnetSequence": { default: false, type: "boolean", label: "ArtNet Sequence", description: "Enable ArtNet sequence packets" }
+  },
+
+  components: [
+    { type: "strip", numPoints: "$line1n", spacing: 1, y: 0 },
+    { type: "strip", numPoints: "$line2n", spacing: 1, y: 5 },
+    { type: "strip", numPoints: "$line3n", spacing: 1, y: 10 },
+    { type: "strip", numPoints: "$line4n", spacing: 1, y: 15 }
+  ],
+
+  outputs: [
+    { host: "$line1host", universe: "$line1output*10", protocol: "artnet", sequenceEnabled: "$artnetSequence",
+      segments: [ { componentIndex: 0 } ] },
+    { host: "$line2host", universe: "$line2output*10", protocol: "artnet", sequenceEnabled: "$artnetSequence",
+      segments: [ { componentIndex: 1 } ] },
+    { host: "$line3host", universe: "$line3output*10", protocol: "artnet", sequenceEnabled: "$artnetSequence",
+      segments: [ { componentIndex: 2 } ] },
+    { host: "$line4host", universe: "$line4output*10", protocol: "artnet", sequenceEnabled: "$artnetSequence",
+      segments: [ { componentIndex: 3 } ] }
+  ]
+}

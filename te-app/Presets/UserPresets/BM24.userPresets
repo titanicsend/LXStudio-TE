@@ -30269,7 +30269,7 @@
               "te_freq": 0.1,
               "te_twist": 0.0,
               "panic": 0.0,
-              "te_color": NaN,
+              "te_color": "NaN",
               "te_color/brightness": 100.0,
               "te_color/saturation": 89.01960754394531,
               "te_color/hue": 310.0440368652344,
@@ -30285,6 +30285,14 @@
           }
         }
       ]
+    },
+    {
+      "clazz": "titanicsend.pattern.glengine.Matrix2",
+      "presets": []
+    },
+    {
+      "clazz": "titanicsend.pattern.glengine.MetalGrinder",
+      "presets": []
     }
   ]
 }
