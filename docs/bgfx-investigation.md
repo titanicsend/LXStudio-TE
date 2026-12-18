@@ -33,26 +33,60 @@ using handles, and its UI owner never disposed the text manager.
 - Use `bgfx_copy` for uploads. BGFX owns the asynchronous upload data, allowing
   Java buffers to be freed safely during rapid rebuilds and failure cleanup.
 
+## Ownership review
+
+Review found three additional exhaustion cases in BGFX API 129 (used by LWJGL
+3.3.6):
+
+- Texture creation can release its descriptor on handle exhaustion without
+  releasing nested initial pixel data. Font textures are now created without
+  initial pixels and updated only after handle validation. The regression test
+  reproduced a 132,624-byte outstanding allocation with the previous upload
+  path and passes with this change.
+- Vertex-buffer creation can reject an exhausted layout table without releasing
+  its upload. The renderer now reserves and validates its layout handle before
+  accepting any labels, and explicitly releases that reservation during cleanup.
+- Shader parsing acquires uniform references but does not reject every invalid
+  uniform allocation. All three font uniforms are now reserved and checked before
+  parsing shaders, preventing invalid uniform handles inside a shader.
+
+The explicit shader destruction after `createProgram(..., false)` is correct:
+programs retain their own shader references, while constructor cleanup releases
+only the references it acquired. Shared-renderer tests cover this ownership.
+
+The reviewed API 129 implementation is available in
+[bgfx_p.h](https://github.com/bkaradzic/bgfx/blob/336cb9ff6be3d779a6face34a50fb3d8ef9deabf/src/bgfx_p.h)
+and [bgfx.cpp](https://github.com/bkaradzic/bgfx/blob/336cb9ff6be3d779a6face34a50fb3d8ef9deabf/src/bgfx.cpp).
+
 ## Validation
 
-`mvn -o -pl te-app -am test` passes all four existing tests.
-`mvn -o -pl te-app spotless:check` and `git diff --check` pass.
+`mvn -o -pl te-app -am test` passes all four existing tests. Native tests are
+opt-in because they require platform-specific LWJGL core and BGFX native
+libraries. After extracting the matching native libraries into a directory, run:
 
-A standalone local native smoke harness exercised the actual production label
-and renderer classes using LWJGL 3.3.6 with BGFX's Noop backend:
+```sh
+mvn -o -pl te-app -am test -Dte.test.bgfx=true \
+  -DargLine=-Dorg.lwjgl.librarypath=/path/to/lwjgl-natives
+```
 
-- 100 create/clear cycles of 205 edge labels plus one panel and one vertex label
-  returned native vertex-buffer counts to baseline after each cycle.
-- Exhausting native vertex-buffer handles through the label factory raised the
-  contextual allocation exception; cleanup restored baseline.
-- UI disposal returned texture, shader, program and uniform counts to baseline.
-- Unsupported-backend initialization exercised cleanup after texture allocation
-  and restored baseline.
+All nine tests pass with natives enabled. `TextRenderer3dNativeTest` uses the
+production renderer and label factory with BGFX's Noop backend, without a window,
+application engine, reflection or an uninitialized GLX object. A tracking native
+allocator catches upload leaks that handle-count statistics miss. Tests cover:
 
-The harness used reflection and an uninitialized GLX shell to supply renderer
-and API-thread fields without starting a window or application engine. It was a
-local diagnostic, not an automated repository test. It verifies native resource
-ownership and vertex-buffer failure handling, not Metal rendering.
+- Texture-handle exhaustion without leaked atlas upload memory.
+- Layout-table exhaustion and partial constructor cleanup.
+- Uniform exhaustion at each of the three reservation steps, before shader parsing.
+- Vertex-buffer exhaustion and failed-label cleanup.
+- Shared shader/layout ownership and 100 create/dispose cycles of 205 labels.
+
+Each test verifies BGFX has no outstanding tracked allocations after shutdown.
+`mvn -o -pl te-app spotless:check` and `git diff --check` also pass.
+
+The earlier standalone local Noop smoke check additionally exercised
+`UIModelLabels.clear()` over 100 cycles of 205 edge labels plus one panel and one
+vertex label, verifying native vertex-buffer counts returned to baseline.
+These checks do not exercise Metal rendering or reproduce the original SIGSEGV.
 
 ## Remaining crash investigation
 

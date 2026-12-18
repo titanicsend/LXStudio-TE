@@ -23,17 +23,20 @@ import static org.lwjgl.bgfx.BGFX.bgfx_create_shader;
 import static org.lwjgl.bgfx.BGFX.bgfx_create_texture_2d;
 import static org.lwjgl.bgfx.BGFX.bgfx_create_uniform;
 import static org.lwjgl.bgfx.BGFX.bgfx_create_vertex_buffer;
+import static org.lwjgl.bgfx.BGFX.bgfx_create_vertex_layout;
 import static org.lwjgl.bgfx.BGFX.bgfx_destroy_program;
 import static org.lwjgl.bgfx.BGFX.bgfx_destroy_shader;
 import static org.lwjgl.bgfx.BGFX.bgfx_destroy_texture;
 import static org.lwjgl.bgfx.BGFX.bgfx_destroy_uniform;
 import static org.lwjgl.bgfx.BGFX.bgfx_destroy_vertex_buffer;
+import static org.lwjgl.bgfx.BGFX.bgfx_destroy_vertex_layout;
 import static org.lwjgl.bgfx.BGFX.bgfx_get_renderer_name;
 import static org.lwjgl.bgfx.BGFX.bgfx_set_state;
 import static org.lwjgl.bgfx.BGFX.bgfx_set_texture;
 import static org.lwjgl.bgfx.BGFX.bgfx_set_transform;
 import static org.lwjgl.bgfx.BGFX.bgfx_set_vertex_buffer;
 import static org.lwjgl.bgfx.BGFX.bgfx_submit;
+import static org.lwjgl.bgfx.BGFX.bgfx_update_texture_2d;
 import static org.lwjgl.bgfx.BGFX.bgfx_vertex_layout_add;
 import static org.lwjgl.bgfx.BGFX.bgfx_vertex_layout_begin;
 import static org.lwjgl.bgfx.BGFX.bgfx_vertex_layout_end;
@@ -60,6 +63,7 @@ public class TextRenderer3d {
   private FloatBuffer backgroundBuffer;
   private short textureHandle = BGFX_INVALID_HANDLE;
   private BGFXVertexLayout vertexLayout;
+  private short vertexLayoutHandle = BGFX_INVALID_HANDLE;
   private short program = BGFX_INVALID_HANDLE;
   private short uniformTexture = BGFX_INVALID_HANDLE;
   private short uniformColor = BGFX_INVALID_HANDLE;
@@ -71,7 +75,10 @@ public class TextRenderer3d {
   private final Map<Character, GlyphInfo> glyphs;
 
   public TextRenderer3d(GLX glx, String fontPath) {
+    this(glx.bgfx.getRenderer(), fontPath);
+  }
 
+  TextRenderer3d(int renderer, String fontPath) {
     glyphs = new HashMap<>();
     try {
       fontTexture = readFontAtlas(fontPath, glyphs);
@@ -84,15 +91,27 @@ public class TextRenderer3d {
                   1,
                   BGFX_TEXTURE_FORMAT_R8,
                   BGFX_SAMPLER_NONE,
-                  bgfx_copy(this.fontTexture)),
+                  null),
               "font texture");
+      // API 129 does not release initial pixel data when texture handle allocation
+      // fails. Upload only after a valid mutable texture owns the update command.
+      bgfx_update_texture_2d(
+          this.textureHandle,
+          0,
+          0,
+          0,
+          0,
+          (int) atlasWidth,
+          (int) atlasHeight,
+          bgfx_copy(this.fontTexture),
+          0xffff);
 
       colorBuffer = MemoryUtil.memAllocFloat(4);
       backgroundBuffer = MemoryUtil.memAllocFloat(4);
 
       // 3 position floats, 2 texture coordinates, and 4 bytes of color per vertex.
       this.vertexLayout = BGFXVertexLayout.calloc();
-      bgfx_vertex_layout_begin(this.vertexLayout, glx.bgfx.getRenderer());
+      bgfx_vertex_layout_begin(this.vertexLayout, renderer);
       bgfx_vertex_layout_add(
           this.vertexLayout, BGFX_ATTRIB_POSITION, 3, BGFX_ATTRIB_TYPE_FLOAT, false, false);
       bgfx_vertex_layout_add(
@@ -100,9 +119,24 @@ public class TextRenderer3d {
       bgfx_vertex_layout_add(
           this.vertexLayout, BGFX_ATTRIB_COLOR0, 4, BGFX_ATTRIB_TYPE_UINT8, false, false);
       bgfx_vertex_layout_end(this.vertexLayout);
+      // Reserve a layout before copying any vertex data. API 129 can return an
+      // invalid vertex buffer without releasing its upload if layout allocation fails.
+      this.vertexLayoutHandle =
+          requireHandle(bgfx_create_vertex_layout(this.vertexLayout), "vertex layout");
 
-      this.vsCode = loadCustomBGFXShader(glx, "vs_font3d");
-      this.fsCode = loadCustomBGFXShader(glx, "fs_font3d");
+      // Shader parsing acquires references to these same uniforms. Reserve them
+      // first so uniform exhaustion cannot leave invalid handles inside a shader.
+      this.uniformColor =
+          requireHandle(bgfx_create_uniform("u_color", BGFX_UNIFORM_TYPE_VEC4, 1), "color uniform");
+      this.uniformBackground =
+          requireHandle(
+              bgfx_create_uniform("u_background", BGFX_UNIFORM_TYPE_VEC4, 1), "background uniform");
+      this.uniformTexture =
+          requireHandle(
+              bgfx_create_uniform("s_texFont", BGFX_UNIFORM_TYPE_SAMPLER, 1), "font sampler");
+
+      this.vsCode = loadCustomBGFXShader(renderer, "vs_font3d");
+      this.fsCode = loadCustomBGFXShader(renderer, "fs_font3d");
       short vertexShader = BGFX_INVALID_HANDLE;
       short fragmentShader = BGFX_INVALID_HANDLE;
       try {
@@ -121,15 +155,6 @@ public class TextRenderer3d {
           bgfx_destroy_shader(fragmentShader);
         }
       }
-
-      this.uniformColor =
-          requireHandle(bgfx_create_uniform("u_color", BGFX_UNIFORM_TYPE_VEC4, 1), "color uniform");
-      this.uniformBackground =
-          requireHandle(
-              bgfx_create_uniform("u_background", BGFX_UNIFORM_TYPE_VEC4, 1), "background uniform");
-      this.uniformTexture =
-          requireHandle(
-              bgfx_create_uniform("s_texFont", BGFX_UNIFORM_TYPE_SAMPLER, 1), "font sampler");
     } catch (IOException x) {
       dispose();
       throw new RuntimeException("Unable to load 3D text shaders", x);
@@ -175,12 +200,15 @@ public class TextRenderer3d {
   }
 
   public ByteBuffer loadCustomBGFXShader(GLX glx, String name) throws IOException {
+    return loadCustomBGFXShader(glx.bgfx.getRenderer(), name);
+  }
+
+  private ByteBuffer loadCustomBGFXShader(int rendererIdx, String name) throws IOException {
 
     // get the shader path for the current renderer
     // we support dx11, opengl, and metal
 
     String path = "resources/shaders/bgfx/";
-    final int rendererIdx = glx.bgfx.getRenderer();
 
     // TODO - be sure this stays correct if Chromatik updates bgfx
     // I'm paranoid now -- make sure the index is valid in case something
@@ -406,6 +434,10 @@ public class TextRenderer3d {
     this.fsCode = null;
     this.colorBuffer = null;
     this.backgroundBuffer = null;
+    if (this.vertexLayoutHandle != BGFX_INVALID_HANDLE) {
+      bgfx_destroy_vertex_layout(this.vertexLayoutHandle);
+      this.vertexLayoutHandle = BGFX_INVALID_HANDLE;
+    }
     if (this.vertexLayout != null) {
       this.vertexLayout.free();
       this.vertexLayout = null;
