@@ -21,8 +21,10 @@ public class TEShader extends GLShader implements GLShader.UniformSource {
 
   // texture buffers
   private class TextureInfo {
-    public String name;
-    public int channel;
+    /** Filename is kept only to release the refcount on disposal */
+    public String filename;
+
+    public int iChannel;
     public String uniformName;
     public int handle;
 
@@ -30,7 +32,7 @@ public class TEShader extends GLShader implements GLShader.UniformSource {
     public int unit;
   }
 
-  private final ArrayList<TextureInfo> textures = new ArrayList<>();
+  private final ArrayList<TextureInfo> fileTextures = new ArrayList<>();
 
   // TODO(JKB): this combination of CPU and GPU render variables is a bit of a mess
   // but for now they're crammed in here so we can develop both on one branch
@@ -41,15 +43,15 @@ public class TEShader extends GLShader implements GLShader.UniformSource {
   // Render buffers: ping-pong FBOs and textures
   private PingPongFBO ppFBOs;
 
-  // Texture handle for the current view model coordinate texture
+  // Texture handles for the current view model textures
   private int modelCoordsTextureHandle = UNINITIALIZED;
-  private int modelIndexTextureHandle = UNINITIALIZED;
+  private int modelNeighborhoodTextureHandle = UNINITIALIZED;
 
   private static class TEShaderUniforms {
     private Uniform.Int1 audio;
     private Uniform.Int1 lxModelCoords;
     private Uniform.Int1 backBuffer;
-    private Uniform.Int1 lxModelIndex;
+    private Uniform.Int1 lxModelNeighborhood;
   }
 
   private final TEShaderUniforms uniforms = new TEShaderUniforms();
@@ -111,16 +113,17 @@ public class TEShader extends GLShader implements GLShader.UniformSource {
   }
 
   private void loadTextureFiles() {
-    for (Map.Entry<Integer, String> textureInput :
-        this.fragmentShader.getChannelToTexture().entrySet()) {
+    for (Map.Entry<Integer, String> iChannelFilename :
+        this.fragmentShader.getiChannelFilenames().entrySet()) {
 
       TextureInfo ti = new TextureInfo();
-      ti.name = textureInput.getValue();
-      ti.channel = textureInput.getKey();
-      ti.uniformName = UniformNames.CHANNEL + ti.channel;
-      ti.handle = this.glEngine.textureCache.useTexture(textureInput.getValue());
+      ti.filename = iChannelFilename.getValue();
+      ti.iChannel = iChannelFilename.getKey();
+      ti.uniformName = UniformNames.CHANNEL + ti.iChannel;
+      ti.handle = this.glEngine.textureCache.useTexture(ti.filename);
+
       ti.unit = getNextTextureUnit();
-      textures.add(ti);
+      this.fileTextures.add(ti);
     }
   }
 
@@ -137,7 +140,7 @@ public class TEShader extends GLShader implements GLShader.UniformSource {
     this.uniforms.audio = getUniformInt1(UniformNames.AUDIO_CHANNEL);
     this.uniforms.lxModelCoords = getUniformInt1(UniformNames.LX_MODEL_COORDS);
     this.uniforms.backBuffer = getUniformInt1(UniformNames.BACK_BUFFER);
-    this.uniforms.lxModelIndex = getUniformInt1(UniformNames.LX_MODEL_INDEX);
+    this.uniforms.lxModelNeighborhood = getUniformInt1(UniformNames.LX_MODEL_NEIGHBORHOOD);
   }
 
   @Override
@@ -172,11 +175,11 @@ public class TEShader extends GLShader implements GLShader.UniformSource {
     // use the current view's model coordinates texture which
     // has already been loaded to the GPU by the texture cache manager.
     // All we need to do is bind it to right GL texture unit.
-    bindTextureUnit(TEXTURE_UNIT_COORDS, this.modelCoordsTextureHandle);
-    this.uniforms.lxModelCoords.setValue(TEXTURE_UNIT_COORDS);
+    bindTextureUnit(TEXTURE_UNIT_MODEL_COORDS, this.modelCoordsTextureHandle);
+    this.uniforms.lxModelCoords.setValue(TEXTURE_UNIT_MODEL_COORDS);
 
-    bindTextureUnit(TEXTURE_UNIT_COORD_MAP, this.modelIndexTextureHandle);
-    this.uniforms.lxModelIndex.setValue(TEXTURE_UNIT_COORD_MAP);
+    bindTextureUnit(TEXTURE_UNIT_MODEL_NEIGHBORHOOD, this.modelNeighborhoodTextureHandle);
+    this.uniforms.lxModelNeighborhood.setValue(TEXTURE_UNIT_MODEL_NEIGHBORHOOD);
 
     // Clear backbuffer on first frame
     if (this.needsClearBackBuffer) {
@@ -189,8 +192,8 @@ public class TEShader extends GLShader implements GLShader.UniformSource {
     bindTextureUnit(TEXTURE_UNIT_BACKBUFFER, backBufferHandle);
     this.uniforms.backBuffer.setValue(TEXTURE_UNIT_BACKBUFFER);
 
-    // Bind shadertoy textures to corresponding shader-specific texture units.
-    for (TextureInfo ti : this.textures) {
+    // Bind static file textures to corresponding shader-specific texture units.
+    for (TextureInfo ti : this.fileTextures) {
       bindTextureUnit(ti.unit, ti.handle);
       setUniform(ti.uniformName, ti.unit);
     }
@@ -268,10 +271,10 @@ public class TEShader extends GLShader implements GLShader.UniformSource {
   @Override
   public void unbindTextures() {
     // Unbind textures (except for audio, which stays bound for all patterns)
-    unbindTextureUnit(TEXTURE_UNIT_COORDS);
-    unbindTextureUnit(TEXTURE_UNIT_COORD_MAP);
+    unbindTextureUnit(TEXTURE_UNIT_MODEL_COORDS);
+    unbindTextureUnit(TEXTURE_UNIT_MODEL_NEIGHBORHOOD);
     unbindTextureUnit(TEXTURE_UNIT_BACKBUFFER);
-    for (TextureInfo ti : this.textures) {
+    for (TextureInfo ti : this.fileTextures) {
       unbindTextureUnit(ti.unit);
     }
   }
@@ -296,9 +299,10 @@ public class TEShader extends GLShader implements GLShader.UniformSource {
    *
    * @param model Current LXModel of the calling context, which is a LXView or the global model
    */
-  public void setModelCoordinates(LXModel model) {
-    this.modelCoordsTextureHandle = this.glEngine.textureCache.getCoordinatesTexture(model);
-    this.modelIndexTextureHandle = this.glEngine.textureCache.getIndexMapTexture(model);
+  public void setModel(LXModel model) {
+    this.modelCoordsTextureHandle = this.glEngine.textureCache.getModelCoordsTexture(model);
+    this.modelNeighborhoodTextureHandle =
+        this.glEngine.textureCache.getModelNeighborhoodTexture(model);
   }
 
   // Releases native resources allocated by this shader.
@@ -315,8 +319,8 @@ public class TEShader extends GLShader implements GLShader.UniformSource {
       }
 
       // free any textures on ShaderToy channels
-      for (TextureInfo ti : this.textures) {
-        this.glEngine.textureCache.releaseStaticTexture(ti.name);
+      for (TextureInfo ti : this.fileTextures) {
+        this.glEngine.textureCache.releaseStaticTexture(ti.filename);
       }
     }
 

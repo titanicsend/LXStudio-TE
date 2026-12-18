@@ -93,6 +93,7 @@ import titanicsend.lx.DirectorAPCminiMk2;
 import titanicsend.lx.EffectsMiniLab3;
 import titanicsend.model.TEWholeModel;
 import titanicsend.model.TEWholeModelDynamic;
+import titanicsend.modulator.MasterLightsOff;
 import titanicsend.modulator.dmx.Dmx16bitModulator;
 import titanicsend.modulator.dmx.DmxDirectorColorModulator;
 import titanicsend.modulator.dmx.DmxDualRangeModulator;
@@ -110,6 +111,7 @@ import titanicsend.ndi.NDIOutShaderEffect;
 import titanicsend.ndi.NDIReceiverPattern;
 import titanicsend.osc.CrutchOSC;
 import titanicsend.oscremapper.OscRemapperPlugin;
+import titanicsend.parameter.UIOffairDiscreteParameter;
 import titanicsend.pattern.TEMidiFighter64DriverPattern;
 import titanicsend.pattern.TEPerformancePattern;
 import titanicsend.pattern.ben.Audio1;
@@ -159,6 +161,7 @@ import titanicsend.pattern.justin.GammaTestPattern;
 import titanicsend.pattern.justin.MothershipDrivingPattern;
 import titanicsend.pattern.justin.TEGradientPattern;
 import titanicsend.pattern.justin.TESolidPattern;
+import titanicsend.pattern.justin.TestMothershipWindow;
 import titanicsend.pattern.justin.TwoColorPattern;
 import titanicsend.pattern.look.PolySpiral;
 import titanicsend.pattern.look.SigmoidDanceAudioLevels;
@@ -175,6 +178,7 @@ import titanicsend.pattern.piemonte.CandyFlip;
 import titanicsend.pattern.piemonte.EdgeGlitch;
 import titanicsend.pattern.piemonte.FaceMelt;
 import titanicsend.pattern.piemonte.IceGlint;
+import titanicsend.pattern.piemonte.MothershipAfterglow;
 import titanicsend.pattern.piemonte.SpecialKube;
 import titanicsend.pattern.pixelblaze.PBAudio1;
 import titanicsend.pattern.pixelblaze.PBFireworkNova;
@@ -398,6 +402,7 @@ public class TEApp extends LXStudio {
       lx.registry.addPattern(FaceMelt.class);
       lx.registry.addPattern(CandyFlip.class);
       lx.registry.addPattern(Afterglow.class);
+      lx.registry.addPattern(MothershipAfterglow.class);
       lx.registry.addPattern(EdgeGlitch.class);
       lx.registry.addPattern(SpecialKube.class);
       lx.registry.addPattern(HappyChibi.class);
@@ -501,6 +506,7 @@ public class TEApp extends LXStudio {
       lx.registry.addPattern(TwoColorPattern.class);
       lx.registry.addPattern(MothershipDrivingPattern.class);
       lx.registry.addPattern(GammaTestPattern.class);
+      lx.registry.addPattern(TestMothershipWindow.class);
 
       // Midi surface names for use with BomeBox
       lx.engine.midi.registerSurface(APC40Mk2.class);
@@ -531,6 +537,7 @@ public class TEApp extends LXStudio {
       lx.registry.addModulator(DmxDirectorColorModulator.class);
       lx.registry.addModulator(DmxDualRangeModulator.class);
       lx.registry.addModulator(DmxRangeModulator.class);
+      lx.registry.addModulator(MasterLightsOff.class);
       lx.registry.addModulator(MultiplierModulator.class);
 
       // Output modulators
@@ -839,6 +846,7 @@ public class TEApp extends LXStudio {
 
       LXStudio.Registry registry = (LXStudio.Registry) lx.registry;
       registry.addUIDeviceControls(UITEPerformancePattern.class);
+      registry.addUIParameterControl(UIOffairDiscreteParameter.class);
       registry.addUIParameterControl(UIUserPresetSelector.class);
       registry.addUIParameterControl(UITEColorControl.class);
 

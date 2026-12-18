@@ -32,7 +32,7 @@ public class NDIOutShader extends GLShader implements GLShader.UniformSource {
   private String ndiStreamLabel = "TitanicsEnd";
 
   private int modelCoordsTextureHandle = UNINITIALIZED;
-  private int modelIndexTextureHandle = UNINITIALIZED;
+  private int modelNeighborhoodTextureHandle = UNINITIALIZED;
 
   // Variables that will be passed to uniforms
   // Incoming texture handle
@@ -198,8 +198,9 @@ public class NDIOutShader extends GLShader implements GLShader.UniformSource {
    * @param model Current LXModel of the calling context, which is a LXView or the global model
    */
   public void setModelCoordinates(LXModel model) {
-    this.modelCoordsTextureHandle = this.glEngine.textureCache.getCoordinatesTexture(model);
-    this.modelIndexTextureHandle = this.glEngine.textureCache.getIndexMapTexture(model);
+    this.modelCoordsTextureHandle = this.glEngine.textureCache.getModelCoordsTexture(model);
+    this.modelNeighborhoodTextureHandle =
+        this.glEngine.textureCache.getModelNeighborhoodTexture(model);
   }
 
   @Override
