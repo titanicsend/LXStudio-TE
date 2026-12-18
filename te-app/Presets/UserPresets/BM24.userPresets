@@ -10314,7 +10314,7 @@
               "te_freq": 0.0,
               "te_twist": 0.0,
               "panic": 0.0,
-              "te_color": NaN,
+              "te_color": "NaN",
               "te_color/brightness": 0.0,
               "te_color/saturation": 100.0,
               "te_color/hue": 0.0,
@@ -10706,7 +10706,7 @@
               "te_freq": 0.02000000178813935,
               "te_twist": 0.0,
               "panic": 0.0,
-              "te_color": NaN,
+              "te_color": "NaN",
               "te_color/brightness": 0.0,
               "te_color/saturation": 100.0,
               "te_color/hue": 0.0,
@@ -11048,7 +11048,7 @@
               "te_freq": 0.1,
               "te_twist": 0.0,
               "panic": 0.0,
-              "te_color": NaN,
+              "te_color": "NaN",
               "te_color/brightness": 0.0,
               "te_color/saturation": 100.0,
               "te_color/hue": 0.0,
@@ -11062,6 +11062,54 @@
     },
     {
       "clazz": "titanicsend.pattern.sinas.TdStableDiffusionPattern",
+      "presets": []
+    },
+    {
+      "clazz": "titanicsend.pattern.ben.BassLightning",
+      "presets": []
+    },
+    {
+      "clazz": "titanicsend.pattern.jeff.EdgeSymmetry",
+      "presets": []
+    },
+    {
+      "clazz": "titanicsend.pattern.util.PanelDebugPattern",
+      "presets": []
+    },
+    {
+      "clazz": "titanicsend.pattern.cesar.HandTracker",
+      "presets": []
+    },
+    {
+      "clazz": "titanicsend.pattern.mike.EdgeRunner",
+      "presets": []
+    },
+    {
+      "clazz": "titanicsend.pattern.jeff.TempoReactiveEdge",
+      "presets": []
+    },
+    {
+      "clazz": "titanicsend.pattern.jeff.EdgeProgressions",
+      "presets": []
+    },
+    {
+      "clazz": "titanicsend.effect.RandomStrobeEffect",
+      "presets": []
+    },
+    {
+      "clazz": "titanicsend.pattern.glengine.Icemelt",
+      "presets": []
+    },
+    {
+      "clazz": "titanicsend.pattern.glengine.PolySpiral2",
+      "presets": []
+    },
+    {
+      "clazz": "titanicsend.pattern.glengine.NeonMess",
+      "presets": []
+    },
+    {
+      "clazz": "titanicsend.pattern.yoffa.config.ShaderEdgesPatternConfig.LightBeamsEdges",
       "presets": []
     }
   ]
