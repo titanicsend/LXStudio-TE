@@ -1,6 +1,6 @@
 {
-  "version": "1.1.1-TE.1-SNAPSHOT",
-  "timestamp": 1756032147409,
+  "version": "1.1.1-TE.5.GPU-SNAPSHOT",
+  "timestamp": 1797571415798,
   "fixtures": [
     {
       "jsonFixtureType": "TE/panel/FA",
@@ -1161,11 +1161,11 @@
       "jsonParameters": {
         "xOffset": 15.139557838439941,
         "yOffset": 6.0,
-        "strand1host": "10.7.10.10",
+        "strand1host": "10.7.101.34",
         "strand1output": 1,
-        "strand2host": "10.7.10.10",
+        "strand2host": "10.7.101.34",
         "strand2output": 2,
-        "strand3host": "10.7.10.10",
+        "strand3host": "10.7.101.34",
         "strand3output": 3,
         "artnetSequence": false,
         "showBacking": true,
@@ -1190,7 +1190,7 @@
         "scale": 1.0,
         "hasCustomPointSize": false,
         "pointSize": 5.0,
-        "selected": false,
+        "selected": true,
         "deactivate": false,
         "enabled": true,
         "brightness": 1.0,
@@ -3836,7 +3836,7 @@
         "scale": 1.0,
         "hasCustomPointSize": false,
         "pointSize": 5.0,
-        "selected": true,
+        "selected": false,
         "deactivate": false,
         "enabled": true,
         "brightness": 1.0,
