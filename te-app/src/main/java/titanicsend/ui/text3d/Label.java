@@ -1,5 +1,6 @@
 package titanicsend.ui.text3d;
 
+import static org.lwjgl.bgfx.BGFX.BGFX_INVALID_HANDLE;
 import static org.lwjgl.bgfx.BGFX.bgfx_destroy_vertex_buffer;
 
 import java.nio.ByteBuffer;
@@ -16,7 +17,7 @@ public class Label {
   public FloatBuffer modelMatrixBuf;
   int vertexCount;
   public ByteBuffer vertexBuffer = null;
-  public short vbh;
+  public short vbh = BGFX_INVALID_HANDLE;
   String text;
   int color;
   int background;
@@ -44,9 +45,14 @@ public class Label {
   }
 
   public void dispose() {
-    bgfx_destroy_vertex_buffer(vbh);
+    if (this.vbh != BGFX_INVALID_HANDLE) {
+      bgfx_destroy_vertex_buffer(this.vbh);
+      this.vbh = BGFX_INVALID_HANDLE;
+    }
 
     MemoryUtil.memFree(this.modelMatrixBuf);
     MemoryUtil.memFree(this.vertexBuffer);
+    this.modelMatrixBuf = null;
+    this.vertexBuffer = null;
   }
 }

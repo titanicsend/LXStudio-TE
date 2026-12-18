@@ -29,8 +29,13 @@ public class TextManager3d {
 
   public Label labelMaker(String text, Vector3f pos, Vector3f rot) {
     Label l = new Label(text, pos, rot, fontForeground, fontBackground);
-    renderer.buildRenderBuffers(this, l);
-    return l;
+    try {
+      renderer.buildRenderBuffers(this, l);
+      return l;
+    } catch (RuntimeException | Error x) {
+      l.dispose();
+      throw x;
+    }
   }
 
   public float getFontScale() {
