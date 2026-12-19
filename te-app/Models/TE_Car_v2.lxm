@@ -1,6 +1,6 @@
 {
   "version": "1.1.1-TE.5.GPU-SNAPSHOT",
-  "timestamp": 1797650869924,
+  "timestamp": 1797652390374,
   "fixtures": [
     {
       "jsonFixtureType": "TE/panel/FA",
@@ -1914,9 +1914,9 @@
         "strand4host": "10.7.11.113",
         "strand4output": 2,
         "strand5host": "10.7.19.120",
-        "strand5output": 3,
+        "strand5output": 4,
         "strand6host": "10.7.19.120",
-        "strand6output": 4,
+        "strand6output": 3,
         "artnetSequence": false,
         "showBacking": true,
         "flipBacking": false,
