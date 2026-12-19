@@ -60,15 +60,15 @@
        Looking at the front of panel, starts from RIGHT */
 
     { type: "panelRow", row: "0", offset: "0", numPoints: "65" },
-    { type: "panelRow", row: "1", offset: "2", numPoints: "61" },
-    { type: "panelRow", row: "2", offset: "3", numPoints: "58" },
-    { type: "panelRow", row: "3", offset: "5", numPoints: "54" },
-    { type: "panelRow", row: "4", offset: "6", numPoints: "51" },
-    { type: "panelRow", row: "5", offset: "8", numPoints: "47" },
-    { type: "panelRow", row: "6", offset: "9", numPoints: "44" },
+    { type: "panelRow", row: "1", offset: "1", numPoints: "61" },
+    { type: "panelRow", row: "2", offset: "3", numPoints: "57" },
+    { type: "panelRow", row: "3", offset: "4", numPoints: "54" },
+    { type: "panelRow", row: "4", offset: "7", numPoints: "49" },
+    { type: "panelRow", row: "5", offset: "8", numPoints: "46" },
+    { type: "panelRow", row: "6", offset: "9", numPoints: "43" },
     { type: "panelRow", row: "7", offset: "11", numPoints: "39" },
-    { type: "panelRow", row: "8", offset: "12", numPoints: "36" },
-    { type: "panelRow", row: "9", offset: "14", numPoints: "33" },
+    { type: "panelRow", row: "8", offset: "13", numPoints: "35" },
+    { type: "panelRow", row: "9", offset: "14", numPoints: "32" },
     { type: "panelRow", row: "10", offset: "15", numPoints: "29" },
     { type: "panelRow", row: "11", offset: "17", numPoints: "25" },
     { type: "panelRow", row: "12", offset: "18", numPoints: "22" },
@@ -89,7 +89,7 @@
         { componentIndex: 1, reverse: true, padPre: 1 },
         { componentIndex: 2, reverse: false, padPre: 1 },
         { componentIndex: 3, reverse: true, padPre: 1 },
-        { componentIndex: 4, reverse: false, length: 8, padPre: 1 }
+        { componentIndex: 4, reverse: false, length: 8, padPre: 2 }
       ]
     },
 
@@ -101,13 +101,13 @@
         { componentIndex: 7, reverse: true, padPre: 1 },
         { componentIndex: 8, reverse: false, padPre: 1 },
         { componentIndex: 9, reverse: true, padPre: 1 },
-        { componentIndex: 10, reverse: false, length: 2, padPre: 1 }
+        { componentIndex: 10, reverse: false, length: 8, padPre: 1 }
       ]
     },
 
     { host: "$strand3host", universe: "$strand3output*10", protocol: "artnet", sequenceEnabled: "$artnetSequence",
       segments: [
-        { componentIndex: 10, reverse: false, start: 2 },
+        { componentIndex: 10, reverse: false, start: 8 },
         { componentIndex: 11, reverse: true, padPre: 1 },
         { componentIndex: 12, reverse: false, padPre: 1 },
         { componentIndex: 13, reverse: true, padPre: 1 },

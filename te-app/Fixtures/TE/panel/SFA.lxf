@@ -59,43 +59,43 @@
     /* Looking at the back of panel, starts from LEFT
        Looking at the front of panel, starts from RIGHT */
 
-    { type: "panelRow", row: "0", offset: "1", numPoints: "41" },
+    { type: "panelRow", row: "0", offset: "0", numPoints: "42" },
     { type: "panelRow", row: "1", offset: "0", numPoints: "41" },
     { type: "panelRow", row: "2", offset: "0", numPoints: "39" },
     { type: "panelRow", row: "3", offset: "0", numPoints: "38" },
     { type: "panelRow", row: "4", offset: "0", numPoints: "36" },
     { type: "panelRow", row: "5", offset: "0", numPoints: "35" },
     { type: "panelRow", row: "6", offset: "0", numPoints: "33" },
-    { type: "panelRow", row: "7", offset: "0", numPoints: "32" },
-    { type: "panelRow", row: "8", offset: "-1", numPoints: "32" },
+    { type: "panelRow", row: "7", offset: "-1", numPoints: "33" },
+    { type: "panelRow", row: "8", offset: "-1", numPoints: "31" },
     { type: "panelRow", row: "9", offset: "-1", numPoints: "30" },
-    { type: "panelRow", row: "10", offset: "-1", numPoints: "29" },
+    { type: "panelRow", row: "10", offset: "-1", numPoints: "28" },
     { type: "panelRow", row: "11", offset: "-1", numPoints: "27" },
-    { type: "panelRow", row: "12", offset: "-1", numPoints: "26" },
-    { type: "panelRow", row: "13", offset: "-1", numPoints: "24" },
-    { type: "panelRow", row: "14", offset: "-1", numPoints: "23" },
+    { type: "panelRow", row: "12", offset: "-1", numPoints: "25" },
+    { type: "panelRow", row: "13", offset: "-2", numPoints: "25" },
+    { type: "panelRow", row: "14", offset: "-2", numPoints: "24" },
     { type: "panelRow", row: "15", offset: "-2", numPoints: "22" },
     { type: "panelRow", row: "16", offset: "-2", numPoints: "21" },
-    { type: "panelRow", row: "17", offset: "-2", numPoints: "19" },
+    { type: "panelRow", row: "17", offset: "-2", numPoints: "20" },
     { type: "panelRow", row: "18", offset: "-2", numPoints: "18" },
-    { type: "panelRow", row: "19", offset: "-2", numPoints: "16" },
-    { type: "panelRow", row: "20", offset: "-2", numPoints: "15" },
-    { type: "panelRow", row: "21", offset: "-3", numPoints: "15" },
+    { type: "panelRow", row: "19", offset: "-3", numPoints: "18" },
+    { type: "panelRow", row: "20", offset: "-3", numPoints: "16" },
+    { type: "panelRow", row: "21", offset: "-3", numPoints: "14" },
     { type: "panelRow", row: "22", offset: "-3", numPoints: "13" },
-    { type: "panelRow", row: "23", offset: "-3", numPoints: "12" },
+    { type: "panelRow", row: "23", offset: "-3", numPoints: "11" },
     { type: "panelRow", row: "24", offset: "-3", numPoints: "10" },
-    { type: "panelRow", row: "25", offset: "-3", numPoints: "9" },
-    { type: "panelRow", row: "26", offset: "-3", numPoints: "7" },
+    { type: "panelRow", row: "25", offset: "-4", numPoints: "10" },
+    { type: "panelRow", row: "26", offset: "-4", numPoints: "8" },
     { type: "panelRow", row: "27", offset: "-4", numPoints: "7" },
     { type: "panelRow", row: "28", offset: "-4", numPoints: "5" },
     { type: "panelRow", row: "29", offset: "-4", numPoints: "4" },
-    { type: "panelRow", row: "30", offset: "-4", numPoints: "3" },
+    { type: "panelRow", row: "30", offset: "-4", numPoints: "2" },
     { type: "panelRow", row: "31", offset: "-4", numPoints: "1" },
-    { type: "panelBacking", rows: "31", offset: "-4", numPointsLast: "1", numPointsFirst: "41", showBacking: "$showBacking", flipBacking: "$flipBacking" }
+    { type: "panelBacking", rows: "31", offset: "-4", numPointsLast: "1", numPointsFirst: "42", showBacking: "$showBacking", flipBacking: "$flipBacking" }
   ],
 
   outputs: [
-                  
+
     { host: "$strand1host", universe: "$strand1output*10", protocol: "artnet", sequenceEnabled: "$artnetSequence",
       segments: [
         { componentIndex: 0, reverse: false },
@@ -104,36 +104,36 @@
         { componentIndex: 3, reverse: true },
         { componentIndex: 4, reverse: false },
         { componentIndex: 5, reverse: true },
-        { componentIndex: 6, reverse: false, length: 20 }
+        { componentIndex: 6, reverse: false, length: 19 }
       ]
     },
-                  
+
     { host: "$strand2host", universe: "$strand2output*10", protocol: "artnet", sequenceEnabled: "$artnetSequence",
       segments: [
-        { componentIndex: 6, reverse: false, start: 20 },
+        { componentIndex: 6, reverse: false, start: 19 },
         { componentIndex: 7, reverse: true },
         { componentIndex: 8, reverse: false },
-        { componentIndex: 9, reverse: true, padPre: 1 },
+        { componentIndex: 9, reverse: true },
         { componentIndex: 10, reverse: false },
-        { componentIndex: 11, reverse: true, padPre: 1 },
+        { componentIndex: 11, reverse: true },
         { componentIndex: 12, reverse: false },
-        { componentIndex: 13, reverse: true, padPre: 1 },
+        { componentIndex: 13, reverse: true },
         { componentIndex: 14, reverse: false },
-        { componentIndex: 15, reverse: true, length: 10, padPre: 1 }
+        { componentIndex: 15, reverse: true, length: 12, padPre: 1 }
       ]
     },
-                  
+
     { host: "$strand3host", universe: "$strand3output*10", protocol: "artnet", sequenceEnabled: "$artnetSequence",
       segments: [
-        { componentIndex: 15, reverse: true, start: 10 },
+        { componentIndex: 15, reverse: true, start: 12 },
         { componentIndex: 16, reverse: false },
-        { componentIndex: 17, reverse: true, padPre: 1 },
+        { componentIndex: 17, reverse: true },
         { componentIndex: 18, reverse: false },
-        { componentIndex: 19, reverse: true, padPre: 1 },
+        { componentIndex: 19, reverse: true },
         { componentIndex: 20, reverse: false },
-        { componentIndex: 21, reverse: true },
+        { componentIndex: 21, reverse: true, padPre: 1 },
         { componentIndex: 22, reverse: false },
-        { componentIndex: 23, reverse: true },
+        { componentIndex: 23, reverse: true, padPre: 1 },
         { componentIndex: 24, reverse: false },
         { componentIndex: 25, reverse: true },
         { componentIndex: 26, reverse: false },
@@ -141,7 +141,7 @@
         { componentIndex: 28, reverse: false },
         { componentIndex: 29, reverse: true },
         { componentIndex: 30, reverse: false },
-        { componentIndex: 31, reverse: true, padPre: 1 }
+        { componentIndex: 31, reverse: true }
       ]
     }
   ]
