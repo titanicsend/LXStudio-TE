@@ -3343,7 +3343,7 @@
         "reverse": true,
         "xOffset": 7.5293354988098145,
         "onCar": true,
-        "hasOutput": true
+        "hasOutput": false
       },
       "id": 4141,
       "class": "heronarts.lx.structure.JsonFixture",
@@ -3515,7 +3515,7 @@
         "reverse": true,
         "xOffset": 4.923449993133545,
         "onCar": true,
-        "hasOutput": true
+        "hasOutput": false
       },
       "id": 4149,
       "class": "heronarts.lx.structure.JsonFixture",
@@ -7293,13 +7293,13 @@
       "jsonParameters": {
         "points": 128,
         "host": "10.7.11.120",
-        "output": 2,
+        "output": 1,
         "ledOffset": 0,
         "artnetSequence": false,
         "reverse": true,
         "xOffset": 5.639286518096924,
         "onCar": true,
-        "hasOutput": false
+        "hasOutput": true
       },
       "id": 4325,
       "class": "heronarts.lx.structure.JsonFixture",
@@ -7379,13 +7379,13 @@
       "jsonParameters": {
         "points": 113,
         "host": "10.7.11.120",
-        "output": 2,
+        "output": 1,
         "ledOffset": 128,
         "artnetSequence": false,
         "reverse": false,
         "xOffset": 4.679020404815674,
         "onCar": true,
-        "hasOutput": false
+        "hasOutput": true
       },
       "id": 4329,
       "class": "heronarts.lx.structure.JsonFixture",
@@ -7680,13 +7680,13 @@
       "jsonParameters": {
         "points": 214,
         "host": "10.7.11.120",
-        "output": 2,
+        "output": 1,
         "ledOffset": 241,
         "artnetSequence": false,
         "reverse": true,
         "xOffset": 7.8687663078308105,
         "onCar": true,
-        "hasOutput": false
+        "hasOutput": true
       },
       "id": 4343,
       "class": "heronarts.lx.structure.JsonFixture",
@@ -10481,7 +10481,7 @@
         "reverse": true,
         "xOffset": 6.025797367095947,
         "onCar": true,
-        "hasOutput": true
+        "hasOutput": false
       },
       "id": 4473,
       "class": "heronarts.lx.structure.JsonFixture",
