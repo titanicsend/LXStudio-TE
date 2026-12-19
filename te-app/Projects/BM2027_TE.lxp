@@ -1,6 +1,6 @@
 {
   "version": "1.1.1-TE.5.GPU-SNAPSHOT",
-  "timestamp": 1797649630907,
+  "timestamp": 1797649688741,
   "model": {
     "id": 2,
     "class": "heronarts.lx.structure.LXStructure",
@@ -3886,7 +3886,7 @@
         "jsonFixtureType": "TE/edgeChain/Chain_101-99-102-26-99",
         "jsonParameters": {
           "host": "10.7.19.114",
-          "output": 1,
+          "output": 2,
           "artnetSequence": false,
           "onCar": true,
           "hasOutput": true,
