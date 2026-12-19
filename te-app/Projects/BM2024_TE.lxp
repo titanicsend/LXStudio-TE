@@ -3885,8 +3885,8 @@
       {
         "jsonFixtureType": "TE/edgeChain/Chain_101-99-102-26-99",
         "jsonParameters": {
-          "host": "10.7.101.12",
-          "output": 1,
+          "host": "10.7.19.114",
+          "output": 2,
           "artnetSequence": false,
           "onCar": true,
           "hasOutput": true,
@@ -4845,8 +4845,8 @@
       {
         "jsonFixtureType": "TE/edgeChain/Chain_121-39-101-44",
         "jsonParameters": {
-          "host": "10.7.100.13",
-          "output": 1,
+          "host": "10.7.18.112",
+          "output": 2,
           "artnetSequence": false,
           "onCar": true,
           "hasOutput": true,
