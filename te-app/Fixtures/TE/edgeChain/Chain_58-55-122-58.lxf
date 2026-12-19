@@ -1,17 +1,17 @@
 {
-  "label": "Chain 55,122,58,55",
+  "label": "Chain 58,55,122,58",
   "tags": [
     "edgeChain"
   ],
   "parameters": {
     "host": {
-      "default": "10.7.6.125",
+      "default": "10.7.11.120",
       "type": "string",
       "label": "Host",
       "description": "Shared controller address"
     },
     "output": {
-      "default": 1,
+      "default": 2,
       "type": "int",
       "label": "Output",
       "description": "Shared controller output",
@@ -31,54 +31,54 @@
       "description": "Locate edges on the car"
     },
     "hasOutput": {
-      "default": true,
+      "default": false,
       "type": "boolean",
       "label": "Has Output",
       "description": "Enable built-in edge outputs"
     },
     "edge1Points": {
-      "default": 113,
-      "type": "int",
-      "label": "55-122 points",
-      "description": "points for edge 55-122",
-      "min": 1
-    },
-    "edge1Reverse": {
-      "default": false,
-      "type": "boolean",
-      "label": "55-122 reverse",
-      "description": "reverse for edge 55-122"
-    },
-    "edge2Points": {
-      "default": 214,
-      "type": "int",
-      "label": "58-122 points",
-      "description": "points for edge 58-122",
-      "min": 1
-    },
-    "edge2Reverse": {
-      "default": true,
-      "type": "boolean",
-      "label": "58-122 reverse",
-      "description": "reverse for edge 58-122"
-    },
-    "edge3Points": {
       "default": 128,
       "type": "int",
       "label": "55-58 points",
       "description": "points for edge 55-58",
       "min": 1
     },
-    "edge3Reverse": {
+    "edge1Reverse": {
       "default": true,
       "type": "boolean",
       "label": "55-58 reverse",
       "description": "reverse for edge 55-58"
+    },
+    "edge2Points": {
+      "default": 113,
+      "type": "int",
+      "label": "55-122 points",
+      "description": "points for edge 55-122",
+      "min": 1
+    },
+    "edge2Reverse": {
+      "default": false,
+      "type": "boolean",
+      "label": "55-122 reverse",
+      "description": "reverse for edge 55-122"
+    },
+    "edge3Points": {
+      "default": 214,
+      "type": "int",
+      "label": "58-122 points",
+      "description": "points for edge 58-122",
+      "min": 1
+    },
+    "edge3Reverse": {
+      "default": true,
+      "type": "boolean",
+      "label": "58-122 reverse",
+      "description": "reverse for edge 58-122"
     }
   },
   "components": [
     {
-      "type": "TE/edge/Edge55-122",
+      "type": "TE/edge/Edge55-58",
       "host": "$host",
       "artnetSequence": "$artnetSequence",
       "onCar": "$onCar",
@@ -88,7 +88,7 @@
       "hasOutput": false
     },
     {
-      "type": "TE/edge/Edge58-122",
+      "type": "TE/edge/Edge55-122",
       "host": "$host",
       "artnetSequence": "$artnetSequence",
       "onCar": "$onCar",
@@ -98,7 +98,7 @@
       "hasOutput": false
     },
     {
-      "type": "TE/edge/Edge55-58",
+      "type": "TE/edge/Edge58-122",
       "host": "$host",
       "artnetSequence": "$artnetSequence",
       "onCar": "$onCar",

@@ -4,9 +4,10 @@ Load `te-app/Models/TE_Car_v2.lxm` in Chromatik, or add the `TE/TE_v2`
 fixture for the whole car as one fixture. Run from this worktree's `te-app`
 media directory so Chromatik finds the new fixture files.
 
-The migration groups all 205 existing edges by controller host and output:
-74 multi-edge chains and seven single-edge chains, with one LXF per port in
-`te-app/Fixtures/TE/edgeChain`. Each fixture is named for its directed vertices in wire order, such as
+The migration groups all 205 existing edges by controller host, output, and
+output enable state, with 83 chain fixtures in `te-app/Fixtures/TE/edgeChain`.
+Disconnected edges can retain their controller address in a separate chain
+with Has Output disabled. Each fixture is named for its directed vertices in wire order, such as
 `Chain_121-31-33-30-118`, displayed as `Chain 121,31,33,30,118`. An underscore separates disconnected runs.
 Host and port remain editable. Edges are ordered by their existing LED offsets.
 The original LXF fixtures and `TE_car.lxm` are retained.

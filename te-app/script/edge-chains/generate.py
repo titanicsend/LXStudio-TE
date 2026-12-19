@@ -37,13 +37,15 @@ def generate():
         fixture = read_lxf(FIXTURES / (fixture_type + '.lxf'))
         defaults = {k: v['default'] for k, v in fixture['parameters'].items()}
         edge_defaults[fixture_type] = defaults
-        groups[defaults['host'], defaults['output']].append((fixture_type, defaults))
+        # A disconnected edge can retain the address of a port now used by an
+        # active chain. Keep their output controls independent.
+        groups[defaults['host'], defaults['output'], defaults['hasOutput']].append((fixture_type, defaults))
 
     replacement = {}
     chain_defaults = {}
     chain_labels = {}
     anomalies = []
-    for (host, output), edges in sorted(groups.items()):
+    for (host, output, _), edges in sorted(groups.items()):
         edges.sort(key=lambda edge: (edge[1]['ledOffset'], edge[0]))
         # Use directed vertices in wire order. Separate disconnected runs with
         # an underscore so the name never implies a nonexistent edge.
