@@ -512,7 +512,7 @@
         "pointSize": 5.0,
         "selected": false,
         "deactivate": false,
-        "enabled": true,
+        "enabled": false,
         "brightness": 1.0,
         "identify": false,
         "mute": false,
@@ -3967,16 +3967,16 @@
     {
       "jsonFixtureType": "TE/edgeChain/Chain_121-31-33-30-118",
       "jsonParameters": {
-        "host": "10.7.4.11",
+        "host": "10.7.11.112",
         "output": 1,
         "artnetSequence": false,
         "onCar": true,
         "hasOutput": true,
         "edge1Points": 105,
         "edge1Reverse": true,
-        "edge2Points": 110,
+        "edge2Points": 109,
         "edge2Reverse": false,
-        "edge3Points": 144,
+        "edge3Points": 138,
         "edge3Reverse": true,
         "edge4Points": 86,
         "edge4Reverse": false
@@ -4014,16 +4014,16 @@
     {
       "jsonFixtureType": "TE/edgeChain/Chain_119-118-31-30",
       "jsonParameters": {
-        "host": "10.7.4.10",
+        "host": "10.7.11.114",
         "output": 2,
         "artnetSequence": false,
         "onCar": true,
         "hasOutput": true,
-        "edge1Points": 175,
+        "edge1Points": 188,
         "edge1Reverse": true,
         "edge2Points": 121,
         "edge2Reverse": true,
-        "edge3Points": 168,
+        "edge3Points": 182,
         "edge3Reverse": true
       },
       "id": 4197,
@@ -4102,21 +4102,19 @@
       "children": {}
     },
     {
-      "jsonFixtureType": "TE/edgeChain/Chain_120-119-42-30",
+      "jsonFixtureType": "TE/edgeChain/Chain_118-42-30",
       "jsonParameters": {
-        "host": "10.7.4.120",
-        "output": 1,
+        "host": "10.7.4.110",
+        "output": 3,
         "artnetSequence": false,
         "onCar": true,
         "hasOutput": true,
-        "edge1Points": 142,
+        "edge1Points": 121,
         "edge1Reverse": true,
-        "edge2Points": 189,
-        "edge2Reverse": true,
-        "edge3Points": 168,
-        "edge3Reverse": true
+        "edge2Points": 168,
+        "edge2Reverse": true
       },
-      "id": 4203,
+      "id": 4255,
       "class": "heronarts.lx.structure.JsonFixture",
       "internal": {
         "modulationColor": 0,
@@ -4124,7 +4122,7 @@
         "modulationsExpanded": true
       },
       "parameters": {
-        "label": "Chain 120,119,42,30",
+        "label": "Chain 118,42,30",
         "x": 0.0,
         "y": 0.0,
         "z": 0.0,
@@ -4142,7 +4140,7 @@
         "mute": false,
         "solo": false,
         "tags": "",
-        "fixtureType": "TE/edgeChain/Chain_120-119-42-30"
+        "fixtureType": "TE/edgeChain/Chain_118-42-30"
       },
       "children": {}
     },
@@ -4451,7 +4449,7 @@
       "jsonFixtureType": "TE/edgeChain/Chain_37-39-44-37",
       "jsonParameters": {
         "host": "10.7.6.22",
-        "output": 3,
+        "output": 2,
         "artnetSequence": false,
         "onCar": true,
         "hasOutput": true,
@@ -4540,7 +4538,7 @@
     {
       "jsonFixtureType": "TE/edgeChain/Chain_42-43-38",
       "jsonParameters": {
-        "host": "10.7.15.111",
+        "host": "10.7.11.111",
         "output": 1,
         "artnetSequence": false,
         "onCar": true,
@@ -4626,17 +4624,19 @@
       "children": {}
     },
     {
-      "jsonFixtureType": "TE/edgeChain/Chain_118-42",
+      "jsonFixtureType": "TE/edgeChain/Chain_120-119-42",
       "jsonParameters": {
-        "host": "10.7.4.110",
-        "output": 3,
+        "host": "10.7.19.112",
+        "output": 2,
         "artnetSequence": false,
         "onCar": true,
         "hasOutput": true,
-        "edge1Points": 121,
-        "edge1Reverse": true
+        "edge1Points": 142,
+        "edge1Reverse": true,
+        "edge2Points": 189,
+        "edge2Reverse": true
       },
-      "id": 4255,
+      "id": 4203,
       "class": "heronarts.lx.structure.JsonFixture",
       "internal": {
         "modulationColor": 0,
@@ -4644,7 +4644,7 @@
         "modulationsExpanded": true
       },
       "parameters": {
-        "label": "Chain 118,42",
+        "label": "Chain 120,119,42",
         "x": 0.0,
         "y": 0.0,
         "z": 0.0,
@@ -4662,14 +4662,14 @@
         "mute": false,
         "solo": false,
         "tags": "",
-        "fixtureType": "TE/edgeChain/Chain_118-42"
+        "fixtureType": "TE/edgeChain/Chain_120-119-42"
       },
       "children": {}
     },
     {
       "jsonFixtureType": "TE/edgeChain/Chain_43-57",
       "jsonParameters": {
-        "host": "10.7.100.114",
+        "host": "10.7.100.14",
         "output": 1,
         "artnetSequence": false,
         "onCar": true,
