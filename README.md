@@ -307,6 +307,13 @@ JSON.
 
 ![JSON File Types](assets/IDE-Setup/JSONFileTypes.png)
 
+### Keep fixture mapping defaults up to date
+
+After editing car mappings in Chromatik, save the project with **Sync changes to model** enabled, then run
+`python3 te-app/script/fixture-mappings/sync_fixture_defaults.py` to copy the saved `TE_car.lxm` mappings into the LXF defaults.
+Use `--dry-run` to preview changes or `--check` to check for differences without writing.
+See the [mapping sync instructions](te-app/script/fixture-mappings/README.md) for details.
+
 ### Optional Plugins
 
 Jeff's enjoying the following (he comes from Sublime and vim):
