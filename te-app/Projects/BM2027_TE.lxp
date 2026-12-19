@@ -1,6 +1,6 @@
 {
   "version": "1.1.1-TE.5.GPU-SNAPSHOT",
-  "timestamp": 1797649688741,
+  "timestamp": 1797649897808,
   "model": {
     "id": 2,
     "class": "heronarts.lx.structure.LXStructure",
@@ -3917,7 +3917,7 @@
           "scale": 1.0,
           "hasCustomPointSize": false,
           "pointSize": 5.0,
-          "selected": true,
+          "selected": false,
           "deactivate": false,
           "enabled": true,
           "brightness": 1.0,
@@ -5108,7 +5108,7 @@
       {
         "jsonFixtureType": "TE/edgeChain/Chain_92-122-46",
         "jsonParameters": {
-          "host": "10.7.6.114",
+          "host": "10.7.19.113",
           "output": 1,
           "artnetSequence": false,
           "onCar": true,
@@ -5329,8 +5329,8 @@
       {
         "jsonFixtureType": "TE/edgeChain/Chain_92-55-52",
         "jsonParameters": {
-          "host": "10.7.6.113",
-          "output": 1,
+          "host": "10.7.100.11",
+          "output": 3,
           "artnetSequence": false,
           "onCar": true,
           "hasOutput": true,
@@ -5357,7 +5357,7 @@
           "scale": 1.0,
           "hasCustomPointSize": false,
           "pointSize": 5.0,
-          "selected": false,
+          "selected": true,
           "deactivate": false,
           "enabled": true,
           "brightness": 1.0,
