@@ -512,7 +512,7 @@
         "pointSize": 5.0,
         "selected": false,
         "deactivate": false,
-        "enabled": true,
+        "enabled": false,
         "brightness": 1.0,
         "identify": false,
         "mute": false,
@@ -4539,10 +4539,10 @@
     {
       "jsonFixtureType": "TE/edge/Edge30-33",
       "jsonParameters": {
-        "points": 144,
-        "host": "10.7.4.11",
+        "points": 138,
+        "host": "10.7.11.112",
         "output": 1,
-        "ledOffset": 209,
+        "ledOffset": 214,
         "artnetSequence": false,
         "reverse": true,
         "xOffset": 6.2379021644592285,
@@ -4582,10 +4582,10 @@
     {
       "jsonFixtureType": "TE/edge/Edge30-31",
       "jsonParameters": {
-        "points": 168,
-        "host": "10.7.4.10",
+        "points": 182,
+        "host": "10.7.11.114",
         "output": 2,
-        "ledOffset": 296,
+        "ledOffset": 309,
         "artnetSequence": false,
         "reverse": true,
         "xOffset": 6.197672367095947,
@@ -4669,9 +4669,9 @@
       "jsonFixtureType": "TE/edge/Edge30-42",
       "jsonParameters": {
         "points": 168,
-        "host": "10.7.4.120",
-        "output": 1,
-        "ledOffset": 331,
+        "host": "10.7.4.110",
+        "output": 3,
+        "ledOffset": 121,
         "artnetSequence": false,
         "reverse": true,
         "xOffset": 6.197672367095947,
@@ -4712,9 +4712,9 @@
       "jsonFixtureType": "TE/edge/Edge30-118",
       "jsonParameters": {
         "points": 86,
-        "host": "10.7.4.11",
+        "host": "10.7.11.112",
         "output": 1,
-        "ledOffset": 347,
+        "ledOffset": 352,
         "artnetSequence": false,
         "reverse": false,
         "xOffset": 4.055959224700928,
@@ -4754,10 +4754,10 @@
     {
       "jsonFixtureType": "TE/edge/Edge31-33",
       "jsonParameters": {
-        "points": 110,
-        "host": "10.7.4.11",
+        "points": 109,
+        "host": "10.7.11.112",
         "output": 1,
-        "ledOffset": 104,
+        "ledOffset": 105,
         "artnetSequence": false,
         "reverse": false,
         "xOffset": 4.907185077667236,
@@ -4841,9 +4841,9 @@
       "jsonFixtureType": "TE/edge/Edge31-118",
       "jsonParameters": {
         "points": 121,
-        "host": "10.7.4.10",
+        "host": "10.7.11.114",
         "output": 2,
-        "ledOffset": 175,
+        "ledOffset": 188,
         "artnetSequence": false,
         "reverse": true,
         "xOffset": 5.516032695770264,
@@ -4927,7 +4927,7 @@
       "jsonFixtureType": "TE/edge/Edge31-121",
       "jsonParameters": {
         "points": 105,
-        "host": "10.7.4.11",
+        "host": "10.7.11.112",
         "output": 1,
         "ledOffset": 0,
         "artnetSequence": false,
@@ -5358,7 +5358,7 @@
       "jsonParameters": {
         "points": 131,
         "host": "10.7.6.22",
-        "output": 3,
+        "output": 2,
         "ledOffset": 0,
         "artnetSequence": false,
         "reverse": false,
@@ -5401,7 +5401,7 @@
       "jsonParameters": {
         "points": 121,
         "host": "10.7.6.22",
-        "output": 3,
+        "output": 2,
         "ledOffset": 308,
         "artnetSequence": false,
         "reverse": true,
@@ -5572,7 +5572,7 @@
       "jsonFixtureType": "TE/edge/Edge38-43",
       "jsonParameters": {
         "points": 168,
-        "host": "10.7.15.111",
+        "host": "10.7.11.111",
         "output": 1,
         "ledOffset": 109,
         "artnetSequence": false,
@@ -5616,7 +5616,7 @@
       "jsonParameters": {
         "points": 177,
         "host": "10.7.6.22",
-        "output": 3,
+        "output": 2,
         "ledOffset": 131,
         "artnetSequence": false,
         "reverse": false,
@@ -5744,7 +5744,7 @@
       "jsonFixtureType": "TE/edge/Edge42-43",
       "jsonParameters": {
         "points": 109,
-        "host": "10.7.15.111",
+        "host": "10.7.11.111",
         "output": 1,
         "ledOffset": 0,
         "artnetSequence": false,
@@ -5830,8 +5830,8 @@
       "jsonFixtureType": "TE/edge/Edge42-119",
       "jsonParameters": {
         "points": 189,
-        "host": "10.7.4.120",
-        "output": 1,
+        "host": "10.7.19.112",
+        "output": 2,
         "ledOffset": 142,
         "artnetSequence": false,
         "reverse": true,
@@ -5916,7 +5916,7 @@
       "jsonFixtureType": "TE/edge/Edge43-57",
       "jsonParameters": {
         "points": 177,
-        "host": "10.7.100.114",
+        "host": "10.7.100.14",
         "output": 1,
         "ledOffset": 131,
         "artnetSequence": false,
@@ -11677,8 +11677,8 @@
     {
       "jsonFixtureType": "TE/edge/Edge118-119",
       "jsonParameters": {
-        "points": 175,
-        "host": "10.7.4.10",
+        "points": 188,
+        "host": "10.7.11.114",
         "output": 2,
         "ledOffset": 0,
         "artnetSequence": false,
@@ -11721,8 +11721,8 @@
       "jsonFixtureType": "TE/edge/Edge119-120",
       "jsonParameters": {
         "points": 142,
-        "host": "10.7.4.120",
-        "output": 1,
+        "host": "10.7.19.112",
+        "output": 2,
         "ledOffset": 0,
         "artnetSequence": false,
         "reverse": true,

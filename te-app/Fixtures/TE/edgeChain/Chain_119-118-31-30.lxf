@@ -5,7 +5,7 @@
   ],
   "parameters": {
     "host": {
-      "default": "10.7.4.10",
+      "default": "10.7.11.114",
       "type": "string",
       "label": "Host",
       "description": "Shared controller address"
@@ -37,7 +37,7 @@
       "description": "Enable built-in edge outputs"
     },
     "edge1Points": {
-      "default": 175,
+      "default": 188,
       "type": "int",
       "label": "118-119 points",
       "description": "points for edge 118-119",
@@ -63,7 +63,7 @@
       "description": "reverse for edge 31-118"
     },
     "edge3Points": {
-      "default": 168,
+      "default": 182,
       "type": "int",
       "label": "30-31 points",
       "description": "points for edge 30-31",

@@ -5,7 +5,7 @@ fixture for the whole car as one fixture. Run from this worktree's `te-app`
 media directory so Chromatik finds the new fixture files.
 
 The migration groups all 205 existing edges by controller host and output:
-73 multi-edge chains and eight single-edge chains, with one LXF per port in
+74 multi-edge chains and seven single-edge chains, with one LXF per port in
 `te-app/Fixtures/TE/edgeChain`. Each fixture is named for its directed vertices in wire order, such as
 `Chain_121-31-33-30-118`, displayed as `Chain 121,31,33,30,118`. An underscore separates disconnected runs.
 Host and port remain editable. Edges are ordered by their existing LED offsets.
@@ -27,11 +27,9 @@ not `edge`, so TE model discovery only sees the individual edges.
 The migration corrects these existing mapping irregularities by starting every
 chain at zero and placing each edge immediately after the preceding one:
 
-- `10.7.4.11 #1`: overlaps of 1, 5, and 6 pixels before edges 31-33, 30-33,
-  and 30-118 respectively.
 - `10.7.6.122 #1`: a 138-pixel gap before edge 36-37.
 - Six ports start at nonzero offsets: `10.7.1.20 #1` (234),
-  `10.7.1.21 #1` (167), `10.7.1.23 #1` (249), `10.7.100.114 #1` (131),
+  `10.7.1.21 #1` (167), `10.7.1.23 #1` (249), `10.7.100.14 #1` (131),
   `10.7.100.14 #4` (93), and `10.7.100.255 #1` (209).
 
 The corrected mappings have not been tested on physical hardware.

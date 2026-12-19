@@ -5,7 +5,7 @@
   ],
   "parameters": {
     "host": {
-      "default": "10.7.4.11",
+      "default": "10.7.11.112",
       "type": "string",
       "label": "Host",
       "description": "Shared controller address"
@@ -50,7 +50,7 @@
       "description": "reverse for edge 31-121"
     },
     "edge2Points": {
-      "default": 110,
+      "default": 109,
       "type": "int",
       "label": "31-33 points",
       "description": "points for edge 31-33",
@@ -63,7 +63,7 @@
       "description": "reverse for edge 31-33"
     },
     "edge3Points": {
-      "default": 144,
+      "default": 138,
       "type": "int",
       "label": "30-33 points",
       "description": "points for edge 30-33",
