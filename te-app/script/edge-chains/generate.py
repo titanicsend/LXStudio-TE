@@ -58,7 +58,7 @@ def generate():
                 runs.append(vertices)
         path = '_'.join('-'.join(run) for run in runs)
         chain_type = 'TE/edgeChain/Chain_' + path
-        label = f'Edge Chain {path}'
+        label = 'Chain ' + path.replace('-', ',')
         first = edges[0][1]
         parameters = {
             key: parameter(first[key], kind, title, description, **limits)

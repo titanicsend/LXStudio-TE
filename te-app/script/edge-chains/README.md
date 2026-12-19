@@ -7,7 +7,7 @@ media directory so Chromatik finds the new fixture files.
 The migration groups all 205 existing edges by controller host and output:
 73 multi-edge chains and eight single-edge chains, with one LXF per port in
 `te-app/Fixtures/TE/edgeChain`. Each fixture is named for its directed vertices in wire order, such as
-`Chain_121-31-33-30-118`. An underscore separates disconnected runs.
+`Chain_121-31-33-30-118`, displayed as `Chain 121,31,33,30,118`. An underscore separates disconnected runs.
 Host and port remain editable. Edges are ordered by their existing LED offsets.
 The original LXF fixtures and `TE_car.lxm` are retained.
 
