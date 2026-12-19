@@ -1,6 +1,6 @@
 {
   "version": "1.1.1-TE.5.GPU-SNAPSHOT",
-  "timestamp": 1797645668630,
+  "timestamp": 1797668442608,
   "fixtures": [
     {
       "jsonFixtureType": "TE/panel/FA",
@@ -109,13 +109,13 @@
       "jsonParameters": {
         "xOffset": 6.09382963180542,
         "yOffset": 6.0,
-        "strand1host": "10.7.19.114",
+        "strand1host": "10.7.10.14",
         "strand1output": 1,
-        "strand2host": "10.7.19.114",
+        "strand2host": "10.7.10.14",
         "strand2output": 2,
-        "strand3host": "10.7.19.114",
+        "strand3host": "10.7.10.14",
         "strand3output": 3,
-        "strand4host": "10.7.19.114",
+        "strand4host": "10.7.10.14",
         "strand4output": 4,
         "artnetSequence": false,
         "showBacking": true,
@@ -137,10 +137,10 @@
         "yaw": 0.0,
         "pitch": 0.0,
         "roll": 0.0,
-        "scale": 1.0,
+        "scale": 10.0,
         "hasCustomPointSize": false,
         "pointSize": 5.0,
-        "selected": false,
+        "selected": true,
         "deactivate": false,
         "enabled": true,
         "brightness": 1.0,
@@ -1905,17 +1905,17 @@
       "jsonParameters": {
         "xOffset": 7.59993314743042,
         "yOffset": 6.0,
-        "strand1host": "10.7.6.10",
+        "strand1host": "10.7.11.113",
         "strand1output": 1,
-        "strand2host": "10.7.6.10",
-        "strand2output": 2,
-        "strand3host": "10.7.6.10",
+        "strand2host": "10.7.11.113",
+        "strand2output": 4,
+        "strand3host": "10.7.11.113",
         "strand3output": 3,
-        "strand4host": "10.7.6.10",
-        "strand4output": 4,
-        "strand5host": "10.7.6.21",
-        "strand5output": 2,
-        "strand6host": "10.7.6.21",
+        "strand4host": "10.7.11.113",
+        "strand4output": 2,
+        "strand5host": "10.7.19.120",
+        "strand5output": 4,
+        "strand6host": "10.7.19.120",
         "strand6output": 3,
         "artnetSequence": false,
         "showBacking": true,
@@ -3195,7 +3195,7 @@
         "pointSize": 5.0,
         "selected": false,
         "deactivate": false,
-        "enabled": true,
+        "enabled": false,
         "brightness": 1.0,
         "identify": false,
         "mute": false,
@@ -3304,7 +3304,7 @@
         "output": 1,
         "artnetSequence": false,
         "onCar": true,
-        "hasOutput": true,
+        "hasOutput": false,
         "edge1Points": 129,
         "edge1Reverse": true,
         "edge2Points": 105,
@@ -3703,8 +3703,8 @@
     {
       "jsonFixtureType": "TE/edgeChain/Chain_101-99-102-26-99",
       "jsonParameters": {
-        "host": "10.7.101.12",
-        "output": 1,
+        "host": "10.7.19.114",
+        "output": 2,
         "artnetSequence": false,
         "onCar": true,
         "hasOutput": true,
@@ -4313,7 +4313,7 @@
       "children": {}
     },
     {
-      "jsonFixtureType": "TE/edgeChain/Chain_36-43_57-36-37",
+      "jsonFixtureType": "TE/edgeChain/Chain_36-43-120",
       "jsonParameters": {
         "host": "10.7.6.122",
         "output": 1,
@@ -4322,10 +4322,8 @@
         "hasOutput": true,
         "edge1Points": 131,
         "edge1Reverse": false,
-        "edge2Points": 160,
-        "edge2Reverse": true,
-        "edge3Points": 77,
-        "edge3Reverse": false
+        "edge2Points": 93,
+        "edge2Reverse": false
       },
       "id": 4223,
       "class": "heronarts.lx.structure.JsonFixture",
@@ -4335,7 +4333,7 @@
         "modulationsExpanded": true
       },
       "parameters": {
-        "label": "Chain 36,43_57,36,37",
+        "label": "Chain 36,43,120",
         "x": 0.0,
         "y": 0.0,
         "z": 0.0,
@@ -4353,7 +4351,50 @@
         "mute": false,
         "solo": false,
         "tags": "",
-        "fixtureType": "TE/edgeChain/Chain_36-43_57-36-37"
+        "fixtureType": "TE/edgeChain/Chain_36-43-120"
+      },
+      "children": {}
+    },
+    {
+      "jsonFixtureType": "TE/edgeChain/Chain_57-36-37",
+      "jsonParameters": {
+        "host": "10.7.6.122",
+        "output": 1,
+        "artnetSequence": false,
+        "onCar": true,
+        "hasOutput": false,
+        "edge1Points": 160,
+        "edge1Reverse": true,
+        "edge2Points": 77,
+        "edge2Reverse": false
+      },
+      "id": 702859,
+      "class": "heronarts.lx.structure.JsonFixture",
+      "internal": {
+        "modulationColor": 0,
+        "modulationControlsExpanded": true,
+        "modulationsExpanded": true
+      },
+      "parameters": {
+        "label": "Chain 57,36,37",
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "yaw": 0.0,
+        "pitch": 0.0,
+        "roll": 0.0,
+        "scale": 1.0,
+        "hasCustomPointSize": false,
+        "pointSize": 5.0,
+        "selected": false,
+        "deactivate": false,
+        "enabled": true,
+        "brightness": 1.0,
+        "identify": false,
+        "mute": false,
+        "solo": false,
+        "tags": "",
+        "fixtureType": "TE/edgeChain/Chain_57-36-37"
       },
       "children": {}
     },
@@ -4399,20 +4440,20 @@
       "children": {}
     },
     {
-      "jsonFixtureType": "TE/edgeChain/Chain_56-36-123-46-45",
+      "jsonFixtureType": "TE/edgeChain/Chain_123-56-36-123-46",
       "jsonParameters": {
-        "host": "10.7.6.124",
+        "host": "10.7.100.8",
         "output": 1,
         "artnetSequence": false,
         "onCar": true,
         "hasOutput": true,
-        "edge1Points": 60,
+        "edge1Points": 84,
         "edge1Reverse": true,
-        "edge2Points": 51,
-        "edge2Reverse": false,
-        "edge3Points": 145,
-        "edge3Reverse": true,
-        "edge4Points": 45,
+        "edge2Points": 60,
+        "edge2Reverse": true,
+        "edge3Points": 51,
+        "edge3Reverse": false,
+        "edge4Points": 145,
         "edge4Reverse": true
       },
       "id": 4229,
@@ -4423,7 +4464,7 @@
         "modulationsExpanded": true
       },
       "parameters": {
-        "label": "Chain 56,36,123,46,45",
+        "label": "Chain 123,56,36,123,46",
         "x": 0.0,
         "y": 0.0,
         "z": 0.0,
@@ -4441,7 +4482,48 @@
         "mute": false,
         "solo": false,
         "tags": "",
-        "fixtureType": "TE/edgeChain/Chain_56-36-123-46-45"
+        "fixtureType": "TE/edgeChain/Chain_123-56-36-123-46"
+      },
+      "children": {}
+    },
+    {
+      "jsonFixtureType": "TE/edgeChain/Chain_46-45",
+      "jsonParameters": {
+        "host": "10.7.6.124",
+        "output": 1,
+        "artnetSequence": false,
+        "onCar": true,
+        "hasOutput": false,
+        "edge1Points": 45,
+        "edge1Reverse": true
+      },
+      "id": 702860,
+      "class": "heronarts.lx.structure.JsonFixture",
+      "internal": {
+        "modulationColor": 0,
+        "modulationControlsExpanded": true,
+        "modulationsExpanded": true
+      },
+      "parameters": {
+        "label": "Chain 46,45",
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "yaw": 0.0,
+        "pitch": 0.0,
+        "roll": 0.0,
+        "scale": 1.0,
+        "hasCustomPointSize": false,
+        "pointSize": 5.0,
+        "selected": false,
+        "deactivate": false,
+        "enabled": true,
+        "brightness": 1.0,
+        "identify": false,
+        "mute": false,
+        "solo": false,
+        "tags": "",
+        "fixtureType": "TE/edgeChain/Chain_46-45"
       },
       "children": {}
     },
@@ -4611,7 +4693,7 @@
         "scale": 1.0,
         "hasCustomPointSize": false,
         "pointSize": 5.0,
-        "selected": true,
+        "selected": false,
         "deactivate": false,
         "enabled": true,
         "brightness": 1.0,
@@ -4751,47 +4833,6 @@
       "children": {}
     },
     {
-      "jsonFixtureType": "TE/edgeChain/Chain_120-43",
-      "jsonParameters": {
-        "host": "10.7.6.120",
-        "output": 1,
-        "artnetSequence": false,
-        "onCar": true,
-        "hasOutput": true,
-        "edge1Points": 93,
-        "edge1Reverse": true
-      },
-      "id": 4265,
-      "class": "heronarts.lx.structure.JsonFixture",
-      "internal": {
-        "modulationColor": 0,
-        "modulationControlsExpanded": true,
-        "modulationsExpanded": true
-      },
-      "parameters": {
-        "label": "Chain 120,43",
-        "x": 0.0,
-        "y": 0.0,
-        "z": 0.0,
-        "yaw": 0.0,
-        "pitch": 0.0,
-        "roll": 0.0,
-        "scale": 1.0,
-        "hasCustomPointSize": false,
-        "pointSize": 5.0,
-        "selected": false,
-        "deactivate": false,
-        "enabled": true,
-        "brightness": 1.0,
-        "identify": false,
-        "mute": false,
-        "solo": false,
-        "tags": "",
-        "fixtureType": "TE/edgeChain/Chain_120-43"
-      },
-      "children": {}
-    },
-    {
       "jsonFixtureType": "TE/edgeChain/Chain_123-50-44-47",
       "jsonParameters": {
         "host": "10.7.6.23",
@@ -4925,19 +4966,15 @@
       "children": {}
     },
     {
-      "jsonFixtureType": "TE/edgeChain/Chain_58-46-56-58",
+      "jsonFixtureType": "TE/edgeChain/Chain_56-46",
       "jsonParameters": {
-        "host": "10.7.6.112",
+        "host": "10.7.19.111",
         "output": 1,
         "artnetSequence": false,
         "onCar": true,
         "hasOutput": true,
-        "edge1Points": 100,
-        "edge1Reverse": true,
-        "edge2Points": 111,
-        "edge2Reverse": false,
-        "edge3Points": 142,
-        "edge3Reverse": false
+        "edge1Points": 111,
+        "edge1Reverse": true
       },
       "id": 4283,
       "class": "heronarts.lx.structure.JsonFixture",
@@ -4947,7 +4984,7 @@
         "modulationsExpanded": true
       },
       "parameters": {
-        "label": "Chain 58,46,56,58",
+        "label": "Chain 56,46",
         "x": 0.0,
         "y": 0.0,
         "z": 0.0,
@@ -4965,14 +5002,57 @@
         "mute": false,
         "solo": false,
         "tags": "",
-        "fixtureType": "TE/edgeChain/Chain_58-46-56-58"
+        "fixtureType": "TE/edgeChain/Chain_56-46"
+      },
+      "children": {}
+    },
+    {
+      "jsonFixtureType": "TE/edgeChain/Chain_58-46_56-58",
+      "jsonParameters": {
+        "host": "10.7.6.112",
+        "output": 1,
+        "artnetSequence": false,
+        "onCar": true,
+        "hasOutput": false,
+        "edge1Points": 100,
+        "edge1Reverse": true,
+        "edge2Points": 142,
+        "edge2Reverse": false
+      },
+      "id": 702861,
+      "class": "heronarts.lx.structure.JsonFixture",
+      "internal": {
+        "modulationColor": 0,
+        "modulationControlsExpanded": true,
+        "modulationsExpanded": true
+      },
+      "parameters": {
+        "label": "Chain 58,46_56,58",
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "yaw": 0.0,
+        "pitch": 0.0,
+        "roll": 0.0,
+        "scale": 1.0,
+        "hasCustomPointSize": false,
+        "pointSize": 5.0,
+        "selected": false,
+        "deactivate": false,
+        "enabled": true,
+        "brightness": 1.0,
+        "identify": false,
+        "mute": false,
+        "solo": false,
+        "tags": "",
+        "fixtureType": "TE/edgeChain/Chain_58-46_56-58"
       },
       "children": {}
     },
     {
       "jsonFixtureType": "TE/edgeChain/Chain_92-122-46",
       "jsonParameters": {
-        "host": "10.7.6.114",
+        "host": "10.7.19.113",
         "output": 1,
         "artnetSequence": false,
         "onCar": true,
@@ -5193,8 +5273,8 @@
     {
       "jsonFixtureType": "TE/edgeChain/Chain_92-55-52",
       "jsonParameters": {
-        "host": "10.7.6.113",
-        "output": 1,
+        "host": "10.7.100.11",
+        "output": 3,
         "artnetSequence": false,
         "onCar": true,
         "hasOutput": true,
@@ -5324,18 +5404,18 @@
       "children": {}
     },
     {
-      "jsonFixtureType": "TE/edgeChain/Chain_55-122-58-55",
+      "jsonFixtureType": "TE/edgeChain/Chain_58-55-122-58",
       "jsonParameters": {
-        "host": "10.7.6.125",
+        "host": "10.7.11.120",
         "output": 1,
         "artnetSequence": false,
         "onCar": true,
         "hasOutput": true,
-        "edge1Points": 113,
-        "edge1Reverse": false,
-        "edge2Points": 214,
-        "edge2Reverse": true,
-        "edge3Points": 128,
+        "edge1Points": 128,
+        "edge1Reverse": true,
+        "edge2Points": 113,
+        "edge2Reverse": false,
+        "edge3Points": 214,
         "edge3Reverse": true
       },
       "id": 4325,
@@ -5346,7 +5426,7 @@
         "modulationsExpanded": true
       },
       "parameters": {
-        "label": "Chain 55,122,58,55",
+        "label": "Chain 58,55,122,58",
         "x": 0.0,
         "y": 0.0,
         "z": 0.0,
@@ -5364,24 +5444,22 @@
         "mute": false,
         "solo": false,
         "tags": "",
-        "fixtureType": "TE/edgeChain/Chain_55-122-58-55"
+        "fixtureType": "TE/edgeChain/Chain_58-55-122-58"
       },
       "children": {}
     },
     {
-      "jsonFixtureType": "TE/edgeChain/Chain_123-56-57-58",
+      "jsonFixtureType": "TE/edgeChain/Chain_56-57-58",
       "jsonParameters": {
         "host": "10.7.6.123",
         "output": 1,
         "artnetSequence": false,
         "onCar": true,
-        "hasOutput": true,
-        "edge1Points": 84,
-        "edge1Reverse": true,
-        "edge2Points": 123,
-        "edge2Reverse": false,
-        "edge3Points": 177,
-        "edge3Reverse": false
+        "hasOutput": false,
+        "edge1Points": 123,
+        "edge1Reverse": false,
+        "edge2Points": 177,
+        "edge2Reverse": false
       },
       "id": 4331,
       "class": "heronarts.lx.structure.JsonFixture",
@@ -5391,7 +5469,7 @@
         "modulationsExpanded": true
       },
       "parameters": {
-        "label": "Chain 123,56,57,58",
+        "label": "Chain 56,57,58",
         "x": 0.0,
         "y": 0.0,
         "z": 0.0,
@@ -5409,7 +5487,7 @@
         "mute": false,
         "solo": false,
         "tags": "",
-        "fixtureType": "TE/edgeChain/Chain_123-56-57-58"
+        "fixtureType": "TE/edgeChain/Chain_56-57-58"
       },
       "children": {}
     },
@@ -5596,17 +5674,15 @@
       "children": {}
     },
     {
-      "jsonFixtureType": "TE/edgeChain/Chain_93-90-67",
+      "jsonFixtureType": "TE/edgeChain/Chain_93-90",
       "jsonParameters": {
         "host": "10.7.9.10",
-        "output": 1,
+        "output": 3,
         "artnetSequence": false,
         "onCar": true,
         "hasOutput": true,
         "edge1Points": 166,
-        "edge1Reverse": true,
-        "edge2Points": 160,
-        "edge2Reverse": true
+        "edge1Reverse": true
       },
       "id": 4357,
       "class": "heronarts.lx.structure.JsonFixture",
@@ -5616,7 +5692,7 @@
         "modulationsExpanded": true
       },
       "parameters": {
-        "label": "Chain 93,90,67",
+        "label": "Chain 93,90",
         "x": 0.0,
         "y": 0.0,
         "z": 0.0,
@@ -5634,7 +5710,48 @@
         "mute": false,
         "solo": false,
         "tags": "",
-        "fixtureType": "TE/edgeChain/Chain_93-90-67"
+        "fixtureType": "TE/edgeChain/Chain_93-90"
+      },
+      "children": {}
+    },
+    {
+      "jsonFixtureType": "TE/edgeChain/Chain_90-67",
+      "jsonParameters": {
+        "host": "10.7.19.110",
+        "output": 1,
+        "artnetSequence": false,
+        "onCar": true,
+        "hasOutput": true,
+        "edge1Points": 160,
+        "edge1Reverse": true
+      },
+      "id": 717675,
+      "class": "heronarts.lx.structure.JsonFixture",
+      "internal": {
+        "modulationColor": 0,
+        "modulationControlsExpanded": true,
+        "modulationsExpanded": true
+      },
+      "parameters": {
+        "label": "Chain 90,67",
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "yaw": 0.0,
+        "pitch": 0.0,
+        "roll": 0.0,
+        "scale": 1.0,
+        "hasCustomPointSize": false,
+        "pointSize": 5.0,
+        "selected": false,
+        "deactivate": false,
+        "enabled": true,
+        "brightness": 1.0,
+        "identify": false,
+        "mute": false,
+        "solo": false,
+        "tags": "",
+        "fixtureType": "TE/edgeChain/Chain_90-67"
       },
       "children": {}
     },

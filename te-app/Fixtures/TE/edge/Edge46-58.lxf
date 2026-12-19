@@ -17,7 +17,7 @@
     "onCar": { default: true, type: "boolean", label: "On Car", description: "True = Locate panel to its position on the car, False = Locate to origin" },
 
     /* Option to disable output, such as when outputs are configured in a parent fixture */
-    "hasOutput": { default: true, type: "boolean", label: "Has Output", description: "Whether built-in output is enabled" }
+    "hasOutput": { default: false, type: "boolean", label: "Has Output", description: "Whether built-in output is enabled" }
   },
   
   transforms: [

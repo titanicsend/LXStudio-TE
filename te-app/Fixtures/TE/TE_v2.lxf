@@ -124,7 +124,11 @@
       "artnetSequence": "$artnetSequence"
     },
     {
-      "type": "edgeChain/Chain_36-43_57-36-37",
+      "type": "edgeChain/Chain_36-43-120",
+      "artnetSequence": "$artnetSequence"
+    },
+    {
+      "type": "edgeChain/Chain_57-36-37",
       "artnetSequence": "$artnetSequence"
     },
     {
@@ -132,7 +136,11 @@
       "artnetSequence": "$artnetSequence"
     },
     {
-      "type": "edgeChain/Chain_56-36-123-46-45",
+      "type": "edgeChain/Chain_123-56-36-123-46",
+      "artnetSequence": "$artnetSequence"
+    },
+    {
+      "type": "edgeChain/Chain_46-45",
       "artnetSequence": "$artnetSequence"
     },
     {
@@ -164,10 +172,6 @@
       "artnetSequence": "$artnetSequence"
     },
     {
-      "type": "edgeChain/Chain_120-43",
-      "artnetSequence": "$artnetSequence"
-    },
-    {
       "type": "edgeChain/Chain_123-50-44-47",
       "artnetSequence": "$artnetSequence"
     },
@@ -180,7 +184,11 @@
       "artnetSequence": "$artnetSequence"
     },
     {
-      "type": "edgeChain/Chain_58-46-56-58",
+      "type": "edgeChain/Chain_56-46",
+      "artnetSequence": "$artnetSequence"
+    },
+    {
+      "type": "edgeChain/Chain_58-46_56-58",
       "artnetSequence": "$artnetSequence"
     },
     {
@@ -216,11 +224,11 @@
       "artnetSequence": "$artnetSequence"
     },
     {
-      "type": "edgeChain/Chain_55-122-58-55",
+      "type": "edgeChain/Chain_58-55-122-58",
       "artnetSequence": "$artnetSequence"
     },
     {
-      "type": "edgeChain/Chain_123-56-57-58",
+      "type": "edgeChain/Chain_56-57-58",
       "artnetSequence": "$artnetSequence"
     },
     {
@@ -240,7 +248,11 @@
       "artnetSequence": "$artnetSequence"
     },
     {
-      "type": "edgeChain/Chain_93-90-67",
+      "type": "edgeChain/Chain_93-90",
+      "artnetSequence": "$artnetSequence"
+    },
+    {
+      "type": "edgeChain/Chain_90-67",
       "artnetSequence": "$artnetSequence"
     },
     {

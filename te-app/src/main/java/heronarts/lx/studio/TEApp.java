@@ -123,6 +123,7 @@ import titanicsend.pattern.cnk.DotPolka;
 import titanicsend.pattern.glengine.GLEngine;
 import titanicsend.pattern.glengine.ShaderPatternClassFactory;
 import titanicsend.pattern.glengine.ShaderPrecompiler;
+import titanicsend.pattern.holiday.ChristmasLights;
 import titanicsend.pattern.jeff.ArtStandards;
 import titanicsend.pattern.jeff.BasicRainbowPattern;
 import titanicsend.pattern.jeff.BassReactive;
@@ -414,6 +415,7 @@ public class TEApp extends LXStudio {
       lx.registry.addPattern(TriangleInfinityRadialWaveform.class);
       lx.registry.addPattern(SketchDemo.class);
       lx.registry.addPattern(SketchStem.class);
+      lx.registry.addPattern(ChristmasLights.class);
 
       // Examples for teaching and on-boarding developers
       lx.registry.addPattern(BasicRainbowPattern.class);

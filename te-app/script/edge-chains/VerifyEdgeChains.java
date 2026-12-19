@@ -59,14 +59,17 @@ public class VerifyEdgeChains {
     }
     if (model.tags.contains("edgeChain")) {
       int offset = 0;
-      require(fixture.outputDefinitions.size() == fixture.children.size(), "Missing chain output");
+      boolean hasOutput = parameter((JsonFixture) fixture, "hasOutput").booleanParameter.isOn();
+      require(fixture.outputDefinitions.size() == (hasOutput ? fixture.children.size() : 0), "Incorrect chain output count");
       int port = parameter((JsonFixture) fixture, "output").intParameter.getValuei();
       for (int i = 0; i < fixture.children.size(); ++i) {
         JsonFixture child = (JsonFixture) fixture.children.get(i);
-        LXFixture.OutputDefinition output = fixture.outputDefinitions.get(i);
         require(parameter(child, "ledOffset").intParameter.getValuei() == offset, "Child offset mismatch");
-        require(output.universe == port * 10 + offset * 3 / 510 && output.channel == offset * 3 % 510,
-            "Output must start immediately after the preceding edge");
+        if (hasOutput) {
+          LXFixture.OutputDefinition output = fixture.outputDefinitions.get(i);
+          require(output.universe == port * 10 + offset * 3 / 510 && output.channel == offset * 3 % 510,
+              "Output must start immediately after the preceding edge");
+        }
         offset += parameter(child, "points").intParameter.getValuei();
       }
     }
@@ -137,7 +140,7 @@ public class VerifyEdgeChains {
       require(oldOutputs.equals(outputs(lx.structure.fixtures)), "LXM output routing changed");
       require(totalPoints == lx.getModel().size, "LXM point count changed");
       long chains = lx.structure.fixtures.stream().filter(f -> f.toModel().tags.contains("edgeChain")).count();
-      require(chains == 81, "Expected 81 chains, got " + chains);
+      require(chains == 84, "Expected 84 chains, got " + chains);
 
       JsonFixture chain = new JsonFixture(lx, "TE/edgeChain/Chain_121-31-33-30-118");
       JsonFixture child = (JsonFixture) chain.children.get(1);
@@ -162,7 +165,7 @@ public class VerifyEdgeChains {
       require(chain.outputDefinitions.isEmpty(), "Chain output not disabled");
       for (LXFixture f : chain.children) require(f.outputDefinitions.isEmpty(), "Output not disabled");
       chain.dispose();
-      System.out.println("PASS: 205 edges, 81 chains; matching geometry, edge metadata, routing and total points in both v2 files; editable chain controls.");
+      System.out.println("PASS: 205 edges, 84 chains; matching geometry, edge metadata, routing and total points in both v2 files; editable chain controls.");
     } finally {
       lx.dispose();
     }

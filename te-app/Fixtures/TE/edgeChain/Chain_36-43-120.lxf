@@ -1,11 +1,11 @@
 {
-  "label": "Chain 93,90,67",
+  "label": "Chain 36,43,120",
   "tags": [
     "edgeChain"
   ],
   "parameters": {
     "host": {
-      "default": "10.7.9.10",
+      "default": "10.7.6.122",
       "type": "string",
       "label": "Host",
       "description": "Shared controller address"
@@ -37,35 +37,35 @@
       "description": "Enable built-in edge outputs"
     },
     "edge1Points": {
-      "default": 166,
+      "default": 131,
       "type": "int",
-      "label": "90-93 points",
-      "description": "points for edge 90-93",
+      "label": "36-43 points",
+      "description": "points for edge 36-43",
       "min": 1
     },
     "edge1Reverse": {
-      "default": true,
+      "default": false,
       "type": "boolean",
-      "label": "90-93 reverse",
-      "description": "reverse for edge 90-93"
+      "label": "36-43 reverse",
+      "description": "reverse for edge 36-43"
     },
     "edge2Points": {
-      "default": 160,
+      "default": 93,
       "type": "int",
-      "label": "67-90 points",
-      "description": "points for edge 67-90",
+      "label": "43-120 points",
+      "description": "points for edge 43-120",
       "min": 1
     },
     "edge2Reverse": {
-      "default": true,
+      "default": false,
       "type": "boolean",
-      "label": "67-90 reverse",
-      "description": "reverse for edge 67-90"
+      "label": "43-120 reverse",
+      "description": "reverse for edge 43-120"
     }
   },
   "components": [
     {
-      "type": "TE/edge/Edge90-93",
+      "type": "TE/edge/Edge36-43",
       "host": "$host",
       "artnetSequence": "$artnetSequence",
       "onCar": "$onCar",
@@ -75,7 +75,7 @@
       "hasOutput": false
     },
     {
-      "type": "TE/edge/Edge67-90",
+      "type": "TE/edge/Edge43-120",
       "host": "$host",
       "artnetSequence": "$artnetSequence",
       "onCar": "$onCar",
