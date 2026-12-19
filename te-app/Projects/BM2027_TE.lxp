@@ -1,6 +1,6 @@
 {
   "version": "1.1.1-TE.5.GPU-SNAPSHOT",
-  "timestamp": 1797644965808,
+  "timestamp": 1797645647287,
   "model": {
     "id": 2,
     "class": "heronarts.lx.structure.LXStructure",
@@ -4763,7 +4763,7 @@
       {
         "jsonFixtureType": "TE/edgeChain/Chain_121-39-101-44",
         "jsonParameters": {
-          "host": "10.7.8.112",
+          "host": "10.7.18.112",
           "output": 1,
           "artnetSequence": false,
           "onCar": true,
@@ -52797,7 +52797,7 @@
         "animation": false,
         "camera": {
           "active": false,
-          "radius": 597.536918739542,
+          "radius": 600.5607443546734,
           "theta": 5.596690624952316,
           "phi": -10.104544728295878,
           "x": -37.51195030368399,
