@@ -1,0 +1,143 @@
+{
+  "label": "Chain 96,52,58,96",
+  "tags": [
+    "edgeChain"
+  ],
+  "parameters": {
+    "host": {
+      "default": "10.7.13.110",
+      "type": "string",
+      "label": "Host",
+      "description": "Shared controller address"
+    },
+    "output": {
+      "default": 1,
+      "type": "int",
+      "label": "Output",
+      "description": "Shared controller output",
+      "min": 1,
+      "max": 4
+    },
+    "artnetSequence": {
+      "default": false,
+      "type": "boolean",
+      "label": "ArtNet Sequence",
+      "description": "Enable ArtNet sequence packets"
+    },
+    "onCar": {
+      "default": true,
+      "type": "boolean",
+      "label": "On Car",
+      "description": "Locate edges on the car"
+    },
+    "hasOutput": {
+      "default": true,
+      "type": "boolean",
+      "label": "Has Output",
+      "description": "Enable built-in edge outputs"
+    },
+    "edge1Points": {
+      "default": 113,
+      "type": "int",
+      "label": "52-96 points",
+      "description": "points for edge 52-96",
+      "min": 1
+    },
+    "edge1Reverse": {
+      "default": true,
+      "type": "boolean",
+      "label": "52-96 reverse",
+      "description": "reverse for edge 52-96"
+    },
+    "edge2Points": {
+      "default": 135,
+      "type": "int",
+      "label": "52-58 points",
+      "description": "points for edge 52-58",
+      "min": 1
+    },
+    "edge2Reverse": {
+      "default": false,
+      "type": "boolean",
+      "label": "52-58 reverse",
+      "description": "reverse for edge 52-58"
+    },
+    "edge3Points": {
+      "default": 90,
+      "type": "int",
+      "label": "58-96 points",
+      "description": "points for edge 58-96",
+      "min": 1
+    },
+    "edge3Reverse": {
+      "default": false,
+      "type": "boolean",
+      "label": "58-96 reverse",
+      "description": "reverse for edge 58-96"
+    }
+  },
+  "components": [
+    {
+      "type": "TE/edge/Edge52-96",
+      "host": "$host",
+      "artnetSequence": "$artnetSequence",
+      "onCar": "$onCar",
+      "points": "$edge1Points",
+      "reverse": "$edge1Reverse",
+      "ledOffset": "0",
+      "hasOutput": false
+    },
+    {
+      "type": "TE/edge/Edge52-58",
+      "host": "$host",
+      "artnetSequence": "$artnetSequence",
+      "onCar": "$onCar",
+      "points": "$edge2Points",
+      "reverse": "$edge2Reverse",
+      "ledOffset": "0+$edge1Points",
+      "hasOutput": false
+    },
+    {
+      "type": "TE/edge/Edge58-96",
+      "host": "$host",
+      "artnetSequence": "$artnetSequence",
+      "onCar": "$onCar",
+      "points": "$edge3Points",
+      "reverse": "$edge3Reverse",
+      "ledOffset": "0+$edge1Points+$edge2Points",
+      "hasOutput": false
+    }
+  ],
+  "outputs": [
+    {
+      "enabled": "$hasOutput",
+      "host": "$host",
+      "universe": "$output*10+(((0)*3)/510)",
+      "channel": "((0)*3)%510",
+      "protocol": "artnet",
+      "sequenceEnabled": "$artnetSequence",
+      "reverse": "$edge1Reverse",
+      "componentIndex": 0
+    },
+    {
+      "enabled": "$hasOutput",
+      "host": "$host",
+      "universe": "$output*10+(((0+$edge1Points)*3)/510)",
+      "channel": "((0+$edge1Points)*3)%510",
+      "protocol": "artnet",
+      "sequenceEnabled": "$artnetSequence",
+      "reverse": "$edge2Reverse",
+      "componentIndex": 1
+    },
+    {
+      "enabled": "$hasOutput",
+      "host": "$host",
+      "universe": "$output*10+(((0+$edge1Points+$edge2Points)*3)/510)",
+      "channel": "((0+$edge1Points+$edge2Points)*3)%510",
+      "protocol": "artnet",
+      "sequenceEnabled": "$artnetSequence",
+      "reverse": "$edge3Reverse",
+      "componentIndex": 2
+    }
+  ]
+}
