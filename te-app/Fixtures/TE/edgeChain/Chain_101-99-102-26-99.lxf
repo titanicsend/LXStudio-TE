@@ -5,13 +5,13 @@
   ],
   "parameters": {
     "host": {
-      "default": "10.7.101.12",
+      "default": "10.7.19.114",
       "type": "string",
       "label": "Host",
       "description": "Shared controller address"
     },
     "output": {
-      "default": 1,
+      "default": 2,
       "type": "int",
       "label": "Output",
       "description": "Shared controller output",

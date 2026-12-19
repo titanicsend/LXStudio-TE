@@ -1,11 +1,11 @@
 {
-  "label": "Chain 55,122,58,55",
+  "label": "Chain 123,56,36,123,46",
   "tags": [
     "edgeChain"
   ],
   "parameters": {
     "host": {
-      "default": "10.7.6.125",
+      "default": "10.7.100.8",
       "type": "string",
       "label": "Host",
       "description": "Shared controller address"
@@ -37,48 +37,61 @@
       "description": "Enable built-in edge outputs"
     },
     "edge1Points": {
-      "default": 113,
+      "default": 84,
       "type": "int",
-      "label": "55-122 points",
-      "description": "points for edge 55-122",
+      "label": "56-123 points",
+      "description": "points for edge 56-123",
       "min": 1
     },
     "edge1Reverse": {
-      "default": false,
+      "default": true,
       "type": "boolean",
-      "label": "55-122 reverse",
-      "description": "reverse for edge 55-122"
+      "label": "56-123 reverse",
+      "description": "reverse for edge 56-123"
     },
     "edge2Points": {
-      "default": 214,
+      "default": 60,
       "type": "int",
-      "label": "58-122 points",
-      "description": "points for edge 58-122",
+      "label": "36-56 points",
+      "description": "points for edge 36-56",
       "min": 1
     },
     "edge2Reverse": {
       "default": true,
       "type": "boolean",
-      "label": "58-122 reverse",
-      "description": "reverse for edge 58-122"
+      "label": "36-56 reverse",
+      "description": "reverse for edge 36-56"
     },
     "edge3Points": {
-      "default": 128,
+      "default": 51,
       "type": "int",
-      "label": "55-58 points",
-      "description": "points for edge 55-58",
+      "label": "36-123 points",
+      "description": "points for edge 36-123",
       "min": 1
     },
     "edge3Reverse": {
+      "default": false,
+      "type": "boolean",
+      "label": "36-123 reverse",
+      "description": "reverse for edge 36-123"
+    },
+    "edge4Points": {
+      "default": 145,
+      "type": "int",
+      "label": "46-123 points",
+      "description": "points for edge 46-123",
+      "min": 1
+    },
+    "edge4Reverse": {
       "default": true,
       "type": "boolean",
-      "label": "55-58 reverse",
-      "description": "reverse for edge 55-58"
+      "label": "46-123 reverse",
+      "description": "reverse for edge 46-123"
     }
   },
   "components": [
     {
-      "type": "TE/edge/Edge55-122",
+      "type": "TE/edge/Edge56-123",
       "host": "$host",
       "artnetSequence": "$artnetSequence",
       "onCar": "$onCar",
@@ -88,7 +101,7 @@
       "hasOutput": false
     },
     {
-      "type": "TE/edge/Edge58-122",
+      "type": "TE/edge/Edge36-56",
       "host": "$host",
       "artnetSequence": "$artnetSequence",
       "onCar": "$onCar",
@@ -98,13 +111,23 @@
       "hasOutput": false
     },
     {
-      "type": "TE/edge/Edge55-58",
+      "type": "TE/edge/Edge36-123",
       "host": "$host",
       "artnetSequence": "$artnetSequence",
       "onCar": "$onCar",
       "points": "$edge3Points",
       "reverse": "$edge3Reverse",
       "ledOffset": "0+$edge1Points+$edge2Points",
+      "hasOutput": false
+    },
+    {
+      "type": "TE/edge/Edge46-123",
+      "host": "$host",
+      "artnetSequence": "$artnetSequence",
+      "onCar": "$onCar",
+      "points": "$edge4Points",
+      "reverse": "$edge4Reverse",
+      "ledOffset": "0+$edge1Points+$edge2Points+$edge3Points",
       "hasOutput": false
     }
   ],
@@ -138,6 +161,16 @@
       "sequenceEnabled": "$artnetSequence",
       "reverse": "$edge3Reverse",
       "componentIndex": 2
+    },
+    {
+      "enabled": "$hasOutput",
+      "host": "$host",
+      "universe": "$output*10+(((0+$edge1Points+$edge2Points+$edge3Points)*3)/510)",
+      "channel": "((0+$edge1Points+$edge2Points+$edge3Points)*3)%510",
+      "protocol": "artnet",
+      "sequenceEnabled": "$artnetSequence",
+      "reverse": "$edge4Reverse",
+      "componentIndex": 3
     }
   ]
 }

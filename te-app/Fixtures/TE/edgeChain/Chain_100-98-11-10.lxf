@@ -31,7 +31,7 @@
       "description": "Locate edges on the car"
     },
     "hasOutput": {
-      "default": true,
+      "default": false,
       "type": "boolean",
       "label": "Has Output",
       "description": "Enable built-in edge outputs"

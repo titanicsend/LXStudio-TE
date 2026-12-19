@@ -5,7 +5,7 @@
   ],
   "parameters": {
     "host": {
-      "default": "10.7.6.114",
+      "default": "10.7.19.113",
       "type": "string",
       "label": "Host",
       "description": "Shared controller address"
