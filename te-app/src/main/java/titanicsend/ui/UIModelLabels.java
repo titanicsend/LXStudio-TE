@@ -17,6 +17,7 @@
  */
 package titanicsend.ui;
 
+import heronarts.glx.BGFXEngine;
 import heronarts.glx.GLX;
 import heronarts.glx.View;
 import heronarts.glx.ui.UI;
@@ -34,7 +35,7 @@ import titanicsend.model.TEVertex;
 import titanicsend.ui.text3d.Label;
 import titanicsend.ui.text3d.TextManager3d;
 
-public class UIModelLabels extends UI3dComponent {
+public class UIModelLabels extends UI3dComponent implements BGFXEngine.Resource {
   private final TEVirtualOverlays virtualOverlays;
   private final GLX glx;
   private TextManager3d textManager = null;
@@ -99,10 +100,14 @@ public class UIModelLabels extends UI3dComponent {
     for (Label l : panelLabels) {
       l.dispose();
     }
+    for (Label l : edgeLabels) {
+      l.dispose();
+    }
     for (Label l : vertexLabels) {
       l.dispose();
     }
     panelLabels.clear();
+    edgeLabels.clear();
     vertexLabels.clear();
   }
 
@@ -220,7 +225,11 @@ public class UIModelLabels extends UI3dComponent {
 
   @Override
   public void dispose() {
-    super.dispose();
+    if (!this.glx.bgfxThreadDispose(this)) {
+      return;
+    }
     clear();
+    this.textManager.dispose();
+    super.dispose();
   }
 }

@@ -24,13 +24,22 @@ public class TextManager3d {
    * @param fontPath relative (from project root) path to .font3d file
    */
   public TextManager3d(GLX glx, String fontPath) {
-    renderer = new TextRenderer3d(glx, fontPath);
+    this(new TextRenderer3d(glx, fontPath));
+  }
+
+  TextManager3d(TextRenderer3d renderer) {
+    this.renderer = renderer;
   }
 
   public Label labelMaker(String text, Vector3f pos, Vector3f rot) {
     Label l = new Label(text, pos, rot, fontForeground, fontBackground);
-    renderer.buildRenderBuffers(this, l);
-    return l;
+    try {
+      renderer.buildRenderBuffers(this, l);
+      return l;
+    } catch (RuntimeException | Error x) {
+      l.dispose();
+      throw x;
+    }
   }
 
   public float getFontScale() {
