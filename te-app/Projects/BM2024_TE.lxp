@@ -5856,17 +5856,15 @@
         "children": {}
       },
       {
-        "jsonFixtureType": "TE/edgeChain/Chain_93-90-67",
+        "jsonFixtureType": "TE/edgeChain/Chain_93-90",
         "jsonParameters": {
           "host": "10.7.9.10",
-          "output": 1,
+          "output": 3,
           "artnetSequence": false,
           "onCar": true,
           "hasOutput": true,
           "edge1Points": 166,
-          "edge1Reverse": true,
-          "edge2Points": 160,
-          "edge2Reverse": true
+          "edge1Reverse": true
         },
         "id": 4357,
         "class": "heronarts.lx.structure.JsonFixture",
@@ -5876,7 +5874,7 @@
           "modulationsExpanded": true
         },
         "parameters": {
-          "label": "Chain 93,90,67",
+          "label": "Chain 93,90",
           "x": 0.0,
           "y": 0.0,
           "z": 0.0,
@@ -5894,7 +5892,48 @@
           "mute": false,
           "solo": false,
           "tags": "",
-          "fixtureType": "TE/edgeChain/Chain_93-90-67"
+          "fixtureType": "TE/edgeChain/Chain_93-90"
+        },
+        "children": {}
+      },
+      {
+        "jsonFixtureType": "TE/edgeChain/Chain_90-67",
+        "jsonParameters": {
+          "host": "10.7.19.110",
+          "output": 1,
+          "artnetSequence": false,
+          "onCar": true,
+          "hasOutput": true,
+          "edge1Points": 160,
+          "edge1Reverse": true
+        },
+        "id": 717675,
+        "class": "heronarts.lx.structure.JsonFixture",
+        "internal": {
+          "modulationColor": 0,
+          "modulationControlsExpanded": true,
+          "modulationsExpanded": true
+        },
+        "parameters": {
+          "label": "Chain 90,67",
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "yaw": 0.0,
+          "pitch": 0.0,
+          "roll": 0.0,
+          "scale": 1.0,
+          "hasCustomPointSize": false,
+          "pointSize": 5.0,
+          "selected": false,
+          "deactivate": false,
+          "enabled": true,
+          "brightness": 1.0,
+          "identify": false,
+          "mute": false,
+          "solo": false,
+          "tags": "",
+          "fixtureType": "TE/edgeChain/Chain_90-67"
         },
         "children": {}
       },

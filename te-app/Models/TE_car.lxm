@@ -7980,9 +7980,9 @@
       "jsonFixtureType": "TE/edge/Edge67-90",
       "jsonParameters": {
         "points": 160,
-        "host": "10.7.9.10",
+        "host": "10.7.19.110",
         "output": 1,
-        "ledOffset": 166,
+        "ledOffset": 0,
         "artnetSequence": false,
         "reverse": true,
         "xOffset": 4.41436767578125,
@@ -10088,7 +10088,7 @@
       "jsonParameters": {
         "points": 166,
         "host": "10.7.9.10",
-        "output": 1,
+        "output": 3,
         "ledOffset": 0,
         "artnetSequence": false,
         "reverse": true,

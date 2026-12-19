@@ -1,11 +1,11 @@
 {
-  "label": "Chain 93,90,67",
+  "label": "Chain 90,67",
   "tags": [
     "edgeChain"
   ],
   "parameters": {
     "host": {
-      "default": "10.7.9.10",
+      "default": "10.7.19.110",
       "type": "string",
       "label": "Host",
       "description": "Shared controller address"
@@ -37,26 +37,13 @@
       "description": "Enable built-in edge outputs"
     },
     "edge1Points": {
-      "default": 166,
-      "type": "int",
-      "label": "90-93 points",
-      "description": "points for edge 90-93",
-      "min": 1
-    },
-    "edge1Reverse": {
-      "default": true,
-      "type": "boolean",
-      "label": "90-93 reverse",
-      "description": "reverse for edge 90-93"
-    },
-    "edge2Points": {
       "default": 160,
       "type": "int",
       "label": "67-90 points",
       "description": "points for edge 67-90",
       "min": 1
     },
-    "edge2Reverse": {
+    "edge1Reverse": {
       "default": true,
       "type": "boolean",
       "label": "67-90 reverse",
@@ -65,23 +52,13 @@
   },
   "components": [
     {
-      "type": "TE/edge/Edge90-93",
+      "type": "TE/edge/Edge67-90",
       "host": "$host",
       "artnetSequence": "$artnetSequence",
       "onCar": "$onCar",
       "points": "$edge1Points",
       "reverse": "$edge1Reverse",
       "ledOffset": "0",
-      "hasOutput": false
-    },
-    {
-      "type": "TE/edge/Edge67-90",
-      "host": "$host",
-      "artnetSequence": "$artnetSequence",
-      "onCar": "$onCar",
-      "points": "$edge2Points",
-      "reverse": "$edge2Reverse",
-      "ledOffset": "0+$edge1Points",
       "hasOutput": false
     }
   ],
@@ -95,16 +72,6 @@
       "sequenceEnabled": "$artnetSequence",
       "reverse": "$edge1Reverse",
       "componentIndex": 0
-    },
-    {
-      "enabled": "$hasOutput",
-      "host": "$host",
-      "universe": "$output*10+(((0+$edge1Points)*3)/510)",
-      "channel": "((0+$edge1Points)*3)%510",
-      "protocol": "artnet",
-      "sequenceEnabled": "$artnetSequence",
-      "reverse": "$edge2Reverse",
-      "componentIndex": 1
     }
   ]
 }
