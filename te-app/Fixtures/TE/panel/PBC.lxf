@@ -61,30 +61,31 @@
 
     { type: "panelRow", row: "0", offset: "0", numPoints: "48" },
     { type: "panelRow", row: "1", offset: "0", numPoints: "47" },
-    { type: "panelRow", row: "2", offset: "0", numPoints: "44" },
-    { type: "panelRow", row: "3", offset: "1", numPoints: "42" },
+    { type: "panelRow", row: "2", offset: "0", numPoints: "45" },
+    { type: "panelRow", row: "3", offset: "1", numPoints: "43" },
     { type: "panelRow", row: "4", offset: "1", numPoints: "40" },
-    { type: "panelRow", row: "5", offset: "1", numPoints: "38" },
+    { type: "panelRow", row: "5", offset: "1", numPoints: "39" },
     { type: "panelRow", row: "6", offset: "1", numPoints: "36" },
-    { type: "panelRow", row: "7", offset: "1", numPoints: "34" },
+    { type: "panelRow", row: "7", offset: "1", numPoints: "35" },
     { type: "panelRow", row: "8", offset: "1", numPoints: "33" },
-    { type: "panelRow", row: "9", offset: "1", numPoints: "32" },
+    { type: "panelRow", row: "9", offset: "1", numPoints: "31" },
     { type: "panelRow", row: "10", offset: "1", numPoints: "29" },
-    { type: "panelRow", row: "11", offset: "1", numPoints: "28" },
-    { type: "panelRow", row: "12", offset: "2", numPoints: "24" },
-    { type: "panelRow", row: "13", offset: "2", numPoints: "22" },
+    { type: "panelRow", row: "11", offset: "2", numPoints: "27" },
+    { type: "panelRow", row: "12", offset: "2", numPoints: "25" },
+    { type: "panelRow", row: "13", offset: "2", numPoints: "24" },
     { type: "panelRow", row: "14", offset: "2", numPoints: "21" },
-    { type: "panelRow", row: "15", offset: "2", numPoints: "19" },
+    { type: "panelRow", row: "15", offset: "2", numPoints: "20" },
     { type: "panelRow", row: "16", offset: "2", numPoints: "17" },
-    { type: "panelRow", row: "17", offset: "2", numPoints: "15" },
-    { type: "panelRow", row: "18", offset: "2", numPoints: "13" },
-    { type: "panelRow", row: "19", offset: "2", numPoints: "12" },
-    { type: "panelRow", row: "20", offset: "2", numPoints: "10" },
-    { type: "panelRow", row: "21", offset: "2", numPoints: "8" },
-    { type: "panelRow", row: "22", offset: "3", numPoints: "5" },
-    { type: "panelRow", row: "23", offset: "3", numPoints: "3" },
+    { type: "panelRow", row: "17", offset: "2", numPoints: "16" },
+    { type: "panelRow", row: "18", offset: "2", numPoints: "14" },
+    { type: "panelRow", row: "19", offset: "3", numPoints: "11" },
+    { type: "panelRow", row: "20", offset: "3", numPoints: "9" },
+    { type: "panelRow", row: "21", offset: "3", numPoints: "8" },
+    { type: "panelRow", row: "22", offset: "3", numPoints: "6" },
+    { type: "panelRow", row: "23", offset: "3", numPoints: "4" },
     { type: "panelRow", row: "24", offset: "3", numPoints: "2" },
-    { type: "panelBacking", rows: "24", offset: "3", numPointsLast: "2", numPointsFirst: "48", showBacking: "$showBacking", flipBacking: "$flipBacking" }
+    { type: "panelRow", row: "25", offset: "3", numPoints: "1" },
+    { type: "panelBacking", rows: "25", offset: "3", numPointsLast: "1", numPointsFirst: "48", showBacking: "$showBacking", flipBacking: "$flipBacking" }
   ],
 
   outputs: [
@@ -92,42 +93,43 @@
     { host: "$strand1host", universe: "$strand1output*10", protocol: "artnet", sequenceEnabled: "$artnetSequence",
       segments: [
         { componentIndex: 0, reverse: false },
-        { componentIndex: 1, reverse: true },
+        { componentIndex: 1, reverse: true, padPre: 1 },
         { componentIndex: 2, reverse: false },
         { componentIndex: 3, reverse: true },
-        { componentIndex: 4, reverse: false },
-        { componentIndex: 5, reverse: true, start: 10, num: 28, padPre: 1 }
+        { componentIndex: 4, reverse: false, padPre: 1 },
+        { componentIndex: 5, reverse: true, length: 25 }
       ]
     },
 
     { host: "$strand2host", universe: "$strand2output*10", protocol: "artnet", sequenceEnabled: "$artnetSequence",
       segments: [
-        { componentIndex: 5, reverse: true, num: 10 },
+        { componentIndex: 5, reverse: true, start: 25 },
         { componentIndex: 6, reverse: false },
         { componentIndex: 7, reverse: true, padPre: 1 },
         { componentIndex: 8, reverse: false },
-        { componentIndex: 9, reverse: true },
+        { componentIndex: 9, reverse: true, padPre: 1 },
         { componentIndex: 10, reverse: false },
         { componentIndex: 11, reverse: true },
-        { componentIndex: 12, reverse: false, padPre: 1 },
-        { componentIndex: 13, reverse: true, start: 1, num: 21, padPre: 1 }
+        { componentIndex: 12, reverse: false },
+        { componentIndex: 13, reverse: true, length: 18 }
       ]
     },
 
     { host: "$strand3host", universe: "$strand3output*10", protocol: "artnet", sequenceEnabled: "$artnetSequence",
       segments: [
-        { componentIndex: 13, reverse: true, num: 1 },
+        { componentIndex: 13, reverse: true, start: 18 },
         { componentIndex: 14, reverse: false },
-        { componentIndex: 15, reverse: true, padPre: 1 },
+        { componentIndex: 15, reverse: true },
         { componentIndex: 16, reverse: false },
-        { componentIndex: 17, reverse: true, padPre: 1 },
+        { componentIndex: 17, reverse: true },
         { componentIndex: 18, reverse: false },
-        { componentIndex: 19, reverse: true },
+        { componentIndex: 19, reverse: true, padPre: 1 },
         { componentIndex: 20, reverse: false },
-        { componentIndex: 21, reverse: true, padPre: 1 },
-        { componentIndex: 22, reverse: false, padPre: 1 },
+        { componentIndex: 21, reverse: true },
+        { componentIndex: 22, reverse: false },
         { componentIndex: 23, reverse: true, padPre: 1 },
-        { componentIndex: 24, reverse: false }
+        { componentIndex: 24, reverse: false },
+        { componentIndex: 25, reverse: true }
       ]
     }
   ]
