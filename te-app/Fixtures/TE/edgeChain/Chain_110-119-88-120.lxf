@@ -1,11 +1,11 @@
 {
-  "label": "Chain 86,120,88,86",
+  "label": "Chain 110,119,88,120",
   "tags": [
     "edgeChain"
   ],
   "parameters": {
     "host": {
-      "default": "10.7.17.120",
+      "default": "10.7.17.121",
       "type": "string",
       "label": "Host",
       "description": "Shared controller address"
@@ -37,48 +37,48 @@
       "description": "Enable built-in edge outputs"
     },
     "edge1Points": {
-      "default": 107,
+      "default": 147,
       "type": "int",
-      "label": "86-120 points",
-      "description": "points for edge 86-120",
+      "label": "110-119 points",
+      "description": "points for edge 110-119",
       "min": 1
     },
     "edge1Reverse": {
       "default": false,
       "type": "boolean",
-      "label": "86-120 reverse",
-      "description": "reverse for edge 86-120"
+      "label": "110-119 reverse",
+      "description": "reverse for edge 110-119"
     },
     "edge2Points": {
+      "default": 147,
+      "type": "int",
+      "label": "88-119 points",
+      "description": "points for edge 88-119",
+      "min": 1
+    },
+    "edge2Reverse": {
+      "default": true,
+      "type": "boolean",
+      "label": "88-119 reverse",
+      "description": "reverse for edge 88-119"
+    },
+    "edge3Points": {
       "default": 154,
       "type": "int",
       "label": "88-120 points",
       "description": "points for edge 88-120",
       "min": 1
     },
-    "edge2Reverse": {
-      "default": true,
+    "edge3Reverse": {
+      "default": false,
       "type": "boolean",
       "label": "88-120 reverse",
       "description": "reverse for edge 88-120"
-    },
-    "edge3Points": {
-      "default": 138,
-      "type": "int",
-      "label": "86-88 points",
-      "description": "points for edge 86-88",
-      "min": 1
-    },
-    "edge3Reverse": {
-      "default": true,
-      "type": "boolean",
-      "label": "86-88 reverse",
-      "description": "reverse for edge 86-88"
     }
   },
   "components": [
     {
-      "type": "TE/edge/Edge86-120",
+      "type": "TE/edge/Edge110-119",
       "host": "$host",
       "artnetSequence": "$artnetSequence",
       "onCar": "$onCar",
@@ -88,7 +88,7 @@
       "hasOutput": false
     },
     {
-      "type": "TE/edge/Edge88-120",
+      "type": "TE/edge/Edge88-119",
       "host": "$host",
       "artnetSequence": "$artnetSequence",
       "onCar": "$onCar",
@@ -98,7 +98,7 @@
       "hasOutput": false
     },
     {
-      "type": "TE/edge/Edge86-88",
+      "type": "TE/edge/Edge88-120",
       "host": "$host",
       "artnetSequence": "$artnetSequence",
       "onCar": "$onCar",
