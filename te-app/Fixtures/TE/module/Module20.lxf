@@ -20,11 +20,6 @@
     { type: "TE/edge/Edge112-113" },
 
     /* Panels */
-    { type: "TE/panel/AA" },
-    { type: "TE/panel/AB" },
-    { type: "TE/panel/ASB" },
-    { type: "TE/panel/ASC" },
-    { type: "TE/panel/APB" },
-    { type: "TE/panel/APC" }
+    { type: "TE/panel/ASB" }
   ]
 }

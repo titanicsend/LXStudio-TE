@@ -11,9 +11,6 @@
   components: [
     /* Edges */
     { type: "TE/edge/Edge112-124" },
-    { type: "TE/edge/Edge116-124" },
-
-    /* Panels */
-    { type: "TE/panel/APA" }
+    { type: "TE/edge/Edge116-124" }
   ]
 }

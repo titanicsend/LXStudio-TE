@@ -4,7 +4,7 @@
   tags: [ "FSA", "panel", "Panel", "m10" ],
 
   parameters: {
-    "xOffset": { default: 6.09382963180542, type: "float", description: "Adjust X position within the plane of the panel. Use to fine-tune position after installation" },
+    "xOffset": { default: 7.482972621917725, type: "float", description: "Adjust X position within the plane of the panel. Use to fine-tune position after installation" },
     "yOffset": { default: 6, type: "float", description: "Adjust Y position within the plane of the panel. Use to fine-tune position after installation" },
 
     /* Modify HOST and CONTROLLER OUTPUT default values HERE to assign one of this panel's strands to a
@@ -23,7 +23,7 @@
     "artnetSequence": { default: false, type: "boolean", label: "ArtNet Sequence", description: "Enable ArtNet sequence packets" },
 
     "showBacking": { type: "boolean", default: "true", description: "Whether to display an opaque backing behind the pixels" },
-    "flipBacking": { type: "boolean", default: "true", description: "Inverts the backing to the other side of the panel" },
+    "flipBacking": { type: "boolean", default: "false", description: "Inverts the backing to the other side of the panel" },
 
     /* Debug tools */
     "onCar": { default: true, type: "boolean", label: "On Car", description: "True = Locate panel to its position on the car, False = Locate to origin" }
@@ -35,10 +35,10 @@
     { y: "12.0000", enabled: "$onCar" },
     { z: "0.0000", enabled: "$onCar" },
 
-    /* Rotate to plane of panel */
-    { yaw: "118.6105", enabled: "$onCar" },
-    { roll: "0.0000", enabled: "$onCar" },
-    { pitch: "30.6961", enabled: "$onCar" },
+    /* APA wiring rotated 180 degrees about the car's vertical axis into FSA. */
+    { yaw: "74.7503", enabled: "$onCar" },
+    { roll: "49.4106", enabled: "$onCar" },
+    { pitch: "-128.3167", enabled: "$onCar" },
 
     /* X-Y adjustments within plane of panel */
     { x: "$xOffset" },
@@ -48,65 +48,54 @@
   meta: {
     "panelId": "FSA",
     "v0": "126",
-    "v1": "125",
-    "v2": "89",
+    "v1": "89",
+    "v2": "125",
     "edge1": "89-125",
     "edge2": "89-126",
     "edge3": "125-126",
-    "leadingEdge": "126->125",
+    "leadingEdge": "126->89",
     "module": "10"
   },
 
   components: [
-    /* Looking at the back of panel, starts from LEFT
-       Looking at the front of panel, starts from RIGHT */
+    /* Looking at the back of panel, starts from RIGHT
+       Looking at the front of panel, starts from LEFT */
 
-    { type: "panelRow", row: "0", offset: "0", numPoints: "33" },
-    { type: "panelRow", row: "1", offset: "0", numPoints: "32" },
-    { type: "panelRow", row: "2", offset: "0", numPoints: "32" },
-    { type: "panelRow", row: "3", offset: "0", numPoints: "31" },
-    { type: "panelRow", row: "4", offset: "0", numPoints: "30" },
-    { type: "panelRow", row: "5", offset: "0", numPoints: "29" },
-    { type: "panelRow", row: "6", offset: "0", numPoints: "29" },
-    { type: "panelRow", row: "7", offset: "0", numPoints: "28" },
-    { type: "panelRow", row: "8", offset: "0", numPoints: "27" },
-    { type: "panelRow", row: "9", offset: "0", numPoints: "26" },
-    { type: "panelRow", row: "10", offset: "0", numPoints: "26" },
-    { type: "panelRow", row: "11", offset: "0", numPoints: "25" },
-    { type: "panelRow", row: "12", offset: "0", numPoints: "24" },
-    { type: "panelRow", row: "13", offset: "0", numPoints: "23" },
-    { type: "panelRow", row: "14", offset: "0", numPoints: "23" },
-    { type: "panelRow", row: "15", offset: "0", numPoints: "22" },
-    { type: "panelRow", row: "16", offset: "0", numPoints: "21" },
-    { type: "panelRow", row: "17", offset: "0", numPoints: "20" },
-    { type: "panelRow", row: "18", offset: "0", numPoints: "20" },
-    { type: "panelRow", row: "19", offset: "0", numPoints: "19" },
+    { type: "panelRow", row: "0", offset: "0", numPoints: "46" },
+    { type: "panelRow", row: "1", offset: "0", numPoints: "44" },
+    { type: "panelRow", row: "2", offset: "0", numPoints: "43" },
+    { type: "panelRow", row: "3", offset: "0", numPoints: "42" },
+    { type: "panelRow", row: "4", offset: "0", numPoints: "40" },
+    { type: "panelRow", row: "5", offset: "0", numPoints: "39" },
+    { type: "panelRow", row: "6", offset: "0", numPoints: "37" },
+    { type: "panelRow", row: "7", offset: "0", numPoints: "36" },
+    { type: "panelRow", row: "8", offset: "0", numPoints: "34" },
+    { type: "panelRow", row: "9", offset: "0", numPoints: "33" },
+    { type: "panelRow", row: "10", offset: "0", numPoints: "32" },
+    { type: "panelRow", row: "11", offset: "0", numPoints: "30" },
+    { type: "panelRow", row: "12", offset: "0", numPoints: "29" },
+    { type: "panelRow", row: "13", offset: "0", numPoints: "27" },
+    { type: "panelRow", row: "14", offset: "0", numPoints: "26" },
+    { type: "panelRow", row: "15", offset: "0", numPoints: "25" },
+    { type: "panelRow", row: "16", offset: "-1", numPoints: "23" },
+    { type: "panelRow", row: "17", offset: "-1", numPoints: "23" },
+    { type: "panelRow", row: "18", offset: "-1", numPoints: "22" },
+    { type: "panelRow", row: "19", offset: "-1", numPoints: "20" },
     { type: "panelRow", row: "20", offset: "-1", numPoints: "19" },
     { type: "panelRow", row: "21", offset: "-1", numPoints: "18" },
-    { type: "panelRow", row: "22", offset: "-1", numPoints: "18" },
-    { type: "panelRow", row: "23", offset: "-1", numPoints: "17" },
-    { type: "panelRow", row: "24", offset: "-1", numPoints: "16" },
-    { type: "panelRow", row: "25", offset: "-1", numPoints: "15" },
-    { type: "panelRow", row: "26", offset: "-1", numPoints: "15" },
-    { type: "panelRow", row: "27", offset: "-1", numPoints: "14" },
-    { type: "panelRow", row: "28", offset: "-1", numPoints: "13" },
-    { type: "panelRow", row: "29", offset: "-1", numPoints: "12" },
-    { type: "panelRow", row: "30", offset: "-1", numPoints: "12" },
-    { type: "panelRow", row: "31", offset: "-1", numPoints: "11" },
-    { type: "panelRow", row: "32", offset: "-1", numPoints: "10" },
-    { type: "panelRow", row: "33", offset: "-1", numPoints: "10" },
-    { type: "panelRow", row: "34", offset: "-1", numPoints: "9" },
-    { type: "panelRow", row: "35", offset: "-1", numPoints: "8" },
-    { type: "panelRow", row: "36", offset: "-1", numPoints: "7" },
-    { type: "panelRow", row: "37", offset: "-1", numPoints: "6" },
-    { type: "panelRow", row: "38", offset: "-1", numPoints: "6" },
-    { type: "panelRow", row: "39", offset: "-1", numPoints: "5" },
-    { type: "panelRow", row: "40", offset: "-1", numPoints: "4" },
-    { type: "panelRow", row: "41", offset: "-1", numPoints: "3" },
-    { type: "panelRow", row: "42", offset: "-1", numPoints: "3" },
-    { type: "panelRow", row: "43", offset: "-1", numPoints: "2" },
-    { type: "panelRow", row: "44", offset: "-1", numPoints: "1" },
-    { type: "panelBacking", rows: "44", offset: "-1", numPointsLast: "1", numPointsFirst: "33", showBacking: "$showBacking", flipBacking: "$flipBacking" }
+    { type: "panelRow", row: "22", offset: "-1", numPoints: "16" },
+    { type: "panelRow", row: "23", offset: "-1", numPoints: "15" },
+    { type: "panelRow", row: "24", offset: "-1", numPoints: "13" },
+    { type: "panelRow", row: "25", offset: "-1", numPoints: "12" },
+    { type: "panelRow", row: "26", offset: "-1", numPoints: "10" },
+    { type: "panelRow", row: "27", offset: "-1", numPoints: "9" },
+    { type: "panelRow", row: "28", offset: "-1", numPoints: "8" },
+    { type: "panelRow", row: "29", offset: "-1", numPoints: "6" },
+    { type: "panelRow", row: "30", offset: "-1", numPoints: "5" },
+    { type: "panelRow", row: "31", offset: "-1", numPoints: "3" },
+    { type: "panelRow", row: "32", offset: "-1", numPoints: "2" },
+    { type: "panelRow", row: "33", offset: "-1", numPoints: "1" },
+    { type: "panelBacking", rows: "33", offset: "-1", numPointsLast: "1", numPointsFirst: "46", showBacking: "$showBacking", flipBacking: "$flipBacking" }
   ],
 
   outputs: [
@@ -114,67 +103,57 @@
     { host: "$strand1host", universe: "$strand1output*10", protocol: "artnet", sequenceEnabled: "$artnetSequence",
       segments: [
         { componentIndex: 0, reverse: false },
-        { componentIndex: 1, reverse: true },
+        { componentIndex: 1, reverse: true, padPre: 1 },
         { componentIndex: 2, reverse: false },
         { componentIndex: 3, reverse: true },
         { componentIndex: 4, reverse: false },
-        { componentIndex: 5, reverse: true },
-        { componentIndex: 6, reverse: false },
-        { componentIndex: 7, reverse: true },
-        { componentIndex: 8, reverse: false, length: 6 }
+        { componentIndex: 5, reverse: true, start: 5, num: 34 }
       ]
     },
 
     { host: "$strand2host", universe: "$strand2output*10", protocol: "artnet", sequenceEnabled: "$artnetSequence",
       segments: [
-        { componentIndex: 8, reverse: false, start: 6 },
+        { componentIndex: 5, reverse: true, num: 5 },
+        { componentIndex: 6, reverse: false },
+        { componentIndex: 7, reverse: true },
+        { componentIndex: 8, reverse: false },
         { componentIndex: 9, reverse: true },
         { componentIndex: 10, reverse: false },
-        { componentIndex: 11, reverse: true },
+        { componentIndex: 11, reverse: true, padPre: 1 },
         { componentIndex: 12, reverse: false },
-        { componentIndex: 13, reverse: true },
-        { componentIndex: 14, reverse: false },
-        { componentIndex: 15, reverse: true },
-        { componentIndex: 16, reverse: false },
-        { componentIndex: 17, reverse: true },
-        { componentIndex: 18, reverse: false, length: 19 }
+        { componentIndex: 13, reverse: true, start: 15, num: 12, padPre: 1 }
       ]
     },
 
     { host: "$strand3host", universe: "$strand3output*10", protocol: "artnet", sequenceEnabled: "$artnetSequence",
       segments: [
-        { componentIndex: 18, reverse: false, start: 19 },
-        { componentIndex: 19, reverse: true },
+        { componentIndex: 13, reverse: true, num: 15 },
+        { componentIndex: 14, reverse: false },
+        { componentIndex: 15, reverse: true },
+        { componentIndex: 16, reverse: false },
+        { componentIndex: 17, reverse: true },
+        { componentIndex: 18, reverse: false },
+        { componentIndex: 19, reverse: true, padPre: 1 },
         { componentIndex: 20, reverse: false },
         { componentIndex: 21, reverse: true },
         { componentIndex: 22, reverse: false },
         { componentIndex: 23, reverse: true },
         { componentIndex: 24, reverse: false },
         { componentIndex: 25, reverse: true },
-        { componentIndex: 26, reverse: false },
-        { componentIndex: 27, reverse: true },
-        { componentIndex: 28, reverse: false },
-        { componentIndex: 29, reverse: true },
-        { componentIndex: 30, reverse: false },
-        { componentIndex: 31, reverse: true },
-        { componentIndex: 32, reverse: false },
-        { componentIndex: 33, reverse: true },
-        { componentIndex: 34, reverse: false },
-        { componentIndex: 35, reverse: true },
-        { componentIndex: 36, reverse: false },
-        { componentIndex: 37, reverse: true }
+        { componentIndex: 26, reverse: false, num: 2 }
       ]
     },
 
     { host: "$strand4host", universe: "$strand4output*10", protocol: "artnet", sequenceEnabled: "$artnetSequence",
       segments: [
-        { componentIndex: 38, reverse: false },
-        { componentIndex: 39, reverse: true },
-        { componentIndex: 40, reverse: false },
-        { componentIndex: 41, reverse: true },
-        { componentIndex: 42, reverse: false },
-        { componentIndex: 43, reverse: true },
-        { componentIndex: 44, reverse: false }
+        { componentIndex: 26, reverse: false, start: 2 },
+        { componentIndex: 27, reverse: true },
+        { componentIndex: 28, reverse: false },
+        { componentIndex: 29, reverse: true, padPre: 1 },
+        { componentIndex: 30, reverse: false },
+        { componentIndex: 31, reverse: true, padPre: 1 },
+        { componentIndex: 32, reverse: false },
+        { componentIndex: 33, reverse: true }
       ]
     }
   ]
