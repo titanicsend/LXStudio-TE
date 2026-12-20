@@ -187,7 +187,7 @@
       {
         "jsonFixtureType": "TE/panel/FSA",
         "jsonParameters": {
-          "xOffset": 6.09382963180542,
+          "xOffset": 7.482972621917725,
           "yOffset": 6.0,
           "strand1host": "10.7.10.14",
           "strand1output": 1,
@@ -199,7 +199,7 @@
           "strand4output": 4,
           "artnetSequence": false,
           "showBacking": true,
-          "flipBacking": true,
+          "flipBacking": false,
           "onCar": true
         },
         "id": 297,
