@@ -10,18 +10,7 @@
 
   components: [
     /* Edges */
-    { type: "TE/edge/Edge52-58" },
-    { type: "TE/edge/Edge52-75" },
-    { type: "TE/edge/Edge52-92" },
-    { type: "TE/edge/Edge52-96" },
-    { type: "TE/edge/Edge58-96" },
-    { type: "TE/edge/Edge73-75" },
-    { type: "TE/edge/Edge73-92" },
-    { type: "TE/edge/Edge75-92" },
-    { type: "TE/edge/Edge75-96" },
 
     /* Panels */
-    { type: "TE/panel/PAD" },
-    { type: "TE/panel/PBE" }
   ]
 }

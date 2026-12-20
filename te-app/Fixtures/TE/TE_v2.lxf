@@ -20,19 +20,11 @@
   },
   "components": [
     {
-      "type": "edgeChain/Chain_83-85-12-9",
+      "type": "edgeChain/Chain_112-124-116",
       "artnetSequence": "$artnetSequence"
     },
     {
-      "type": "edgeChain/Chain_83-9-114-116-112",
-      "artnetSequence": "$artnetSequence"
-    },
-    {
-      "type": "edgeChain/Chain_112-124-116-9",
-      "artnetSequence": "$artnetSequence"
-    },
-    {
-      "type": "edgeChain/Chain_100-98-11-10",
+      "type": "edgeChain/Chain_100-98-11",
       "artnetSequence": "$artnetSequence"
     },
     {
@@ -41,22 +33,6 @@
     },
     {
       "type": "edgeChain/Chain_113-115-100-11",
-      "artnetSequence": "$artnetSequence"
-    },
-    {
-      "type": "edgeChain/Chain_112-114-83-12",
-      "artnetSequence": "$artnetSequence"
-    },
-    {
-      "type": "edgeChain/Chain_27-110-25-27",
-      "artnetSequence": "$artnetSequence"
-    },
-    {
-      "type": "edgeChain/Chain_114-25-83",
-      "artnetSequence": "$artnetSequence"
-    },
-    {
-      "type": "edgeChain/Chain_86-84-88-25-84",
       "artnetSequence": "$artnetSequence"
     },
     {
@@ -73,10 +49,6 @@
     },
     {
       "type": "edgeChain/Chain_112-109-27",
-      "artnetSequence": "$artnetSequence"
-    },
-    {
-      "type": "edgeChain/Chain_112-27-114",
       "artnetSequence": "$artnetSequence"
     },
     {
@@ -160,14 +132,6 @@
       "artnetSequence": "$artnetSequence"
     },
     {
-      "type": "edgeChain/Chain_43-57",
-      "artnetSequence": "$artnetSequence"
-    },
-    {
-      "type": "edgeChain/Chain_43-86-57",
-      "artnetSequence": "$artnetSequence"
-    },
-    {
       "type": "edgeChain/Chain_123-50-44-47",
       "artnetSequence": "$artnetSequence"
     },
@@ -184,7 +148,7 @@
       "artnetSequence": "$artnetSequence"
     },
     {
-      "type": "edgeChain/Chain_58-46_56-58",
+      "type": "edgeChain/Chain_58-46",
       "artnetSequence": "$artnetSequence"
     },
     {
@@ -216,19 +180,7 @@
       "artnetSequence": "$artnetSequence"
     },
     {
-      "type": "edgeChain/Chain_96-52-58-96",
-      "artnetSequence": "$artnetSequence"
-    },
-    {
-      "type": "edgeChain/Chain_92-52-75-96",
-      "artnetSequence": "$artnetSequence"
-    },
-    {
       "type": "edgeChain/Chain_58-55-122-58",
-      "artnetSequence": "$artnetSequence"
-    },
-    {
-      "type": "edgeChain/Chain_56-57-58",
       "artnetSequence": "$artnetSequence"
     },
     {
@@ -272,51 +224,11 @@
       "artnetSequence": "$artnetSequence"
     },
     {
-      "type": "edgeChain/Chain_73-92-75-73",
-      "artnetSequence": "$artnetSequence"
-    },
-    {
       "type": "edgeChain/Chain_89-91-81-73",
       "artnetSequence": "$artnetSequence"
     },
     {
-      "type": "edgeChain/Chain_91-73-128",
-      "artnetSequence": "$artnetSequence"
-    },
-    {
-      "type": "edgeChain/Chain_128-75-97",
-      "artnetSequence": "$artnetSequence"
-    },
-    {
-      "type": "edgeChain/Chain_79-78",
-      "artnetSequence": "$artnetSequence"
-    },
-    {
-      "type": "edgeChain/Chain_97-78-128",
-      "artnetSequence": "$artnetSequence"
-    },
-    {
-      "type": "edgeChain/Chain_129-78",
-      "artnetSequence": "$artnetSequence"
-    },
-    {
-      "type": "edgeChain/Chain_97-80-79",
-      "artnetSequence": "$artnetSequence"
-    },
-    {
-      "type": "edgeChain/Chain_91-128-97-79",
-      "artnetSequence": "$artnetSequence"
-    },
-    {
-      "type": "edgeChain/Chain_80-96_97-96",
-      "artnetSequence": "$artnetSequence"
-    },
-    {
       "type": "edgeChain/Chain_81-82-92-81",
-      "artnetSequence": "$artnetSequence"
-    },
-    {
-      "type": "edgeChain/Chain_83-84-85",
       "artnetSequence": "$artnetSequence"
     },
     {
@@ -325,10 +237,6 @@
     },
     {
       "type": "edgeChain/Chain_91-126-129",
-      "artnetSequence": "$artnetSequence"
-    },
-    {
-      "type": "edgeChain/Chain_128-129-91",
       "artnetSequence": "$artnetSequence"
     },
     {
@@ -558,136 +466,6 @@
     },
     {
       "type": "panel/SUA",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/PAA",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/PAB",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/PBA",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/PAC",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/PAD",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/PBB",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/PBC",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/PBD",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/PCA",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/PCB",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/PCC",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/PBE",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/PDA",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/PDB",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/PDC",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/PEA",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/PEB",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/PEC",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/PED",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/PEE",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/PFA",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/PFB",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/PFC",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/PFD",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/PUF",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/PUA",
       "artnetSequence": "$artnetSequence",
       "showBacking": "$showBacking"
     }

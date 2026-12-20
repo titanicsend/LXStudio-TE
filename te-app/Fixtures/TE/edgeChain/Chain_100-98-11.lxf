@@ -1,5 +1,5 @@
 {
-  "label": "Chain 97,80,79",
+  "label": "Chain 100,98,11",
   "tags": [
     "edgeChain"
   ],
@@ -39,33 +39,33 @@
     "edge1Points": {
       "default": 129,
       "type": "int",
-      "label": "80-97 points",
-      "description": "points for edge 80-97",
+      "label": "98-100 points",
+      "description": "points for edge 98-100",
       "min": 1
     },
     "edge1Reverse": {
       "default": true,
       "type": "boolean",
-      "label": "80-97 reverse",
-      "description": "reverse for edge 80-97"
+      "label": "98-100 reverse",
+      "description": "reverse for edge 98-100"
     },
     "edge2Points": {
       "default": 105,
       "type": "int",
-      "label": "79-80 points",
-      "description": "points for edge 79-80",
+      "label": "11-98 points",
+      "description": "points for edge 11-98",
       "min": 1
     },
     "edge2Reverse": {
       "default": true,
       "type": "boolean",
-      "label": "79-80 reverse",
-      "description": "reverse for edge 79-80"
+      "label": "11-98 reverse",
+      "description": "reverse for edge 11-98"
     }
   },
   "components": [
     {
-      "type": "TE/edge/Edge80-97",
+      "type": "TE/edge/Edge98-100",
       "host": "$host",
       "artnetSequence": "$artnetSequence",
       "onCar": "$onCar",
@@ -75,7 +75,7 @@
       "hasOutput": false
     },
     {
-      "type": "TE/edge/Edge79-80",
+      "type": "TE/edge/Edge11-98",
       "host": "$host",
       "artnetSequence": "$artnetSequence",
       "onCar": "$onCar",

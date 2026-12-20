@@ -1,17 +1,17 @@
 {
-  "label": "Chain 97,78,128",
+  "label": "Chain 58,46",
   "tags": [
     "edgeChain"
   ],
   "parameters": {
     "host": {
-      "default": "10.7.12.110",
+      "default": "10.7.6.112",
       "type": "string",
       "label": "Host",
       "description": "Shared controller address"
     },
     "output": {
-      "default": 3,
+      "default": 1,
       "type": "int",
       "label": "Output",
       "description": "Shared controller output",
@@ -31,57 +31,34 @@
       "description": "Locate edges on the car"
     },
     "hasOutput": {
-      "default": true,
+      "default": false,
       "type": "boolean",
       "label": "Has Output",
       "description": "Enable built-in edge outputs"
     },
     "edge1Points": {
-      "default": 48,
+      "default": 100,
       "type": "int",
-      "label": "78-97 points",
-      "description": "points for edge 78-97",
+      "label": "46-58 points",
+      "description": "points for edge 46-58",
       "min": 1
     },
     "edge1Reverse": {
       "default": true,
       "type": "boolean",
-      "label": "78-97 reverse",
-      "description": "reverse for edge 78-97"
-    },
-    "edge2Points": {
-      "default": 119,
-      "type": "int",
-      "label": "78-128 points",
-      "description": "points for edge 78-128",
-      "min": 1
-    },
-    "edge2Reverse": {
-      "default": false,
-      "type": "boolean",
-      "label": "78-128 reverse",
-      "description": "reverse for edge 78-128"
+      "label": "46-58 reverse",
+      "description": "reverse for edge 46-58"
     }
   },
   "components": [
     {
-      "type": "TE/edge/Edge78-97",
+      "type": "TE/edge/Edge46-58",
       "host": "$host",
       "artnetSequence": "$artnetSequence",
       "onCar": "$onCar",
       "points": "$edge1Points",
       "reverse": "$edge1Reverse",
       "ledOffset": "0",
-      "hasOutput": false
-    },
-    {
-      "type": "TE/edge/Edge78-128",
-      "host": "$host",
-      "artnetSequence": "$artnetSequence",
-      "onCar": "$onCar",
-      "points": "$edge2Points",
-      "reverse": "$edge2Reverse",
-      "ledOffset": "0+$edge1Points",
       "hasOutput": false
     }
   ],
@@ -95,16 +72,6 @@
       "sequenceEnabled": "$artnetSequence",
       "reverse": "$edge1Reverse",
       "componentIndex": 0
-    },
-    {
-      "enabled": "$hasOutput",
-      "host": "$host",
-      "universe": "$output*10+(((0+$edge1Points)*3)/510)",
-      "channel": "((0+$edge1Points)*3)%510",
-      "protocol": "artnet",
-      "sequenceEnabled": "$artnetSequence",
-      "reverse": "$edge2Reverse",
-      "componentIndex": 1
     }
   ]
 }
