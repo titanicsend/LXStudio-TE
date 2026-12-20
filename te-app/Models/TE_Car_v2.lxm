@@ -1,6 +1,6 @@
 {
   "version": "1.1.1-TE.5.GPU-SNAPSHOT",
-  "timestamp": 1797726765098,
+  "timestamp": 1797728525877,
   "fixtures": [
     {
       "jsonFixtureType": "TE/panel/FA",
@@ -3688,7 +3688,7 @@
         "scale": 1.0,
         "hasCustomPointSize": false,
         "pointSize": 5.0,
-        "selected": true,
+        "selected": false,
         "deactivate": false,
         "enabled": true,
         "brightness": 1.0,
@@ -4442,7 +4442,7 @@
     {
       "jsonFixtureType": "TE/edgeChain/Chain_123-56-36-123-46",
       "jsonParameters": {
-        "host": "10.7.100.8",
+        "host": "10.7.11.121",
         "output": 1,
         "artnetSequence": false,
         "onCar": true,
@@ -4474,7 +4474,7 @@
         "scale": 1.0,
         "hasCustomPointSize": false,
         "pointSize": 5.0,
-        "selected": false,
+        "selected": true,
         "deactivate": false,
         "enabled": true,
         "brightness": 1.0,
