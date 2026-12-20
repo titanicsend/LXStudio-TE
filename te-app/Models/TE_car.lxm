@@ -109,13 +109,13 @@
       "jsonParameters": {
         "xOffset": 6.09382963180542,
         "yOffset": 6.0,
-        "strand1host": "10.7.19.114",
+        "strand1host": "10.7.10.14",
         "strand1output": 1,
-        "strand2host": "10.7.19.114",
+        "strand2host": "10.7.10.14",
         "strand2output": 2,
-        "strand3host": "10.7.19.114",
+        "strand3host": "10.7.10.14",
         "strand3output": 3,
-        "strand4host": "10.7.19.114",
+        "strand4host": "10.7.10.14",
         "strand4output": 4,
         "artnetSequence": false,
         "showBacking": true,
@@ -1585,7 +1585,7 @@
         "strand3output": 2,
         "strand4host": "10.7.101.33",
         "strand4output": 4,
-        "strand5host": "10.7.2.23",
+        "strand5host": "10.7.12.124",
         "strand5output": 4,
         "artnetSequence": false,
         "showBacking": true,
@@ -1863,8 +1863,8 @@
         "strand3output": 3,
         "strand4host": "10.7.6.11",
         "strand4output": 4,
-        "strand5host": "10.7.6.21",
-        "strand5output": 4,
+        "strand5host": "10.7.6.123",
+        "strand5output": 1,
         "artnetSequence": false,
         "showBacking": true,
         "flipBacking": false,
@@ -1905,17 +1905,17 @@
       "jsonParameters": {
         "xOffset": 7.59993314743042,
         "yOffset": 6.0,
-        "strand1host": "10.7.6.10",
+        "strand1host": "10.7.11.113",
         "strand1output": 1,
-        "strand2host": "10.7.6.10",
-        "strand2output": 2,
-        "strand3host": "10.7.6.10",
+        "strand2host": "10.7.11.113",
+        "strand2output": 4,
+        "strand3host": "10.7.11.113",
         "strand3output": 3,
-        "strand4host": "10.7.6.10",
-        "strand4output": 4,
-        "strand5host": "10.7.6.21",
-        "strand5output": 2,
-        "strand6host": "10.7.6.21",
+        "strand4host": "10.7.11.113",
+        "strand4output": 2,
+        "strand5host": "10.7.19.120",
+        "strand5output": 4,
+        "strand6host": "10.7.19.120",
         "strand6output": 3,
         "artnetSequence": false,
         "showBacking": true,
@@ -3462,49 +3462,6 @@
       "children": {}
     },
     {
-      "jsonFixtureType": "TE/edge/Edge10-117",
-      "jsonParameters": {
-        "points": 158,
-        "host": "10.7.11.123",
-        "output": 1,
-        "ledOffset": 249,
-        "artnetSequence": false,
-        "reverse": true,
-        "xOffset": 5.26291036605835,
-        "onCar": true,
-        "hasOutput": true
-      },
-      "id": 4147,
-      "class": "heronarts.lx.structure.JsonFixture",
-      "internal": {
-        "modulationColor": 0,
-        "modulationControlsExpanded": true,
-        "modulationsExpanded": true
-      },
-      "parameters": {
-        "label": "Edge 10-117",
-        "x": 0.0,
-        "y": 0.0,
-        "z": 0.0,
-        "yaw": 0.0,
-        "pitch": 0.0,
-        "roll": 0.0,
-        "scale": 1.0,
-        "hasCustomPointSize": false,
-        "pointSize": 5.0,
-        "selected": false,
-        "deactivate": false,
-        "enabled": true,
-        "brightness": 1.0,
-        "identify": false,
-        "mute": false,
-        "solo": false,
-        "tags": "",
-        "fixtureType": "TE/edge/Edge10-117"
-      },
-      "children": {}
-    },
-    {
       "jsonFixtureType": "TE/edge/Edge11-98",
       "jsonParameters": {
         "points": 105,
@@ -3938,8 +3895,8 @@
       "jsonFixtureType": "TE/edge/Edge26-28",
       "jsonParameters": {
         "points": 100,
-        "host": "10.7.3.12",
-        "output": 2,
+        "host": "10.7.101.32",
+        "output": 1,
         "ledOffset": 177,
         "artnetSequence": false,
         "reverse": false,
@@ -4110,8 +4067,8 @@
       "jsonFixtureType": "TE/edge/Edge26-111",
       "jsonParameters": {
         "points": 119,
-        "host": "10.7.3.12",
-        "output": 2,
+        "host": "10.7.101.32",
+        "output": 1,
         "ledOffset": 58,
         "artnetSequence": false,
         "reverse": true,
@@ -4411,8 +4368,8 @@
       "jsonFixtureType": "TE/edge/Edge28-111",
       "jsonParameters": {
         "points": 58,
-        "host": "10.7.3.12",
-        "output": 2,
+        "host": "10.7.101.32",
+        "output": 1,
         "ledOffset": 0,
         "artnetSequence": false,
         "reverse": false,
@@ -5228,7 +5185,7 @@
       "jsonFixtureType": "TE/edge/Edge36-56",
       "jsonParameters": {
         "points": 60,
-        "host": "10.7.100.8",
+        "host": "10.7.11.121",
         "output": 1,
         "ledOffset": 84,
         "artnetSequence": false,
@@ -5314,7 +5271,7 @@
       "jsonFixtureType": "TE/edge/Edge36-123",
       "jsonParameters": {
         "points": 51,
-        "host": "10.7.100.8",
+        "host": "10.7.11.121",
         "output": 1,
         "ledOffset": 144,
         "artnetSequence": false,
@@ -5657,7 +5614,7 @@
     {
       "jsonFixtureType": "TE/edge/Edge39-101",
       "jsonParameters": {
-        "points": 129,
+        "points": 134,
         "host": "10.7.18.112",
         "output": 2,
         "ledOffset": 93,
@@ -6133,7 +6090,7 @@
         "points": 185,
         "host": "10.7.18.112",
         "output": 2,
-        "ledOffset": 222,
+        "ledOffset": 227,
         "artnetSequence": false,
         "reverse": true,
         "xOffset": 2.347642421722412,
@@ -6475,11 +6432,11 @@
       "jsonFixtureType": "TE/edge/Edge46-122",
       "jsonParameters": {
         "points": 123,
-        "host": "10.7.19.113",
+        "host": "10.7.19.123",
         "output": 1,
-        "ledOffset": 218,
+        "ledOffset": 0,
         "artnetSequence": false,
-        "reverse": true,
+        "reverse": false,
         "xOffset": 9.316471099853516,
         "onCar": true,
         "hasOutput": true
@@ -6518,7 +6475,7 @@
       "jsonFixtureType": "TE/edge/Edge46-123",
       "jsonParameters": {
         "points": 145,
-        "host": "10.7.100.8",
+        "host": "10.7.11.121",
         "output": 1,
         "ledOffset": 195,
         "artnetSequence": false,
@@ -7293,7 +7250,7 @@
       "jsonParameters": {
         "points": 128,
         "host": "10.7.11.120",
-        "output": 1,
+        "output": 3,
         "ledOffset": 0,
         "artnetSequence": false,
         "reverse": true,
@@ -7379,7 +7336,7 @@
       "jsonParameters": {
         "points": 113,
         "host": "10.7.11.120",
-        "output": 1,
+        "output": 3,
         "ledOffset": 128,
         "artnetSequence": false,
         "reverse": false,
@@ -7507,7 +7464,7 @@
       "jsonFixtureType": "TE/edge/Edge56-123",
       "jsonParameters": {
         "points": 84,
-        "host": "10.7.100.8",
+        "host": "10.7.11.121",
         "output": 1,
         "ledOffset": 0,
         "artnetSequence": false,
@@ -7680,7 +7637,7 @@
       "jsonParameters": {
         "points": 214,
         "host": "10.7.11.120",
-        "output": 1,
+        "output": 3,
         "ledOffset": 241,
         "artnetSequence": false,
         "reverse": true,
@@ -7765,7 +7722,7 @@
       "jsonFixtureType": "TE/edge/Edge60-93",
       "jsonParameters": {
         "points": 48,
-        "host": "10.7.10.21",
+        "host": "10.7.6.121",
         "output": 1,
         "ledOffset": 0,
         "artnetSequence": false,
@@ -7851,7 +7808,7 @@
       "jsonFixtureType": "TE/edge/Edge60-127",
       "jsonParameters": {
         "points": 119,
-        "host": "10.7.10.21",
+        "host": "10.7.6.121",
         "output": 1,
         "ledOffset": 48,
         "artnetSequence": false,
@@ -9697,143 +9654,14 @@
       "children": {}
     },
     {
-      "jsonFixtureType": "TE/edge/Edge86-88",
-      "jsonParameters": {
-        "points": 138,
-        "host": "10.7.17.120",
-        "output": 1,
-        "ledOffset": 261,
-        "artnetSequence": false,
-        "reverse": true,
-        "xOffset": 5.467125415802002,
-        "onCar": true,
-        "hasOutput": true
-      },
-      "id": 4437,
-      "class": "heronarts.lx.structure.JsonFixture",
-      "internal": {
-        "modulationColor": 0,
-        "modulationControlsExpanded": true,
-        "modulationsExpanded": true
-      },
-      "parameters": {
-        "label": "Edge 86-88",
-        "x": 0.0,
-        "y": 0.0,
-        "z": 0.0,
-        "yaw": 0.0,
-        "pitch": 0.0,
-        "roll": 0.0,
-        "scale": 1.0,
-        "hasCustomPointSize": false,
-        "pointSize": 5.0,
-        "selected": false,
-        "deactivate": false,
-        "enabled": true,
-        "brightness": 1.0,
-        "identify": false,
-        "mute": false,
-        "solo": false,
-        "tags": "",
-        "fixtureType": "TE/edge/Edge86-88"
-      },
-      "children": {}
-    },
-    {
-      "jsonFixtureType": "TE/edge/Edge86-120",
-      "jsonParameters": {
-        "points": 107,
-        "host": "10.7.17.120",
-        "output": 1,
-        "ledOffset": 0,
-        "artnetSequence": false,
-        "reverse": false,
-        "xOffset": 4.877974987030029,
-        "onCar": true,
-        "hasOutput": true
-      },
-      "id": 4439,
-      "class": "heronarts.lx.structure.JsonFixture",
-      "internal": {
-        "modulationColor": 0,
-        "modulationControlsExpanded": true,
-        "modulationsExpanded": true
-      },
-      "parameters": {
-        "label": "Edge 86-120",
-        "x": 0.0,
-        "y": 0.0,
-        "z": 0.0,
-        "yaw": 0.0,
-        "pitch": 0.0,
-        "roll": 0.0,
-        "scale": 1.0,
-        "hasCustomPointSize": false,
-        "pointSize": 5.0,
-        "selected": false,
-        "deactivate": false,
-        "enabled": true,
-        "brightness": 1.0,
-        "identify": false,
-        "mute": false,
-        "solo": false,
-        "tags": "",
-        "fixtureType": "TE/edge/Edge86-120"
-      },
-      "children": {}
-    },
-    {
-      "jsonFixtureType": "TE/edge/Edge88-110",
-      "jsonParameters": {
-        "points": 116,
-        "host": "10.7.17.121",
-        "output": 1,
-        "ledOffset": 294,
-        "artnetSequence": false,
-        "reverse": true,
-        "xOffset": 5.353405952453613,
-        "onCar": true,
-        "hasOutput": true
-      },
-      "id": 4441,
-      "class": "heronarts.lx.structure.JsonFixture",
-      "internal": {
-        "modulationColor": 0,
-        "modulationControlsExpanded": true,
-        "modulationsExpanded": true
-      },
-      "parameters": {
-        "label": "Edge 88-110",
-        "x": 0.0,
-        "y": 0.0,
-        "z": 0.0,
-        "yaw": 0.0,
-        "pitch": 0.0,
-        "roll": 0.0,
-        "scale": 1.0,
-        "hasCustomPointSize": false,
-        "pointSize": 5.0,
-        "selected": false,
-        "deactivate": false,
-        "enabled": true,
-        "brightness": 1.0,
-        "identify": false,
-        "mute": false,
-        "solo": false,
-        "tags": "",
-        "fixtureType": "TE/edge/Edge88-110"
-      },
-      "children": {}
-    },
-    {
       "jsonFixtureType": "TE/edge/Edge88-119",
       "jsonParameters": {
         "points": 147,
         "host": "10.7.17.121",
         "output": 1,
-        "ledOffset": 0,
+        "ledOffset": 147,
         "artnetSequence": false,
-        "reverse": false,
+        "reverse": true,
         "xOffset": 4.64788293838501,
         "onCar": true,
         "hasOutput": true
@@ -9872,11 +9700,11 @@
       "jsonFixtureType": "TE/edge/Edge88-120",
       "jsonParameters": {
         "points": 154,
-        "host": "10.7.17.120",
+        "host": "10.7.17.121",
         "output": 1,
-        "ledOffset": 107,
+        "ledOffset": 294,
         "artnetSequence": false,
-        "reverse": true,
+        "reverse": false,
         "xOffset": 4.7726874351501465,
         "onCar": true,
         "hasOutput": true
@@ -9958,7 +9786,7 @@
       "jsonFixtureType": "TE/edge/Edge89-125",
       "jsonParameters": {
         "points": 132,
-        "host": "10.7.10.21",
+        "host": "10.7.6.121",
         "output": 1,
         "ledOffset": 260,
         "artnetSequence": false,
@@ -11121,9 +10949,9 @@
         "points": 147,
         "host": "10.7.17.121",
         "output": 1,
-        "ledOffset": 147,
+        "ledOffset": 0,
         "artnetSequence": false,
-        "reverse": true,
+        "reverse": false,
         "xOffset": 4.467164039611816,
         "onCar": true,
         "hasOutput": true
@@ -11460,49 +11288,6 @@
       "children": {}
     },
     {
-      "jsonFixtureType": "TE/edge/Edge113-124",
-      "jsonParameters": {
-        "points": 145,
-        "host": "10.7.11.123",
-        "output": 1,
-        "ledOffset": 0,
-        "artnetSequence": false,
-        "reverse": false,
-        "xOffset": 4.527910232543945,
-        "onCar": true,
-        "hasOutput": true
-      },
-      "id": 4519,
-      "class": "heronarts.lx.structure.JsonFixture",
-      "internal": {
-        "modulationColor": 0,
-        "modulationControlsExpanded": true,
-        "modulationsExpanded": true
-      },
-      "parameters": {
-        "label": "Edge 113-124",
-        "x": 0.0,
-        "y": 0.0,
-        "z": 0.0,
-        "yaw": 0.0,
-        "pitch": 0.0,
-        "roll": 0.0,
-        "scale": 1.0,
-        "hasCustomPointSize": false,
-        "pointSize": 5.0,
-        "selected": false,
-        "deactivate": false,
-        "enabled": true,
-        "brightness": 1.0,
-        "identify": false,
-        "mute": false,
-        "solo": false,
-        "tags": "",
-        "fixtureType": "TE/edge/Edge113-124"
-      },
-      "children": {}
-    },
-    {
       "jsonFixtureType": "TE/edge/Edge114-116",
       "jsonParameters": {
         "points": 100,
@@ -11628,49 +11413,6 @@
         "solo": false,
         "tags": "",
         "fixtureType": "TE/edge/Edge116-124"
-      },
-      "children": {}
-    },
-    {
-      "jsonFixtureType": "TE/edge/Edge117-124",
-      "jsonParameters": {
-        "points": 104,
-        "host": "10.7.11.123",
-        "output": 1,
-        "ledOffset": 145,
-        "artnetSequence": false,
-        "reverse": true,
-        "xOffset": 3.7955923080444336,
-        "onCar": true,
-        "hasOutput": true
-      },
-      "id": 4527,
-      "class": "heronarts.lx.structure.JsonFixture",
-      "internal": {
-        "modulationColor": 0,
-        "modulationControlsExpanded": true,
-        "modulationsExpanded": true
-      },
-      "parameters": {
-        "label": "Edge 117-124",
-        "x": 0.0,
-        "y": 0.0,
-        "z": 0.0,
-        "yaw": 0.0,
-        "pitch": 0.0,
-        "roll": 0.0,
-        "scale": 1.0,
-        "hasCustomPointSize": false,
-        "pointSize": 5.0,
-        "selected": false,
-        "deactivate": false,
-        "enabled": true,
-        "brightness": 1.0,
-        "identify": false,
-        "mute": false,
-        "solo": false,
-        "tags": "",
-        "fixtureType": "TE/edge/Edge117-124"
       },
       "children": {}
     },
@@ -11850,7 +11592,7 @@
       "jsonFixtureType": "TE/edge/Edge125-127",
       "jsonParameters": {
         "points": 93,
-        "host": "10.7.10.21",
+        "host": "10.7.6.121",
         "output": 1,
         "ledOffset": 167,
         "artnetSequence": false,

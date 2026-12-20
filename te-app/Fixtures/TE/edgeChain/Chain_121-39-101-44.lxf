@@ -50,7 +50,7 @@
       "description": "reverse for edge 39-121"
     },
     "edge2Points": {
-      "default": 129,
+      "default": 134,
       "type": "int",
       "label": "39-101 points",
       "description": "points for edge 39-101",
