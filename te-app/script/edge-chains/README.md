@@ -4,7 +4,7 @@ Load `te-app/Models/TE_Car_v2.lxm` in Chromatik, or add the `TE/TE_v2`
 fixture for the whole car as one fixture. Run from this worktree's `te-app`
 media directory so Chromatik finds the new fixture files.
 
-The migration groups all 199 existing edges by controller host, output, and
+The migration groups all 198 existing edges by controller host, output, and
 output enable state, with 83 chain fixtures in `te-app/Fixtures/TE/edgeChain`.
 Disconnected edges can retain their controller address in a separate chain
 with Has Output disabled. Each fixture is named for its directed vertices in wire order, such as
@@ -60,7 +60,7 @@ sh te-app/script/edge-chains/verify.sh
 
 This uses the repository's LX jar, Gson 2.10.1, and CoreMIDI4J 1.6 from
 `~/.m2`. It loads both whole-car LXF fixtures and both LXM files with the
-actual LX parser, checks all 199 edge geometries/tags/metadata and output
+actual LX parser, checks all 198 edge geometries/tags/metadata and output
 routing (including pixel order and padding, with corrected offsets checked independently), and checks total point counts.
 It also edits chain length, host, port, sequence, and output enable controls.
 It excludes the intentionally changed child `hasOutput` and `ledOffset` values from edge

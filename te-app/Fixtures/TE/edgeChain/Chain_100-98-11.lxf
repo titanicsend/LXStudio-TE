@@ -1,11 +1,11 @@
 {
-  "label": "Chain 100,98,11,10",
+  "label": "Chain 100,98,11",
   "tags": [
     "edgeChain"
   ],
   "parameters": {
     "host": {
-      "default": "10.7.11.120",
+      "default": "10.7.101.17",
       "type": "string",
       "label": "Host",
       "description": "Shared controller address"
@@ -31,7 +31,7 @@
       "description": "Locate edges on the car"
     },
     "hasOutput": {
-      "default": false,
+      "default": true,
       "type": "boolean",
       "label": "Has Output",
       "description": "Enable built-in edge outputs"
@@ -61,19 +61,6 @@
       "type": "boolean",
       "label": "11-98 reverse",
       "description": "reverse for edge 11-98"
-    },
-    "edge3Points": {
-      "default": 188,
-      "type": "int",
-      "label": "10-11 points",
-      "description": "points for edge 10-11",
-      "min": 1
-    },
-    "edge3Reverse": {
-      "default": true,
-      "type": "boolean",
-      "label": "10-11 reverse",
-      "description": "reverse for edge 10-11"
     }
   },
   "components": [
@@ -95,16 +82,6 @@
       "points": "$edge2Points",
       "reverse": "$edge2Reverse",
       "ledOffset": "0+$edge1Points",
-      "hasOutput": false
-    },
-    {
-      "type": "TE/edge/Edge10-11",
-      "host": "$host",
-      "artnetSequence": "$artnetSequence",
-      "onCar": "$onCar",
-      "points": "$edge3Points",
-      "reverse": "$edge3Reverse",
-      "ledOffset": "0+$edge1Points+$edge2Points",
       "hasOutput": false
     }
   ],
@@ -128,16 +105,6 @@
       "sequenceEnabled": "$artnetSequence",
       "reverse": "$edge2Reverse",
       "componentIndex": 1
-    },
-    {
-      "enabled": "$hasOutput",
-      "host": "$host",
-      "universe": "$output*10+(((0+$edge1Points+$edge2Points)*3)/510)",
-      "channel": "((0+$edge1Points+$edge2Points)*3)%510",
-      "protocol": "artnet",
-      "sequenceEnabled": "$artnetSequence",
-      "reverse": "$edge3Reverse",
-      "componentIndex": 2
     }
   ]
 }

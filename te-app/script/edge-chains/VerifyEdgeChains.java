@@ -86,7 +86,7 @@ public class VerifyEdgeChains {
   static Map<String, String> snapshot(LX lx, Collection<LXFixture> fixtures) {
     Map<String, String> result = new TreeMap<>();
     for (LXFixture fixture : fixtures) collect(lx, fixture, result);
-    require(result.size() == 199, "Expected 199 edges, got " + result.size());
+    require(result.size() == 198, "Expected 198 edges, got " + result.size());
     return result;
   }
 
@@ -165,7 +165,7 @@ public class VerifyEdgeChains {
       require(chain.outputDefinitions.isEmpty(), "Chain output not disabled");
       for (LXFixture f : chain.children) require(f.outputDefinitions.isEmpty(), "Output not disabled");
       chain.dispose();
-      System.out.println("PASS: 199 edges, 83 chains; matching geometry, edge metadata, routing and total points in both v2 files; editable chain controls.");
+      System.out.println("PASS: 198 edges, 83 chains; matching geometry, edge metadata, routing and total points in both v2 files; editable chain controls.");
     } finally {
       lx.dispose();
     }

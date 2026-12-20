@@ -14,7 +14,6 @@
     { type: "edge/Edge9-83", artnetSequence: "$artnetSequence" },
     { type: "edge/Edge9-114", artnetSequence: "$artnetSequence" },
     { type: "edge/Edge9-116", artnetSequence: "$artnetSequence" },
-    { type: "edge/Edge10-11", artnetSequence: "$artnetSequence" },
     { type: "edge/Edge10-100", artnetSequence: "$artnetSequence" },
     { type: "edge/Edge10-115", artnetSequence: "$artnetSequence" },
     { type: "edge/Edge11-98", artnetSequence: "$artnetSequence" },
