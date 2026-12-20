@@ -22,8 +22,6 @@
     { type: "TE/edge/Edge39-44" },
     { type: "TE/edge/Edge39-101" },
     { type: "TE/edge/Edge39-121" },
-    { type: "TE/edge/Edge43-57" },
-    { type: "TE/edge/Edge43-86" },
     { type: "TE/edge/Edge43-120" },
     { type: "TE/edge/Edge44-47" },
     { type: "TE/edge/Edge44-50" },
@@ -48,19 +46,13 @@
     { type: "TE/edge/Edge55-58" },
     { type: "TE/edge/Edge55-92" },
     { type: "TE/edge/Edge55-122" },
-    { type: "TE/edge/Edge56-57" },
-    { type: "TE/edge/Edge56-58" },
     { type: "TE/edge/Edge56-123" },
-    { type: "TE/edge/Edge57-58" },
-    { type: "TE/edge/Edge57-86" },
     { type: "TE/edge/Edge58-122" },
     { type: "TE/edge/Edge82-122" },
     { type: "TE/edge/Edge92-122" },
 
     /* Panels */
     { type: "TE/panel/SUF" },
-    { type: "TE/panel/SUA" },
-    { type: "TE/panel/PUF" },
-    { type: "TE/panel/PUA" }
+    { type: "TE/panel/SUA" }
   ]
 }
