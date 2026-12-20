@@ -5,7 +5,7 @@ fixture for the whole car as one fixture. Run from this worktree's `te-app`
 media directory so Chromatik finds the new fixture files.
 
 The migration groups all 199 existing edges by controller host, output, and
-output enable state, with 82 chain fixtures in `te-app/Fixtures/TE/edgeChain`.
+output enable state, with 83 chain fixtures in `te-app/Fixtures/TE/edgeChain`.
 Disconnected edges can retain their controller address in a separate chain
 with Has Output disabled. Each fixture is named for its directed vertices in wire order, such as
 `Chain_121-31-33-30-118`, displayed as `Chain 121,31,33,30,118`. An underscore separates disconnected runs.

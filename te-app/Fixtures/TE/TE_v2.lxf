@@ -188,7 +188,11 @@
       "artnetSequence": "$artnetSequence"
     },
     {
-      "type": "edgeChain/Chain_92-122-46",
+      "type": "edgeChain/Chain_92-122",
+      "artnetSequence": "$artnetSequence"
+    },
+    {
+      "type": "edgeChain/Chain_122-46",
       "artnetSequence": "$artnetSequence"
     },
     {

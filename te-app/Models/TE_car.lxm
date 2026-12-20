@@ -6432,9 +6432,9 @@
       "jsonFixtureType": "TE/edge/Edge46-122",
       "jsonParameters": {
         "points": 123,
-        "host": "10.7.19.113",
+        "host": "10.7.19.123",
         "output": 1,
-        "ledOffset": 218,
+        "ledOffset": 0,
         "artnetSequence": false,
         "reverse": true,
         "xOffset": 9.316471099853516,

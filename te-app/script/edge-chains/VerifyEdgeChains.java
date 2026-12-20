@@ -140,7 +140,7 @@ public class VerifyEdgeChains {
       require(oldOutputs.equals(outputs(lx.structure.fixtures)), "LXM output routing changed");
       require(totalPoints == lx.getModel().size, "LXM point count changed");
       long chains = lx.structure.fixtures.stream().filter(f -> f.toModel().tags.contains("edgeChain")).count();
-      require(chains == 82, "Expected 82 chains, got " + chains);
+      require(chains == 83, "Expected 83 chains, got " + chains);
 
       JsonFixture chain = new JsonFixture(lx, "TE/edgeChain/Chain_121-31-33-30-118");
       JsonFixture child = (JsonFixture) chain.children.get(1);
@@ -165,7 +165,7 @@ public class VerifyEdgeChains {
       require(chain.outputDefinitions.isEmpty(), "Chain output not disabled");
       for (LXFixture f : chain.children) require(f.outputDefinitions.isEmpty(), "Output not disabled");
       chain.dispose();
-      System.out.println("PASS: 199 edges, 82 chains; matching geometry, edge metadata, routing and total points in both v2 files; editable chain controls.");
+      System.out.println("PASS: 199 edges, 83 chains; matching geometry, edge metadata, routing and total points in both v2 files; editable chain controls.");
     } finally {
       lx.dispose();
     }
