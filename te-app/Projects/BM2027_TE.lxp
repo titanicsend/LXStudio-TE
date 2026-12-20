@@ -1,6 +1,6 @@
 {
   "version": "1.1.1-TE.5.GPU-SNAPSHOT",
-  "timestamp": 1797763366686,
+  "timestamp": 1797767697256,
   "model": {
     "id": 2,
     "class": "heronarts.lx.structure.LXStructure",
@@ -586,7 +586,7 @@
           "scale": 1.0,
           "hasCustomPointSize": false,
           "pointSize": 5.0,
-          "selected": true,
+          "selected": false,
           "deactivate": false,
           "enabled": true,
           "brightness": 1.0,
@@ -4190,7 +4190,7 @@
           "scale": 1.0,
           "hasCustomPointSize": false,
           "pointSize": 5.0,
-          "selected": false,
+          "selected": true,
           "deactivate": false,
           "enabled": true,
           "brightness": 1.0,
@@ -4246,7 +4246,7 @@
           "autoCycleMode": 0,
           "autoCycleMode/name": "NEXT",
           "autoCycleTimeSecs": 60.0,
-          "autoCycleCursor": 10,
+          "autoCycleCursor": 0,
           "triggerSwatchCycle": false,
           "expandedPerformance": true,
           "label1": "1",
@@ -4265,7 +4265,7 @@
               "modulationsExpanded": true
             },
             "parameters": {
-              "label": "Swatch-15",
+              "label": "MANAGED",
               "recall": false,
               "autoCycleEligible": true
             },
@@ -4284,12 +4284,12 @@
                   "mode": 0,
                   "mode/name": "FIXED",
                   "period": 16.0,
-                  "primary/brightness": 91.00000020116568,
-                  "primary/saturation": 30.0,
-                  "primary/hue": 300.0,
-                  "secondary/brightness": 61.6666145324707,
-                  "secondary/saturation": 59.16666793823242,
-                  "secondary/hue": 303.0
+                  "primary/brightness": 100.0,
+                  "primary/saturation": 91.9194564819336,
+                  "primary/hue": 146.44471740722656,
+                  "secondary/brightness": 94.99999237060547,
+                  "secondary/saturation": 42.5,
+                  "secondary/hue": 188.99998474121094
                 },
                 "children": {}
               },
@@ -4305,13 +4305,35 @@
                   "label": "LX",
                   "mode": 0,
                   "mode/name": "FIXED",
-                  "period": 16.0,
-                  "primary/brightness": 68.333251953125,
-                  "primary/saturation": 73.33332824707031,
-                  "primary/hue": 318.0,
-                  "secondary/brightness": 98.33332824707031,
-                  "secondary/saturation": 40.833335876464844,
-                  "secondary/hue": 312.0
+                  "period": 24.0,
+                  "primary/brightness": 100.0,
+                  "primary/saturation": 91.76470947265625,
+                  "primary/hue": 296.4102478027344,
+                  "secondary/brightness": 100.0,
+                  "secondary/saturation": 95.83333587646484,
+                  "secondary/hue": 60.0
+                },
+                "children": {}
+              },
+              {
+                "id": 724281,
+                "class": "heronarts.lx.color.LXDynamicColor",
+                "internal": {
+                  "modulationColor": 0,
+                  "modulationControlsExpanded": true,
+                  "modulationsExpanded": true
+                },
+                "parameters": {
+                  "label": "LX",
+                  "mode": 0,
+                  "mode/name": "FIXED",
+                  "period": 30.0,
+                  "primary/brightness": 100.0,
+                  "primary/saturation": 91.76470947265625,
+                  "primary/hue": 356.6666564941406,
+                  "secondary/brightness": 100.0,
+                  "secondary/saturation": 100.0,
+                  "secondary/hue": 120.0
                 },
                 "children": {}
               }
@@ -4348,8 +4370,8 @@
                   "mode/name": "FIXED",
                   "period": 16.0,
                   "primary/brightness": 100.0,
-                  "primary/saturation": 100.0,
-                  "primary/hue": 359.0,
+                  "primary/saturation": 91.9194564819336,
+                  "primary/hue": 146.44471740722656,
                   "secondary/brightness": 94.99999237060547,
                   "secondary/saturation": 42.5,
                   "secondary/hue": 188.99998474121094
@@ -4370,8 +4392,8 @@
                   "mode/name": "FIXED",
                   "period": 24.0,
                   "primary/brightness": 100.0,
-                  "primary/saturation": 100.0,
-                  "primary/hue": 359.0,
+                  "primary/saturation": 91.76470947265625,
+                  "primary/hue": 296.4102478027344,
                   "secondary/brightness": 100.0,
                   "secondary/saturation": 95.83333587646484,
                   "secondary/hue": 60.0
@@ -4392,8 +4414,8 @@
                   "mode/name": "FIXED",
                   "period": 30.0,
                   "primary/brightness": 100.0,
-                  "primary/saturation": 100.0,
-                  "primary/hue": 359.0,
+                  "primary/saturation": 91.76470947265625,
+                  "primary/hue": 356.6666564941406,
                   "secondary/brightness": 100.0,
                   "secondary/saturation": 100.0,
                   "secondary/hue": 120.0
@@ -5712,7 +5734,7 @@
             },
             "parameters": {
               "label": "Input",
-              "device": 0
+              "device": 1
             },
             "children": {}
           },
@@ -5989,27 +6011,27 @@
               "midiFilter/noteRange": 128,
               "midiFilter/minVelocity": 1,
               "midiFilter/velocityRange": 127,
-              "gain": 10.204724409448822,
+              "gain": -8.95588181912899,
               "range": 48.0,
               "attack": 0.0,
-              "release": 170.04621951124565,
+              "release": 374.66929225729797,
               "slope": 4.5,
-              "band-1": 0.0,
-              "band-2": 0.0,
-              "band-3": 0.0,
-              "band-4": 0.0,
-              "band-5": 0.0,
-              "band-6": 0.0,
-              "band-7": 0.0,
-              "band-8": 0.0,
-              "band-9": 0.0,
-              "band-10": 0.0,
-              "band-11": 0.0,
-              "band-12": 0.0,
-              "band-13": 0.0,
-              "band-14": 0.0,
-              "band-15": 0.0,
-              "band-16": 0.0
+              "band-1": 0.34961923975270814,
+              "band-2": 0.3843153897891046,
+              "band-3": 0.3863125458665978,
+              "band-4": 0.44326490467038926,
+              "band-5": 0.43004440293397883,
+              "band-6": 0.4524964988187957,
+              "band-7": 0.46277443202093826,
+              "band-8": 0.3737414015235524,
+              "band-9": 0.4758290705911833,
+              "band-10": 0.49378865555725204,
+              "band-11": 0.3613488402641073,
+              "band-12": 0.39127006851618285,
+              "band-13": 0.3880932960115535,
+              "band-14": 0.4490791780316731,
+              "band-15": 0.3603227009438683,
+              "band-16": 0.11811292386466565
             },
             "children": {}
           }
@@ -6027,7 +6049,7 @@
           "label": "Mixer",
           "crossfader": 0.5131578947368421,
           "crossfaderBlendMode": 1,
-          "focusedChannel": 0,
+          "focusedChannel": 4,
           "focusedChannelAux": 1,
           "cueA": false,
           "cueB": false,
@@ -6309,12 +6331,12 @@
             },
             "parameters": {
               "label": "HIGH",
-              "fader": 1.0,
+              "fader": 0.9712282638065517,
               "arm": false,
-              "selected": true,
+              "selected": false,
               "stopClips": false,
               "enabled": true,
-              "cue": true,
+              "cue": false,
               "aux": false,
               "crossfadeGroup": 0,
               "crossfadeGroup/name": "BYPASS",
@@ -6340,7 +6362,7 @@
               "transitionEnabled": false,
               "transitionTimeSecs": 5.0,
               "transitionBlendMode": 0,
-              "focusedPattern": 8,
+              "focusedPattern": 35,
               "triggerPatternCycle": false,
               "launchPatternCycle": false
             },
@@ -6364,7 +6386,7 @@
             },
             "effects": [],
             "clips": [],
-            "patternIndex": 8,
+            "patternIndex": 35,
             "patterns": [
               {
                 "id": 426887,
@@ -8287,13 +8309,13 @@
                   "te_wow2": 0.0,
                   "te_wowtrigger": false,
                   "te_angle": 0.0,
-                  "te_level": 0.0,
+                  "te_level": 0.2488510925322771,
                   "te_freq": 0.13492187410593035,
                   "te_twist": false,
                   "panic": false,
                   "te_color/brightness": 100.0,
                   "te_color/saturation": 90.8984375,
-                  "te_color/hue": 273.6201560627669,
+                  "te_color/hue": 279.80449195345864,
                   "te_color/solidSource": 0,
                   "te_color/solidSource/name": "STATIC",
                   "te_color/blendMode": 0,
@@ -10779,16 +10801,16 @@
                   "te_speed": -1.1882317659562793,
                   "te_xpos": 0.0,
                   "te_ypos": -0.009921877266606316,
-                  "te_size": 1.6520312614738941,
+                  "te_size": 1.5253079440444708,
                   "te_quantity": 1.6821874994784594,
                   "te_spin": 0.01582092283984826,
-                  "te_brightness": 1.0,
+                  "te_brightness": 0.517578155733645,
                   "te_wow1": 0.7086614173228338,
                   "te_wow2": 0.07341043937242764,
                   "te_wowtrigger": false,
                   "te_angle": 0.0,
-                  "te_level": 0.5,
-                  "te_freq": 0.5,
+                  "te_level": 0.45588238537311554,
+                  "te_freq": 0.06146601680666208,
                   "te_twist": false,
                   "panic": false,
                   "te_color/brightness": 100.0,
@@ -10878,17 +10900,17 @@
                   "setDefaults": false,
                   "te_speed": 0.5,
                   "te_xpos": 0.0,
-                  "te_ypos": -0.04,
-                  "te_size": 0.5898589657741832,
+                  "te_ypos": 0.0,
+                  "te_size": 4.9839476112509145,
                   "te_quantity": 0.5,
-                  "te_spin": 0.03362066073850878,
+                  "te_spin": 0.0,
                   "te_brightness": 1.0,
-                  "te_wow1": 1.0,
-                  "te_wow2": 0.9017187533900142,
+                  "te_wow1": 0.0,
+                  "te_wow2": 0.0,
                   "te_wowtrigger": false,
                   "te_angle": 0.0,
-                  "te_level": 0.5,
-                  "te_freq": 0.5,
+                  "te_level": 0.293658085167408,
+                  "te_freq": 1.1838235035538673,
                   "te_twist": false,
                   "panic": false,
                   "te_color/brightness": 100.0,
@@ -13413,7 +13435,7 @@
                   "expanded": true,
                   "expandedCue": true,
                   "expandedAux": true,
-                  "modulationExpanded": false
+                  "modulationExpanded": true
                 },
                 "parameters": {
                   "label": "ArtOfCode",
@@ -13437,22 +13459,22 @@
                   "cueActive": false,
                   "auxActive": false,
                   "setDefaults": false,
-                  "te_speed": 0.5,
+                  "te_speed": 0.16638101532036043,
                   "te_xpos": 0.0,
                   "te_ypos": 0.0,
-                  "te_size": 3.0,
-                  "te_quantity": 4.0,
-                  "te_spin": 0.0,
+                  "te_size": 0.8349999835714698,
+                  "te_quantity": 3.0,
+                  "te_spin": 0.025599998855590833,
                   "te_brightness": 1.0,
-                  "te_wow1": 1.0,
-                  "te_wow2": 0.0,
+                  "te_wow1": 0.2699999939650297,
+                  "te_wow2": 0.019999999552965164,
                   "te_wowtrigger": false,
                   "te_angle": 0.0,
-                  "te_level": 0.1,
-                  "te_freq": 0.1,
+                  "te_level": 0.050000001117587095,
+                  "te_freq": 0.010751381423324352,
                   "te_twist": false,
                   "panic": false,
-                  "te_color/brightness": 100.0,
+                  "te_color/brightness": 0.0,
                   "te_color/saturation": 100.0,
                   "te_color/hue": 0.0,
                   "te_color/solidSource": 1,
@@ -13475,8 +13497,295 @@
                       "label": "Modulation"
                     },
                     "children": {},
-                    "modulators": [],
-                    "modulations": [],
+                    "modulators": [
+                      {
+                        "id": 724298,
+                        "class": "titanicsend.audio.AudioStemModulator",
+                        "internal": {
+                          "modulationColor": 4,
+                          "modulationControlsExpanded": true,
+                          "modulationsExpanded": true
+                        },
+                        "parameters": {
+                          "label": "Audio Stem",
+                          "running": true,
+                          "trigger": false,
+                          "reset": false,
+                          "midiSource/index": 0,
+                          "midiFilter/enabled": true,
+                          "midiFilter/channel": 16,
+                          "midiFilter/channel/name": "OMNI",
+                          "midiFilter/minNote": 0,
+                          "midiFilter/noteRange": 128,
+                          "midiFilter/minVelocity": 1,
+                          "midiFilter/velocityRange": 127,
+                          "stem": 0,
+                          "emaMs": 115.59999483227736,
+                          "outputMode": 0,
+                          "outputMode/name": "ENERGY",
+                          "accRate": 0.2,
+                          "shape": 0,
+                          "slope": 1.0
+                        },
+                        "children": {}
+                      },
+                      {
+                        "id": 724299,
+                        "class": "titanicsend.audio.AudioStemModulator",
+                        "internal": {
+                          "modulationColor": 5,
+                          "modulationControlsExpanded": true,
+                          "modulationsExpanded": true
+                        },
+                        "parameters": {
+                          "label": "Audio Stem 2",
+                          "running": true,
+                          "trigger": false,
+                          "reset": false,
+                          "midiSource/index": 0,
+                          "midiFilter/enabled": true,
+                          "midiFilter/channel": 16,
+                          "midiFilter/channel/name": "OMNI",
+                          "midiFilter/minNote": 0,
+                          "midiFilter/noteRange": 128,
+                          "midiFilter/minVelocity": 1,
+                          "midiFilter/velocityRange": 127,
+                          "stem": 1,
+                          "emaMs": 62.499997206032305,
+                          "outputMode": 0,
+                          "outputMode/name": "ENERGY",
+                          "accRate": 0.2,
+                          "shape": 0,
+                          "slope": 1.0
+                        },
+                        "children": {}
+                      },
+                      {
+                        "id": 724300,
+                        "class": "titanicsend.audio.AudioStemModulator",
+                        "internal": {
+                          "modulationColor": 6,
+                          "modulationControlsExpanded": true,
+                          "modulationsExpanded": true
+                        },
+                        "parameters": {
+                          "label": "Audio Stem 3",
+                          "running": true,
+                          "trigger": false,
+                          "reset": false,
+                          "midiSource/index": 0,
+                          "midiFilter/enabled": true,
+                          "midiFilter/channel": 16,
+                          "midiFilter/channel/name": "OMNI",
+                          "midiFilter/minNote": 0,
+                          "midiFilter/noteRange": 128,
+                          "midiFilter/minVelocity": 1,
+                          "midiFilter/velocityRange": 127,
+                          "stem": 2,
+                          "emaMs": 78.39999649524692,
+                          "outputMode": 0,
+                          "outputMode/name": "ENERGY",
+                          "accRate": 0.2,
+                          "shape": 0,
+                          "slope": 1.0
+                        },
+                        "children": {}
+                      },
+                      {
+                        "id": 724301,
+                        "class": "titanicsend.audio.AudioStemModulator",
+                        "internal": {
+                          "modulationColor": 7,
+                          "modulationControlsExpanded": true,
+                          "modulationsExpanded": true
+                        },
+                        "parameters": {
+                          "label": "Audio Stem 4",
+                          "running": true,
+                          "trigger": false,
+                          "reset": false,
+                          "midiSource/index": 0,
+                          "midiFilter/enabled": true,
+                          "midiFilter/channel": 16,
+                          "midiFilter/channel/name": "OMNI",
+                          "midiFilter/minNote": 0,
+                          "midiFilter/noteRange": 128,
+                          "midiFilter/minVelocity": 1,
+                          "midiFilter/velocityRange": 127,
+                          "stem": 3,
+                          "emaMs": 52.89999763518574,
+                          "outputMode": 0,
+                          "outputMode/name": "ENERGY",
+                          "accRate": 0.2,
+                          "shape": 0,
+                          "slope": 1.0
+                        },
+                        "children": {}
+                      },
+                      {
+                        "id": 724302,
+                        "class": "titanicsend.audio.AudioStemModulator",
+                        "internal": {
+                          "modulationColor": 0,
+                          "modulationControlsExpanded": true,
+                          "modulationsExpanded": true
+                        },
+                        "parameters": {
+                          "label": "Audio Stem 5",
+                          "running": true,
+                          "trigger": false,
+                          "reset": false,
+                          "midiSource/index": 0,
+                          "midiFilter/enabled": true,
+                          "midiFilter/channel": 16,
+                          "midiFilter/channel/name": "OMNI",
+                          "midiFilter/minNote": 0,
+                          "midiFilter/noteRange": 128,
+                          "midiFilter/minVelocity": 1,
+                          "midiFilter/velocityRange": 127,
+                          "stem": 2,
+                          "emaMs": 240.0999892666937,
+                          "outputMode": 0,
+                          "outputMode/name": "ENERGY",
+                          "accRate": 0.2,
+                          "shape": 0,
+                          "slope": 1.0
+                        },
+                        "children": {}
+                      }
+                    ],
+                    "modulations": [
+                      {
+                        "source": {
+                          "id": 724298,
+                          "path": "/modulation/modulator/1"
+                        },
+                        "target": {
+                          "componentId": 427476,
+                          "parameterPath": "te_level",
+                          "path": "/te_level"
+                        },
+                        "id": 724303,
+                        "class": "heronarts.lx.modulation.LXCompoundModulation",
+                        "internal": {
+                          "modulationColor": 0,
+                          "modulationControlsExpanded": true,
+                          "modulationsExpanded": true
+                        },
+                        "parameters": {
+                          "label": "LX",
+                          "enabled": true,
+                          "polarity": 0,
+                          "polarity/name": "UNIPOLAR",
+                          "range": 0.11999999731779099
+                        },
+                        "children": {}
+                      },
+                      {
+                        "source": {
+                          "id": 724301,
+                          "path": "/modulation/modulator/4"
+                        },
+                        "target": {
+                          "componentId": 427476,
+                          "parameterPath": "te_size",
+                          "path": "/te_size"
+                        },
+                        "id": 724304,
+                        "class": "heronarts.lx.modulation.LXCompoundModulation",
+                        "internal": {
+                          "modulationColor": 0,
+                          "modulationControlsExpanded": true,
+                          "modulationsExpanded": true
+                        },
+                        "parameters": {
+                          "label": "LX",
+                          "enabled": true,
+                          "polarity": 0,
+                          "polarity/name": "UNIPOLAR",
+                          "range": 0.12999999709427357
+                        },
+                        "children": {}
+                      },
+                      {
+                        "source": {
+                          "id": 724298,
+                          "path": "/modulation/modulator/1"
+                        },
+                        "target": {
+                          "componentId": 427476,
+                          "parameterPath": "te_speed",
+                          "path": "/te_speed"
+                        },
+                        "id": 724305,
+                        "class": "heronarts.lx.modulation.LXCompoundModulation",
+                        "internal": {
+                          "modulationColor": 0,
+                          "modulationControlsExpanded": true,
+                          "modulationsExpanded": true
+                        },
+                        "parameters": {
+                          "label": "LX",
+                          "enabled": true,
+                          "polarity": 0,
+                          "polarity/name": "UNIPOLAR",
+                          "range": 0.08999999798834324
+                        },
+                        "children": {}
+                      },
+                      {
+                        "source": {
+                          "id": 724300,
+                          "path": "/modulation/modulator/3"
+                        },
+                        "target": {
+                          "componentId": 427476,
+                          "parameterPath": "te_wow2",
+                          "path": "/te_wow2"
+                        },
+                        "id": 724306,
+                        "class": "heronarts.lx.modulation.LXCompoundModulation",
+                        "internal": {
+                          "modulationColor": 0,
+                          "modulationControlsExpanded": true,
+                          "modulationsExpanded": true
+                        },
+                        "parameters": {
+                          "label": "LX",
+                          "enabled": true,
+                          "polarity": 0,
+                          "polarity/name": "UNIPOLAR",
+                          "range": 0.3799999915063381
+                        },
+                        "children": {}
+                      },
+                      {
+                        "source": {
+                          "id": 724302,
+                          "path": "/modulation/modulator/5"
+                        },
+                        "target": {
+                          "componentId": 427476,
+                          "parameterPath": "te_wow1",
+                          "path": "/te_wow1"
+                        },
+                        "id": 724307,
+                        "class": "heronarts.lx.modulation.LXCompoundModulation",
+                        "internal": {
+                          "modulationColor": 0,
+                          "modulationControlsExpanded": true,
+                          "modulationsExpanded": true
+                        },
+                        "parameters": {
+                          "label": "LX",
+                          "enabled": true,
+                          "polarity": 0,
+                          "polarity/name": "UNIPOLAR",
+                          "range": 0.18999999575316906
+                        },
+                        "children": {}
+                      }
+                    ],
                     "triggers": []
                   }
                 },
@@ -13501,7 +13810,37 @@
                   "/setDefaults"
                 ],
                 "effects": [],
-                "defaults": {}
+                "defaults": {
+                  "midiFilter/enabled": 1.0,
+                  "midiFilter/channel": 16.0,
+                  "midiFilter/minNote": 0.0,
+                  "midiFilter/noteRange": 128.0,
+                  "midiFilter/minVelocity": 1.0,
+                  "midiFilter/velocityRange": 127.0,
+                  "setDefaults": 0.0,
+                  "te_speed": 0.4439976134839805,
+                  "te_xpos": 0.0,
+                  "te_ypos": 0.0,
+                  "te_size": 0.8349999835714698,
+                  "te_quantity": 3.0,
+                  "te_spin": 0.025599998855590833,
+                  "te_brightness": 1.0,
+                  "te_wow1": 0.2699999939650297,
+                  "te_wow2": 0.019999999552965164,
+                  "te_wowtrigger": 0.0,
+                  "te_angle": 0.0,
+                  "te_level": 0.050000001117587095,
+                  "te_freq": 0.02000000178813935,
+                  "te_twist": 0.0,
+                  "panic": 0.0,
+                  "te_color": NaN,
+                  "te_color/brightness": 0.0,
+                  "te_color/saturation": 100.0,
+                  "te_color/hue": 0.0,
+                  "te_color/solidSource": 1.0,
+                  "te_color/blendMode": 0.0,
+                  "te_color/offset": 0.0
+                }
               },
               {
                 "id": 427489,
@@ -14620,7 +14959,7 @@
             },
             "parameters": {
               "label": "HIGH",
-              "fader": 0.0,
+              "fader": 1.0,
               "arm": false,
               "selected": false,
               "stopClips": false,
@@ -14651,7 +14990,7 @@
               "transitionEnabled": false,
               "transitionTimeSecs": 5.0,
               "transitionBlendMode": 0,
-              "focusedPattern": 37,
+              "focusedPattern": 32,
               "triggerPatternCycle": false,
               "launchPatternCycle": false
             },
@@ -14675,7 +15014,7 @@
             },
             "effects": [],
             "clips": [],
-            "patternIndex": 37,
+            "patternIndex": 32,
             "patterns": [
               {
                 "id": 474489,
@@ -21415,7 +21754,7 @@
                 "defaults": {}
               },
               {
-                "id": 475026,
+                "id": 270266,
                 "class": "titanicsend.pattern.glengine.StemTriangleInfinity",
                 "internal": {
                   "modulationColor": 0,
@@ -21424,7 +21763,7 @@
                   "expanded": true,
                   "expandedCue": true,
                   "expandedAux": true,
-                  "modulationExpanded": false
+                  "modulationExpanded": true
                 },
                 "parameters": {
                   "label": "StemTriangleInfinity",
@@ -21448,7 +21787,7 @@
                   "cueActive": false,
                   "auxActive": false,
                   "setDefaults": false,
-                  "te_speed": 0.5,
+                  "te_speed": 0.06928436561046691,
                   "te_xpos": 0.0,
                   "te_ypos": 0.0,
                   "te_size": 3.0,
@@ -21459,13 +21798,13 @@
                   "te_wow2": 0.0,
                   "te_wowtrigger": false,
                   "te_angle": 0.0,
-                  "te_level": 0.1,
-                  "te_freq": 0.1,
+                  "te_level": 0.0,
+                  "te_freq": 0.013327205553650856,
                   "te_twist": false,
                   "panic": false,
-                  "te_color/brightness": 100.0,
-                  "te_color/saturation": 100.0,
-                  "te_color/hue": 0.0,
+                  "te_color/brightness": 40.0,
+                  "te_color/saturation": 95.09803771972656,
+                  "te_color/hue": 293.8144226074219,
                   "te_color/solidSource": 1,
                   "te_color/solidSource/name": "NORMAL",
                   "te_color/blendMode": 0,
@@ -21475,7 +21814,7 @@
                 },
                 "children": {
                   "modulation": {
-                    "id": 475027,
+                    "id": 270267,
                     "class": "heronarts.lx.modulation.LXModulationEngine",
                     "internal": {
                       "modulationColor": 0,
@@ -21486,8 +21825,176 @@
                       "label": "Modulation"
                     },
                     "children": {},
-                    "modulators": [],
-                    "modulations": [],
+                    "modulators": [
+                      {
+                        "id": 270279,
+                        "class": "titanicsend.audio.AudioStemModulator",
+                        "internal": {
+                          "modulationColor": 5,
+                          "modulationControlsExpanded": true,
+                          "modulationsExpanded": true
+                        },
+                        "parameters": {
+                          "label": "Audio Stem",
+                          "running": true,
+                          "trigger": false,
+                          "reset": false,
+                          "midiSource/index": 0,
+                          "midiFilter/enabled": true,
+                          "midiFilter/channel": 16,
+                          "midiFilter/channel/name": "OMNI",
+                          "midiFilter/minNote": 0,
+                          "midiFilter/noteRange": 128,
+                          "midiFilter/minVelocity": 1,
+                          "midiFilter/velocityRange": 127,
+                          "stem": 0,
+                          "emaMs": 34.008545713741704,
+                          "outputMode": 0,
+                          "outputMode/name": "ENERGY",
+                          "accRate": 0.2,
+                          "shape": 0,
+                          "slope": 1.0
+                        },
+                        "children": {}
+                      },
+                      {
+                        "id": 270282,
+                        "class": "titanicsend.audio.AudioStemModulator",
+                        "internal": {
+                          "modulationColor": 6,
+                          "modulationControlsExpanded": true,
+                          "modulationsExpanded": true
+                        },
+                        "parameters": {
+                          "label": "Audio Stem 2",
+                          "running": true,
+                          "trigger": false,
+                          "reset": false,
+                          "midiSource/index": 0,
+                          "midiFilter/enabled": true,
+                          "midiFilter/channel": 16,
+                          "midiFilter/channel/name": "OMNI",
+                          "midiFilter/minNote": 0,
+                          "midiFilter/noteRange": 128,
+                          "midiFilter/minVelocity": 1,
+                          "midiFilter/velocityRange": 127,
+                          "stem": 1,
+                          "emaMs": 40.48584045281214,
+                          "outputMode": 0,
+                          "outputMode/name": "ENERGY",
+                          "accRate": 0.2,
+                          "shape": 0,
+                          "slope": 1.0
+                        },
+                        "children": {}
+                      }
+                    ],
+                    "modulations": [
+                      {
+                        "source": {
+                          "id": 270279,
+                          "path": "/modulation/modulator/1"
+                        },
+                        "target": {
+                          "componentId": 270266,
+                          "parameterPath": "te_speed",
+                          "path": "/te_speed"
+                        },
+                        "id": 270280,
+                        "class": "heronarts.lx.modulation.LXCompoundModulation",
+                        "internal": {
+                          "modulationColor": 0,
+                          "modulationControlsExpanded": true,
+                          "modulationsExpanded": true
+                        },
+                        "parameters": {
+                          "label": "LX",
+                          "enabled": true,
+                          "polarity": 0,
+                          "polarity/name": "UNIPOLAR",
+                          "range": 0.08617187425261363
+                        },
+                        "children": {}
+                      },
+                      {
+                        "source": {
+                          "id": 270279,
+                          "path": "/modulation/modulator/1"
+                        },
+                        "target": {
+                          "componentId": 270266,
+                          "parameterPath": "te_spin",
+                          "path": "/te_spin"
+                        },
+                        "id": 270281,
+                        "class": "heronarts.lx.modulation.LXCompoundModulation",
+                        "internal": {
+                          "modulationColor": 0,
+                          "modulationControlsExpanded": true,
+                          "modulationsExpanded": true
+                        },
+                        "parameters": {
+                          "label": "LX",
+                          "enabled": true,
+                          "polarity": 0,
+                          "polarity/name": "UNIPOLAR",
+                          "range": 0.1306249996414408
+                        },
+                        "children": {}
+                      },
+                      {
+                        "source": {
+                          "id": 270282,
+                          "path": "/modulation/modulator/2"
+                        },
+                        "target": {
+                          "componentId": 270266,
+                          "parameterPath": "te_quantity",
+                          "path": "/te_quantity"
+                        },
+                        "id": 270283,
+                        "class": "heronarts.lx.modulation.LXCompoundModulation",
+                        "internal": {
+                          "modulationColor": 0,
+                          "modulationControlsExpanded": true,
+                          "modulationsExpanded": true
+                        },
+                        "parameters": {
+                          "label": "LX",
+                          "enabled": true,
+                          "polarity": 0,
+                          "polarity/name": "UNIPOLAR",
+                          "range": 0.3821874941640999
+                        },
+                        "children": {}
+                      },
+                      {
+                        "source": {
+                          "id": 270282,
+                          "path": "/modulation/modulator/2"
+                        },
+                        "target": {
+                          "componentId": 270266,
+                          "parameterPath": "te_wow1",
+                          "path": "/te_wow1"
+                        },
+                        "id": 724296,
+                        "class": "heronarts.lx.modulation.LXCompoundModulation",
+                        "internal": {
+                          "modulationColor": 0,
+                          "modulationControlsExpanded": true,
+                          "modulationsExpanded": true
+                        },
+                        "parameters": {
+                          "label": "LX",
+                          "enabled": true,
+                          "polarity": 0,
+                          "polarity/name": "UNIPOLAR",
+                          "range": -0.0997242578305304
+                        },
+                        "children": {}
+                      }
+                    ],
                     "triggers": []
                   }
                 },
@@ -21512,7 +22019,37 @@
                   "/setDefaults"
                 ],
                 "effects": [],
-                "defaults": {}
+                "defaults": {
+                  "midiFilter/enabled": 1.0,
+                  "midiFilter/channel": 16.0,
+                  "midiFilter/minNote": 0.0,
+                  "midiFilter/noteRange": 128.0,
+                  "midiFilter/minVelocity": 1.0,
+                  "midiFilter/velocityRange": 127.0,
+                  "setDefaults": 0.0,
+                  "te_speed": 0.18554519432555594,
+                  "te_xpos": 0.0,
+                  "te_ypos": 0.0,
+                  "te_size": 3.0,
+                  "te_quantity": 4.0,
+                  "te_spin": 0.0,
+                  "te_brightness": 1.0,
+                  "te_wow1": 1.0,
+                  "te_wow2": 0.0,
+                  "te_wowtrigger": 0.0,
+                  "te_angle": 0.0,
+                  "te_level": 0.0,
+                  "te_freq": 0.0,
+                  "te_twist": 0.0,
+                  "panic": 0.0,
+                  "te_color": NaN,
+                  "te_color/brightness": 40.0,
+                  "te_color/saturation": 95.09803771972656,
+                  "te_color/hue": 293.8144226074219,
+                  "te_color/solidSource": 1.0,
+                  "te_color/blendMode": 0.0,
+                  "te_color/offset": 0.0
+                }
               },
               {
                 "id": 475039,
@@ -21724,7 +22261,7 @@
                   "expanded": true,
                   "expandedCue": true,
                   "expandedAux": true,
-                  "modulationExpanded": false
+                  "modulationExpanded": true
                 },
                 "parameters": {
                   "label": "ArtOfCode",
@@ -21748,22 +22285,22 @@
                   "cueActive": false,
                   "auxActive": false,
                   "setDefaults": false,
-                  "te_speed": 0.5,
+                  "te_speed": 0.4439976134839805,
                   "te_xpos": 0.0,
                   "te_ypos": 0.0,
-                  "te_size": 3.0,
-                  "te_quantity": 4.0,
-                  "te_spin": 0.0,
+                  "te_size": 0.8349999835714698,
+                  "te_quantity": 3.0,
+                  "te_spin": 0.025599998855590833,
                   "te_brightness": 1.0,
-                  "te_wow1": 1.0,
-                  "te_wow2": 0.0,
+                  "te_wow1": 0.2699999939650297,
+                  "te_wow2": 0.019999999552965164,
                   "te_wowtrigger": false,
                   "te_angle": 0.0,
-                  "te_level": 0.1,
-                  "te_freq": 0.1,
+                  "te_level": 0.050000001117587095,
+                  "te_freq": 0.02000000178813935,
                   "te_twist": false,
                   "panic": false,
-                  "te_color/brightness": 100.0,
+                  "te_color/brightness": 0.0,
                   "te_color/saturation": 100.0,
                   "te_color/hue": 0.0,
                   "te_color/solidSource": 1,
@@ -21786,8 +22323,295 @@
                       "label": "Modulation"
                     },
                     "children": {},
-                    "modulators": [],
-                    "modulations": [],
+                    "modulators": [
+                      {
+                        "id": 464316,
+                        "class": "titanicsend.audio.AudioStemModulator",
+                        "internal": {
+                          "modulationColor": 4,
+                          "modulationControlsExpanded": true,
+                          "modulationsExpanded": true
+                        },
+                        "parameters": {
+                          "label": "Audio Stem",
+                          "running": true,
+                          "trigger": false,
+                          "reset": false,
+                          "midiSource/index": 0,
+                          "midiFilter/enabled": true,
+                          "midiFilter/channel": 16,
+                          "midiFilter/channel/name": "OMNI",
+                          "midiFilter/minNote": 0,
+                          "midiFilter/noteRange": 128,
+                          "midiFilter/minVelocity": 1,
+                          "midiFilter/velocityRange": 127,
+                          "stem": 0,
+                          "emaMs": 115.59999483227736,
+                          "outputMode": 0,
+                          "outputMode/name": "ENERGY",
+                          "accRate": 0.2,
+                          "shape": 0,
+                          "slope": 1.0
+                        },
+                        "children": {}
+                      },
+                      {
+                        "id": 464317,
+                        "class": "titanicsend.audio.AudioStemModulator",
+                        "internal": {
+                          "modulationColor": 5,
+                          "modulationControlsExpanded": true,
+                          "modulationsExpanded": true
+                        },
+                        "parameters": {
+                          "label": "Audio Stem 2",
+                          "running": true,
+                          "trigger": false,
+                          "reset": false,
+                          "midiSource/index": 0,
+                          "midiFilter/enabled": true,
+                          "midiFilter/channel": 16,
+                          "midiFilter/channel/name": "OMNI",
+                          "midiFilter/minNote": 0,
+                          "midiFilter/noteRange": 128,
+                          "midiFilter/minVelocity": 1,
+                          "midiFilter/velocityRange": 127,
+                          "stem": 1,
+                          "emaMs": 62.499997206032305,
+                          "outputMode": 0,
+                          "outputMode/name": "ENERGY",
+                          "accRate": 0.2,
+                          "shape": 0,
+                          "slope": 1.0
+                        },
+                        "children": {}
+                      },
+                      {
+                        "id": 464318,
+                        "class": "titanicsend.audio.AudioStemModulator",
+                        "internal": {
+                          "modulationColor": 6,
+                          "modulationControlsExpanded": true,
+                          "modulationsExpanded": true
+                        },
+                        "parameters": {
+                          "label": "Audio Stem 3",
+                          "running": true,
+                          "trigger": false,
+                          "reset": false,
+                          "midiSource/index": 0,
+                          "midiFilter/enabled": true,
+                          "midiFilter/channel": 16,
+                          "midiFilter/channel/name": "OMNI",
+                          "midiFilter/minNote": 0,
+                          "midiFilter/noteRange": 128,
+                          "midiFilter/minVelocity": 1,
+                          "midiFilter/velocityRange": 127,
+                          "stem": 2,
+                          "emaMs": 78.39999649524692,
+                          "outputMode": 0,
+                          "outputMode/name": "ENERGY",
+                          "accRate": 0.2,
+                          "shape": 0,
+                          "slope": 1.0
+                        },
+                        "children": {}
+                      },
+                      {
+                        "id": 464319,
+                        "class": "titanicsend.audio.AudioStemModulator",
+                        "internal": {
+                          "modulationColor": 7,
+                          "modulationControlsExpanded": true,
+                          "modulationsExpanded": true
+                        },
+                        "parameters": {
+                          "label": "Audio Stem 4",
+                          "running": true,
+                          "trigger": false,
+                          "reset": false,
+                          "midiSource/index": 0,
+                          "midiFilter/enabled": true,
+                          "midiFilter/channel": 16,
+                          "midiFilter/channel/name": "OMNI",
+                          "midiFilter/minNote": 0,
+                          "midiFilter/noteRange": 128,
+                          "midiFilter/minVelocity": 1,
+                          "midiFilter/velocityRange": 127,
+                          "stem": 3,
+                          "emaMs": 52.89999763518574,
+                          "outputMode": 0,
+                          "outputMode/name": "ENERGY",
+                          "accRate": 0.2,
+                          "shape": 0,
+                          "slope": 1.0
+                        },
+                        "children": {}
+                      },
+                      {
+                        "id": 464320,
+                        "class": "titanicsend.audio.AudioStemModulator",
+                        "internal": {
+                          "modulationColor": 0,
+                          "modulationControlsExpanded": true,
+                          "modulationsExpanded": true
+                        },
+                        "parameters": {
+                          "label": "Audio Stem 5",
+                          "running": true,
+                          "trigger": false,
+                          "reset": false,
+                          "midiSource/index": 0,
+                          "midiFilter/enabled": true,
+                          "midiFilter/channel": 16,
+                          "midiFilter/channel/name": "OMNI",
+                          "midiFilter/minNote": 0,
+                          "midiFilter/noteRange": 128,
+                          "midiFilter/minVelocity": 1,
+                          "midiFilter/velocityRange": 127,
+                          "stem": 2,
+                          "emaMs": 240.0999892666937,
+                          "outputMode": 0,
+                          "outputMode/name": "ENERGY",
+                          "accRate": 0.2,
+                          "shape": 0,
+                          "slope": 1.0
+                        },
+                        "children": {}
+                      }
+                    ],
+                    "modulations": [
+                      {
+                        "source": {
+                          "id": 464316,
+                          "path": "/modulation/modulator/1"
+                        },
+                        "target": {
+                          "componentId": 475065,
+                          "parameterPath": "te_level",
+                          "path": "/te_level"
+                        },
+                        "id": 464321,
+                        "class": "heronarts.lx.modulation.LXCompoundModulation",
+                        "internal": {
+                          "modulationColor": 0,
+                          "modulationControlsExpanded": true,
+                          "modulationsExpanded": true
+                        },
+                        "parameters": {
+                          "label": "LX",
+                          "enabled": true,
+                          "polarity": 0,
+                          "polarity/name": "UNIPOLAR",
+                          "range": 0.11999999731779099
+                        },
+                        "children": {}
+                      },
+                      {
+                        "source": {
+                          "id": 464319,
+                          "path": "/modulation/modulator/4"
+                        },
+                        "target": {
+                          "componentId": 475065,
+                          "parameterPath": "te_size",
+                          "path": "/te_size"
+                        },
+                        "id": 464323,
+                        "class": "heronarts.lx.modulation.LXCompoundModulation",
+                        "internal": {
+                          "modulationColor": 0,
+                          "modulationControlsExpanded": true,
+                          "modulationsExpanded": true
+                        },
+                        "parameters": {
+                          "label": "LX",
+                          "enabled": true,
+                          "polarity": 0,
+                          "polarity/name": "UNIPOLAR",
+                          "range": 0.12999999709427357
+                        },
+                        "children": {}
+                      },
+                      {
+                        "source": {
+                          "id": 464316,
+                          "path": "/modulation/modulator/1"
+                        },
+                        "target": {
+                          "componentId": 475065,
+                          "parameterPath": "te_speed",
+                          "path": "/te_speed"
+                        },
+                        "id": 464328,
+                        "class": "heronarts.lx.modulation.LXCompoundModulation",
+                        "internal": {
+                          "modulationColor": 0,
+                          "modulationControlsExpanded": true,
+                          "modulationsExpanded": true
+                        },
+                        "parameters": {
+                          "label": "LX",
+                          "enabled": true,
+                          "polarity": 0,
+                          "polarity/name": "UNIPOLAR",
+                          "range": 0.08999999798834324
+                        },
+                        "children": {}
+                      },
+                      {
+                        "source": {
+                          "id": 464318,
+                          "path": "/modulation/modulator/3"
+                        },
+                        "target": {
+                          "componentId": 475065,
+                          "parameterPath": "te_wow2",
+                          "path": "/te_wow2"
+                        },
+                        "id": 464329,
+                        "class": "heronarts.lx.modulation.LXCompoundModulation",
+                        "internal": {
+                          "modulationColor": 0,
+                          "modulationControlsExpanded": true,
+                          "modulationsExpanded": true
+                        },
+                        "parameters": {
+                          "label": "LX",
+                          "enabled": true,
+                          "polarity": 0,
+                          "polarity/name": "UNIPOLAR",
+                          "range": 0.3799999915063381
+                        },
+                        "children": {}
+                      },
+                      {
+                        "source": {
+                          "id": 464320,
+                          "path": "/modulation/modulator/5"
+                        },
+                        "target": {
+                          "componentId": 475065,
+                          "parameterPath": "te_wow1",
+                          "path": "/te_wow1"
+                        },
+                        "id": 464332,
+                        "class": "heronarts.lx.modulation.LXCompoundModulation",
+                        "internal": {
+                          "modulationColor": 0,
+                          "modulationControlsExpanded": true,
+                          "modulationsExpanded": true
+                        },
+                        "parameters": {
+                          "label": "LX",
+                          "enabled": true,
+                          "polarity": 0,
+                          "polarity/name": "UNIPOLAR",
+                          "range": 0.18999999575316906
+                        },
+                        "children": {}
+                      }
+                    ],
                     "triggers": []
                   }
                 },
@@ -21812,7 +22636,37 @@
                   "/setDefaults"
                 ],
                 "effects": [],
-                "defaults": {}
+                "defaults": {
+                  "midiFilter/enabled": 1.0,
+                  "midiFilter/channel": 16.0,
+                  "midiFilter/minNote": 0.0,
+                  "midiFilter/noteRange": 128.0,
+                  "midiFilter/minVelocity": 1.0,
+                  "midiFilter/velocityRange": 127.0,
+                  "setDefaults": 0.0,
+                  "te_speed": 0.4439976134839805,
+                  "te_xpos": 0.0,
+                  "te_ypos": 0.0,
+                  "te_size": 0.8349999835714698,
+                  "te_quantity": 3.0,
+                  "te_spin": 0.025599998855590833,
+                  "te_brightness": 1.0,
+                  "te_wow1": 0.2699999939650297,
+                  "te_wow2": 0.019999999552965164,
+                  "te_wowtrigger": 0.0,
+                  "te_angle": 0.0,
+                  "te_level": 0.050000001117587095,
+                  "te_freq": 0.02000000178813935,
+                  "te_twist": 0.0,
+                  "panic": 0.0,
+                  "te_color": NaN,
+                  "te_color/brightness": 0.0,
+                  "te_color/saturation": 100.0,
+                  "te_color/hue": 0.0,
+                  "te_color/solidSource": 1.0,
+                  "te_color/blendMode": 0.0,
+                  "te_color/offset": 0.0
+                }
               },
               {
                 "id": 475078,
@@ -21965,7 +22819,7 @@
                   "panic": false,
                   "te_color/brightness": 100.0,
                   "te_color/saturation": 87.05728912353516,
-                  "te_color/hue": 52.15810548095036,
+                  "te_color/hue": 141.711774450494,
                   "te_color/solidSource": 0,
                   "te_color/solidSource/name": "STATIC",
                   "te_color/blendMode": 0,
@@ -34779,9 +35633,9 @@
             },
             "parameters": {
               "label": "LOW",
-              "fader": 0.0,
+              "fader": 0.4433101247996092,
               "arm": false,
-              "selected": false,
+              "selected": true,
               "stopClips": false,
               "enabled": true,
               "cue": false,
@@ -34810,7 +35664,7 @@
               "transitionEnabled": false,
               "transitionTimeSecs": 5.0,
               "transitionBlendMode": 0,
-              "focusedPattern": 36,
+              "focusedPattern": 30,
               "triggerPatternCycle": false,
               "launchPatternCycle": false
             },
@@ -34834,7 +35688,7 @@
             },
             "effects": [],
             "clips": [],
-            "patternIndex": 36,
+            "patternIndex": 30,
             "patterns": [
               {
                 "id": 132637,
@@ -39633,7 +40487,7 @@
                   "cueActive": false,
                   "auxActive": false,
                   "setDefaults": false,
-                  "te_speed": 0.5,
+                  "te_speed": 0.07786548225963497,
                   "te_xpos": 0.0,
                   "te_ypos": 0.0,
                   "te_size": 0.05,
@@ -39733,7 +40587,7 @@
                   "cueActive": false,
                   "auxActive": false,
                   "setDefaults": false,
-                  "te_speed": 0.5,
+                  "te_speed": 0.15664258791081132,
                   "te_xpos": 0.0,
                   "te_ypos": 0.0,
                   "te_size": 0.0175,
@@ -40288,7 +41142,7 @@
             },
             "parameters": {
               "label": "EDGES",
-              "fader": 0.0,
+              "fader": 0.5675223441794515,
               "arm": false,
               "selected": false,
               "stopClips": false,
@@ -40319,7 +41173,7 @@
               "transitionEnabled": false,
               "transitionTimeSecs": 5.0,
               "transitionBlendMode": 0,
-              "focusedPattern": 20,
+              "focusedPattern": 27,
               "triggerPatternCycle": false,
               "launchPatternCycle": false
             },
@@ -40343,7 +41197,7 @@
             },
             "effects": [],
             "clips": [],
-            "patternIndex": 20,
+            "patternIndex": 27,
             "patterns": [
               {
                 "id": 81439,
@@ -44650,6 +45504,106 @@
                 "children": {
                   "modulation": {
                     "id": 425575,
+                    "class": "heronarts.lx.modulation.LXModulationEngine",
+                    "internal": {
+                      "modulationColor": 0,
+                      "modulationControlsExpanded": true,
+                      "modulationsExpanded": true
+                    },
+                    "parameters": {
+                      "label": "Modulation"
+                    },
+                    "children": {},
+                    "modulators": [],
+                    "modulations": [],
+                    "triggers": []
+                  }
+                },
+                "deviceVersion": -1,
+                "remoteControls": [
+                  "/te_level",
+                  "/te_freq",
+                  "/viewOffair",
+                  "/te_speed",
+                  "/te_xpos",
+                  "/te_ypos",
+                  "/te_quantity",
+                  "/te_size",
+                  "/te_angle",
+                  "/te_spin",
+                  "/panic",
+                  "/presetOffair",
+                  "/te_wow1",
+                  "/te_wow2",
+                  "/te_wowtrigger",
+                  "/te_color/offset",
+                  "/setDefaults"
+                ],
+                "effects": [],
+                "defaults": {}
+              },
+              {
+                "id": 724283,
+                "class": "titanicsend.pattern.glengine.Matrix2",
+                "internal": {
+                  "modulationColor": 0,
+                  "modulationControlsExpanded": true,
+                  "modulationsExpanded": true,
+                  "expanded": true,
+                  "expandedCue": true,
+                  "expandedAux": true,
+                  "modulationExpanded": false
+                },
+                "parameters": {
+                  "label": "Matrix2",
+                  "midiFilter/enabled": true,
+                  "midiFilter/channel": 16,
+                  "midiFilter/channel/name": "OMNI",
+                  "midiFilter/minNote": 0,
+                  "midiFilter/noteRange": 128,
+                  "midiFilter/minVelocity": 1,
+                  "midiFilter/velocityRange": 127,
+                  "view": 0,
+                  "viewPriority": 0,
+                  "enabled": true,
+                  "recall": false,
+                  "launch": false,
+                  "compositeBlend": 0,
+                  "compositeLevel": 1.0,
+                  "hasCustomCycleTime": false,
+                  "customCycleTimeSecs": 60.0,
+                  "autoMute": false,
+                  "cueActive": false,
+                  "auxActive": false,
+                  "setDefaults": false,
+                  "te_speed": 0.5,
+                  "te_xpos": 0.0,
+                  "te_ypos": -0.1,
+                  "te_size": 45.0,
+                  "te_quantity": 0.6000000238418579,
+                  "te_spin": 0.0,
+                  "te_brightness": 1.0,
+                  "te_wow1": 0.5,
+                  "te_wow2": 0.20000000298023224,
+                  "te_wowtrigger": false,
+                  "te_angle": 0.0,
+                  "te_level": 0.5,
+                  "te_freq": 0.1,
+                  "te_twist": false,
+                  "panic": false,
+                  "te_color/brightness": 100.0,
+                  "te_color/saturation": 100.0,
+                  "te_color/hue": 0.0,
+                  "te_color/solidSource": 1,
+                  "te_color/solidSource/name": "NORMAL",
+                  "te_color/blendMode": 0,
+                  "te_color/blendMode/name": "OKLAB",
+                  "te_color/offset": 0.0,
+                  "compositeMode": 0
+                },
+                "children": {
+                  "modulation": {
+                    "id": 724284,
                     "class": "heronarts.lx.modulation.LXModulationEngine",
                     "internal": {
                       "modulationColor": 0,
@@ -50052,8 +51006,8 @@
         "parameters": {
           "label": "Color Palette Manager",
           "isExpanded": true,
-          "paletteStrategy": 3,
-          "paletteStrategy/name": "MONO",
+          "paletteStrategy": 2,
+          "paletteStrategy/name": "SPLIT_COMPLEMENTARY",
           "pushSwatch": false,
           "pinSwatch": false
         },
@@ -50135,7 +51089,7 @@
   },
   "externals": {
     "ui": {
-      "leftPaneActiveSection": 1,
+      "leftPaneActiveSection": 2,
       "audioExpanded": true,
       "envelopExpanded": true,
       "reaperExpanded": true,
