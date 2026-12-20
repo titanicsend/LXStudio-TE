@@ -65,6 +65,31 @@ class FixtureDefaultsTest(unittest.TestCase):
         self.assertEqual(self.run_main(), 0)
         self.assertEqual(self.path.read_bytes(), written)
 
+    def test_syncs_saved_edge_chain_mapping(self):
+        chain_path = self.fixtures / "TE/edgeChain/Chain_1-2-3.lxf"
+        chain_path.parent.mkdir(parents=True)
+        chain_path.write_text('''{
+          parameters: {
+            host: {default: "old-host", type: "string"},
+            output: {default: 1, type: "int", min: 1, max: 4},
+            edge1Points: {default: 12, type: "int", min: 1},
+            edge1Reverse: {default: false, type: "boolean"},
+          }
+        }''')
+        self.write_model([{
+            "jsonFixtureType": "TE/edgeChain/Chain_1-2-3",
+            "jsonParameters": {
+                "host": "new-host", "output": 2,
+                "edge1Points": 24, "edge1Reverse": True,
+            },
+        }])
+        self.assertEqual(self.run_main(), 0)
+        self.assertIn('host: {default: "new-host"', chain_path.read_text())
+        self.assertIn('output: {default: 2', chain_path.read_text())
+        self.assertIn('edge1Points: {default: 24', chain_path.read_text())
+        self.assertIn('edge1Reverse: {default: true', chain_path.read_text())
+        self.assertEqual(self.run_main("--check"), 0)
+
     def test_conflicting_instances_fail_without_writing(self):
         other = json.loads(json.dumps(self.instance))
         other["jsonParameters"]["output"] = 4

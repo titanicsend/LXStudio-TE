@@ -10,9 +10,9 @@ import sys
 
 
 APP_DIR = Path(__file__).resolve().parents[2]
-FIXTURE_TYPE = re.compile(r"TE/(?:edge|panel)/[A-Za-z0-9_-]+")
+FIXTURE_TYPE = re.compile(r"TE/(?:edge|edgeChain|panel)/[A-Za-z0-9_-]+")
 MAPPING_KEY = re.compile(
-    r"(?:strand\d+)?(?:host|output)|points|ledOffset|reverse|hasOutput|artnetSequence"
+    r"(?:strand\d+)?(?:host|output)|edge\d+(?:Points|Reverse)|points|ledOffset|reverse|hasOutput|artnetSequence"
 )
 # LXF is lenient JSON. Token spans let us edit scalar defaults while retaining
 # comments, unquoted keys, whitespace, and the rest of the fixture definition.
@@ -122,7 +122,7 @@ def plan_sync(model_path, fixtures_dir):
             raise ValueError(f"Conflicting mappings for multiple instances of {fixture_type}")
         mappings_by_type[fixture_type] = mappings
     if not mappings_by_type:
-        raise ValueError("No TE edge/panel fixtures found; use the full TE_car.lxm model")
+        raise ValueError("No TE edge, edge-chain, or panel fixtures found; use a full TE car model")
 
     plan = []
     for fixture_type, mappings in sorted(mappings_by_type.items()):

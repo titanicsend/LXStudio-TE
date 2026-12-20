@@ -11,7 +11,7 @@
       "description": "Shared controller address"
     },
     "output": {
-      "default": 1,
+      "default": 3,
       "type": "int",
       "label": "Output",
       "description": "Shared controller output",

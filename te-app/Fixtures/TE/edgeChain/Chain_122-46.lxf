@@ -44,7 +44,7 @@
       "min": 1
     },
     "edge1Reverse": {
-      "default": true,
+      "default": false,
       "type": "boolean",
       "label": "46-122 reverse",
       "description": "reverse for edge 46-122"

@@ -15,7 +15,9 @@ python3 te-app/script/fixture-mappings/sync_fixture_defaults.py --check
 
 Requires Python 3.9+ with no additional packages. The default paths are relative to the script, so it also works from other working directories. Override them with `--model /path/to/TE_car.lxm` or `--fixtures-dir /path/to/Fixtures`.
 
-The script copies saved `host`, `output`, `strandNhost`, `strandNoutput`, `points`, `ledOffset`, `reverse`, `hasOutput`, and `artnetSequence` values for TE edge and panel fixtures. It preserves comments and formatting, geometry, backing options, and all other defaults. Fixture enabled/mute states remain in the LXM; the script does not change the LXM or LXP.
+For the current edge-chain car model, run `python3 te-app/script/fixture-mappings/sync_fixture_defaults.py --model te-app/Models/TE_Car_v2.lxm`.
+
+The script copies saved `host`, `output`, `strandNhost`, `strandNoutput`, `points`, `ledOffset`, `reverse`, `hasOutput`, `artnetSequence`, `edgeNPoints`, and `edgeNReverse` values for TE edges, edge chains, and panels. It preserves comments and formatting, geometry, backing options, and all other defaults. Fixture enabled/mute states remain in the LXM. The script does not change the LXM or LXP.
 
 All target files and values are checked before writing. Missing definitions/defaults, invalid types or bounds, and conflicting mappings for multiple instances of one fixture cause an error. Unrelated fixture types are ignored; a model with no TE edge/panel fixtures is rejected. Use the full car model restored in PR #794, rather than the two-fixture Mothership model previously saved as `TE_car.lxm` on main.
 
