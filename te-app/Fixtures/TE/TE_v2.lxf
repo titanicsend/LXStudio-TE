@@ -260,16 +260,6 @@
       "artnetSequence": "$artnetSequence"
     },
     {
-      "type": "panel/FA",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/FB",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
       "type": "panel/FSA",
       "artnetSequence": "$artnetSequence",
       "showBacking": "$showBacking"
@@ -280,62 +270,12 @@
       "showBacking": "$showBacking"
     },
     {
-      "type": "panel/FSC",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/FPA",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/FPB",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/FPC",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/AA",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/AB",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
       "type": "panel/ASA",
       "artnetSequence": "$artnetSequence",
       "showBacking": "$showBacking"
     },
     {
       "type": "panel/ASB",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/ASC",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/APA",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/APB",
-      "artnetSequence": "$artnetSequence",
-      "showBacking": "$showBacking"
-    },
-    {
-      "type": "panel/APC",
       "artnetSequence": "$artnetSequence",
       "showBacking": "$showBacking"
     },

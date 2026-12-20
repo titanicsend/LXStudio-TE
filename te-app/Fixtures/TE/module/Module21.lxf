@@ -20,11 +20,6 @@
     { type: "TE/edge/Edge89-91" },
 
     /* Panels */
-    { type: "TE/panel/FA" },
-    { type: "TE/panel/FB" },
-    { type: "TE/panel/FSB" },
-    { type: "TE/panel/FSC" },
-    { type: "TE/panel/FPB" },
-    { type: "TE/panel/FPC" }
+    { type: "TE/panel/FSB" }
   ]
 }
