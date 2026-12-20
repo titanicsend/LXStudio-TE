@@ -40,10 +40,6 @@
       "artnetSequence": "$artnetSequence"
     },
     {
-      "type": "edgeChain/Chain_113-124-117-10",
-      "artnetSequence": "$artnetSequence"
-    },
-    {
       "type": "edgeChain/Chain_113-115-100-11",
       "artnetSequence": "$artnetSequence"
     },

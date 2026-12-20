@@ -3462,49 +3462,6 @@
       "children": {}
     },
     {
-      "jsonFixtureType": "TE/edge/Edge10-117",
-      "jsonParameters": {
-        "points": 158,
-        "host": "10.7.11.123",
-        "output": 1,
-        "ledOffset": 249,
-        "artnetSequence": false,
-        "reverse": true,
-        "xOffset": 5.26291036605835,
-        "onCar": true,
-        "hasOutput": true
-      },
-      "id": 4147,
-      "class": "heronarts.lx.structure.JsonFixture",
-      "internal": {
-        "modulationColor": 0,
-        "modulationControlsExpanded": true,
-        "modulationsExpanded": true
-      },
-      "parameters": {
-        "label": "Edge 10-117",
-        "x": 0.0,
-        "y": 0.0,
-        "z": 0.0,
-        "yaw": 0.0,
-        "pitch": 0.0,
-        "roll": 0.0,
-        "scale": 1.0,
-        "hasCustomPointSize": false,
-        "pointSize": 5.0,
-        "selected": false,
-        "deactivate": false,
-        "enabled": true,
-        "brightness": 1.0,
-        "identify": false,
-        "mute": false,
-        "solo": false,
-        "tags": "",
-        "fixtureType": "TE/edge/Edge10-117"
-      },
-      "children": {}
-    },
-    {
       "jsonFixtureType": "TE/edge/Edge11-98",
       "jsonParameters": {
         "points": 105,
@@ -11331,49 +11288,6 @@
       "children": {}
     },
     {
-      "jsonFixtureType": "TE/edge/Edge113-124",
-      "jsonParameters": {
-        "points": 145,
-        "host": "10.7.11.123",
-        "output": 1,
-        "ledOffset": 0,
-        "artnetSequence": false,
-        "reverse": false,
-        "xOffset": 4.527910232543945,
-        "onCar": true,
-        "hasOutput": true
-      },
-      "id": 4519,
-      "class": "heronarts.lx.structure.JsonFixture",
-      "internal": {
-        "modulationColor": 0,
-        "modulationControlsExpanded": true,
-        "modulationsExpanded": true
-      },
-      "parameters": {
-        "label": "Edge 113-124",
-        "x": 0.0,
-        "y": 0.0,
-        "z": 0.0,
-        "yaw": 0.0,
-        "pitch": 0.0,
-        "roll": 0.0,
-        "scale": 1.0,
-        "hasCustomPointSize": false,
-        "pointSize": 5.0,
-        "selected": false,
-        "deactivate": false,
-        "enabled": true,
-        "brightness": 1.0,
-        "identify": false,
-        "mute": false,
-        "solo": false,
-        "tags": "",
-        "fixtureType": "TE/edge/Edge113-124"
-      },
-      "children": {}
-    },
-    {
       "jsonFixtureType": "TE/edge/Edge114-116",
       "jsonParameters": {
         "points": 100,
@@ -11499,49 +11413,6 @@
         "solo": false,
         "tags": "",
         "fixtureType": "TE/edge/Edge116-124"
-      },
-      "children": {}
-    },
-    {
-      "jsonFixtureType": "TE/edge/Edge117-124",
-      "jsonParameters": {
-        "points": 104,
-        "host": "10.7.11.123",
-        "output": 1,
-        "ledOffset": 145,
-        "artnetSequence": false,
-        "reverse": true,
-        "xOffset": 3.7955923080444336,
-        "onCar": true,
-        "hasOutput": true
-      },
-      "id": 4527,
-      "class": "heronarts.lx.structure.JsonFixture",
-      "internal": {
-        "modulationColor": 0,
-        "modulationControlsExpanded": true,
-        "modulationsExpanded": true
-      },
-      "parameters": {
-        "label": "Edge 117-124",
-        "x": 0.0,
-        "y": 0.0,
-        "z": 0.0,
-        "yaw": 0.0,
-        "pitch": 0.0,
-        "roll": 0.0,
-        "scale": 1.0,
-        "hasCustomPointSize": false,
-        "pointSize": 5.0,
-        "selected": false,
-        "deactivate": false,
-        "enabled": true,
-        "brightness": 1.0,
-        "identify": false,
-        "mute": false,
-        "solo": false,
-        "tags": "",
-        "fixtureType": "TE/edge/Edge117-124"
       },
       "children": {}
     },
